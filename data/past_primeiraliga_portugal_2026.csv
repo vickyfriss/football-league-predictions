@@ -102,3 +102,5 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-11-28T15:30:00Z,12,FINISHED,FC Arouca,Rio Ave FC,0,0,DRAW
 2026-11-28T18:00:00Z,12,FINISHED,Académico de Viseu FC,FC Alverca,1,2,AWAY_TEAM
 2026-11-28T20:30:00Z,12,FINISHED,Vitória SC,CF Estrela da Amadora,1,1,DRAW
+2026-11-29T18:00:00Z,12,FINISHED,Gil Vicente FC,GD Estoril Praia,4,1,HOME_TEAM
+2026-11-29T20:30:00Z,12,FINISHED,FC Porto,Sporting Clube de Portugal,2,0,HOME_TEAM
