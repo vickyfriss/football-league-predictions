@@ -76,6 +76,7 @@ TRANSLATIONS = {
         "cell_tooltip": "{team}: {pct} chance of finishing {pos}",
         "last_games": "Last {n} games",
         "next_games": "Next {n} games",
+        "next_game": "Next game",
         "form_W": "W",
         "form_D": "D",
         "form_L": "L",
@@ -175,6 +176,7 @@ TRANSLATIONS = {
         "cell_tooltip": "{team}: {pct} de probabilidad de terminar {pos}",
         "last_games": "Últimos {n} partidos",
         "next_games": "Próximos {n} partidos",
+        "next_game": "Próximo partido",
         "form_W": "G",
         "form_D": "E",
         "form_L": "P",
@@ -274,6 +276,7 @@ TRANSLATIONS = {
         "cell_tooltip": "{team}: {pct} de chance de terminar em {pos}",
         "last_games": "Últimos {n} jogos",
         "next_games": "Próximos {n} jogos",
+        "next_game": "Próximo jogo",
         "form_W": "V",
         "form_D": "E",
         "form_L": "D",
@@ -373,6 +376,7 @@ TRANSLATIONS = {
         "cell_tooltip": "{team} : {pct} de chances de finir {pos}",
         "last_games": "{n} derniers matchs",
         "next_games": "{n} prochains matchs",
+        "next_game": "Prochain match",
         "form_W": "V",
         "form_D": "N",
         "form_L": "D",
@@ -566,10 +570,13 @@ def style_probabilities_table(df, column_labels=None, zones=None):
     # GD shown as text with a true minus sign ("−4"); the underlying data (and the CSV) stays numeric
     if column_labels.get("GD") in display_df.columns:
         display_df[column_labels["GD"]] = display_df[column_labels["GD"]].map(lambda v: "" if pd.isna(v) else str(int(v)).replace("-", "\u2212"))
+    if column_labels.get("W") in display_df.columns:
+        display_df[column_labels["W"]] = display_df[column_labels["W"]].map(lambda v: "" if pd.isna(v) else str(int(v)))
 
     # -------------------------------
     # TEXT / NUMERIC SPLIT
-    text_cols = [column_labels[c] for c in ["POS", "TEAM", "GP", "GD", "PTS"] if column_labels[c] in display_df.columns]
+    text_cols = [column_labels[c] for c in ["POS", "TEAM", "GP", "W", "GD", "PTS"] if column_labels.get(c) in display_df.columns]
+    n_lead = len(text_cols)   # the frozen columns: 5, or 6 where wins are shown too
     num_cols = display_df.columns.difference(text_cols)
 
     vmax = max(display_df[num_cols].max().max(), 1) if not display_df[num_cols].empty else 1
@@ -609,11 +616,11 @@ def style_probabilities_table(df, column_labels=None, zones=None):
                                         ("font-family","Inter, Roboto, Arial, sans-serif"),
                                         ("font-size","13px"),("font-weight","600")]},
             {"selector": "tr", "props":[("height","25px")]},
-            {"selector": "th:nth-child(5), td:nth-child(5)", "props":[("border-right","2px solid #999")]},
-            {"selector": "th:nth-child(5)", "props":[("font-weight","800"),("color","#000")]},
-            {"selector": "td:nth-child(-n+5)", "props":[("border-bottom","1px solid #ccc")]},
-            {"selector": "tr:nth-child(odd) td:nth-child(-n+5)", "props":[("background-color","#f9f9f9")]},
-            {"selector": "tr:nth-child(even) td:nth-child(-n+5)", "props":[("background-color","#f2f2f2")]},
+            {"selector": f"th:nth-child({n_lead}), td:nth-child({n_lead})", "props":[("border-right","2px solid #999")]},
+            {"selector": f"th:nth-child({n_lead})", "props":[("font-weight","800"),("color","#000")]},
+            {"selector": f"td:nth-child(-n+{n_lead})", "props":[("border-bottom","1px solid #ccc")]},
+            {"selector": f"tr:nth-child(odd) td:nth-child(-n+{n_lead})", "props":[("background-color","#f9f9f9")]},
+            {"selector": f"tr:nth-child(even) td:nth-child(-n+{n_lead})", "props":[("background-color","#f2f2f2")]},
             # Row hover: a translucent green wash over the *entire* row, via
             # box-shadow rather than background-color. box-shadow paints as its
             # own layer on top of whatever background is already there
@@ -652,10 +659,11 @@ def add_cell_tooltips(table_html, df, form=None, upcoming=None):
     # A styled span inside the cell, shown instantly on hover by CSS -- the
     # browser's own title tooltips need the mouse held still for ~1s and often
     # never appeared. Styler gives every cell an id ending "_row{r}_col{c}";
-    # columns 5+ are the finishing positions, in the same order as df's. The
+    # the columns after POS..PTS are the finishing positions, in df's order. The
     # top rows' tips open below the cell and the right half's open leftwards,
     # so the table's scroll box doesn't cut them off.
-    pos_cols = list(df.columns[5:])
+    n_lead = df.columns.get_loc("PTS") + 1
+    pos_cols = list(df.columns[n_lead:])
     def with_tip(m):
         r, c = int(m.group(2)), int(m.group(3))
         # Team name: its next three games and last five results. Top half of the
@@ -682,16 +690,16 @@ def add_cell_tooltips(table_html, df, form=None, upcoming=None):
                 f'<span>{html.escape(opp)} ({t("form_home") if home else t("form_away")})</span></span>'
                 for opp, home, date in nxt
             )
-            parts = (f'<span class="form-title">{t("next_games", n=len(nxt))}</span>{next_rows}' if nxt else "")
+            parts = (f'<span class="form-title">{t("next_game") if len(nxt) == 1 else t("next_games", n=len(nxt))}</span>{next_rows}' if nxt else "")
             parts += (f'<span class="form-title{" later" if nxt else ""}">{t("last_games", n=len(games))}</span>{rows}' if games else "")
             place = " tip-below" if r < len(df) / 2 else ""
             return (f'{m.group(1)} class="{m.group(4)} has-tip team-tip{place}">{m.group(5)}'
                     f'<span class="cell-tip">{parts}</span></td>')
-        if c < 5:
+        if c < n_lead:
             return m.group(0)
         text = t("cell_tooltip", team=df.iloc[r]["TEAM"], pct=f"{df.iloc[r, c]:.2f}%",
-                 pos=ordinal(int(pos_cols[c - 5]), st.session_state.lang))
-        classes = "has-tip" + (" tip-below" if r < 2 else "") + (" tip-left" if c - 5 >= len(pos_cols) / 2 else "")
+                 pos=ordinal(int(pos_cols[c - n_lead]), st.session_state.lang))
+        classes = "has-tip" + (" tip-below" if r < 2 else "") + (" tip-left" if c - n_lead >= len(pos_cols) / 2 else "")
         return f'{m.group(1)} class="{m.group(4)} {classes}">{m.group(5)}<span class="cell-tip">{html.escape(text)}</span></td>'
     return re.sub(r'(<td id="T_\w+_row(\d+)_col(\d+)") class="([^"]*)"\s*>([^<]*)</td>', with_tip, table_html)
 
@@ -1312,7 +1320,7 @@ div.table-wrapper { width: 100%; overflow-x: auto; }
 .season-progress { margin: -4px 0 0; font-size: 13px; font-weight: 500; color: var(--text-main); opacity: 0.7; }
 
 /* Instant hover explanation on each percentage cell (see add_cell_tooltips).
-   z-index clears the sticky frozen columns (z-index up to 5). */
+   z-index clears the sticky frozen columns (z-index up to 6). */
 /* Team cells are sticky (frozen column), which already anchors the tip --
    position:relative here would un-freeze them. */
 td.has-tip:not(.team-tip) { position: relative; }
@@ -1326,7 +1334,7 @@ td.has-tip:hover .cell-tip { display: block; }
 td.tip-below .cell-tip { bottom: auto; top: calc(100% + 6px); }
 td.tip-left .cell-tip { left: auto; right: 0; }
 /* Team-name hover: last five results with W/D/L chips */
-/* Lift the hovered team cell above the other frozen cells (z-index up to 5),
+/* Lift the hovered team cell above the other frozen cells (z-index up to 6),
    which otherwise paint over its tip row by row. */
 td.team-tip:hover { z-index: 10; text-decoration: underline dotted; text-underline-offset: 3px; }
 td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
@@ -1516,6 +1524,18 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
         width: 46px; white-space: nowrap !important;
         position: sticky; left: 346px; z-index: 1; background-color: inherit;
     }
+    /* Brazil freezes a sixth column: wins (W) before goal difference, as the
+       Brasileirão's first tiebreak. Same running-total offsets, one column on. */
+    .six-lead th:nth-child(1), .six-lead td:nth-child(1) { z-index: 6; }
+    .six-lead th:nth-child(2), .six-lead td:nth-child(2) { z-index: 5; }
+    .six-lead th:nth-child(3), .six-lead td:nth-child(3) { z-index: 4; }
+    .six-lead th:nth-child(4), .six-lead td:nth-child(4) { width: 42px; left: 300px; z-index: 3; }
+    .six-lead th:nth-child(5), .six-lead td:nth-child(5) { left: 342px; z-index: 2; }
+    .six-lead th:nth-child(6), .six-lead td:nth-child(6) {
+        width: 46px; white-space: nowrap !important;
+        position: sticky; left: 388px; z-index: 1; background-color: inherit;
+    }    /* Keep the hovered team cell's tip above the other frozen cells */
+    .six-lead td.team-tip:hover { z-index: 10; }
 }
 
 /* Mobile: fix first two columns when scrolling horizontally */
@@ -2019,17 +2039,18 @@ if os.path.exists(_table_file) and "GD" not in pos_pct_df.columns:
             _tbl["team"] = _tbl["team"].replace(_dp.mappings.get(league, {}))
         except Exception:
             pass
-        # Brazil shows wins in this column instead: the Brasileirão ranks teams level
-        # on points by wins first, so they say more there than goal difference
-        _gd = _tbl.drop_duplicates("team").set_index("team")["w" if league == "seriea_brazil" else "gd"]
-        _gd_col = pos_pct_df["TEAM"].map(_gd)
-        pos_pct_df.insert(pos_pct_df.columns.get_loc("GP") + 1, "GD", _gd_col.astype("Int64"))
+        _tbl = _tbl.drop_duplicates("team").set_index("team")
+        pos_pct_df.insert(pos_pct_df.columns.get_loc("GP") + 1, "GD", pos_pct_df["TEAM"].map(_tbl["gd"]).astype("Int64"))
+        # Brazil also shows wins, before goal difference: the Brasileirão ranks
+        # teams level on points by wins first, then goal difference
+        if league == "seriea_brazil":
+            pos_pct_df.insert(pos_pct_df.columns.get_loc("GP") + 1, "W", pos_pct_df["TEAM"].map(_tbl["w"]).astype("Int64"))
     except Exception:
         pass
 if "GD" not in pos_pct_df.columns:   # the frozen-column CSS assumes 5 leading columns, so always have one
     pos_pct_df.insert(pos_pct_df.columns.get_loc("GP") + 1, "GD", pd.array([pd.NA] * len(pos_pct_df), dtype="Int64"))
 # Standard league-table order: games played, goal difference, then points last
-_lead = ["POS", "TEAM", "GP", "GD", "PTS"]
+_lead = [c for c in ["POS", "TEAM", "GP", "W", "GD", "PTS"] if c in pos_pct_df.columns]
 pos_pct_df = pos_pct_df[_lead + [c for c in pos_pct_df.columns if c not in _lead]]
 
 # How far into the season the league is: a double round-robin is 2 x (teams - 1)
@@ -2215,8 +2236,7 @@ if pos_cols and zones:
 # 11️⃣ STYLE AND DISPLAY TABLE
 
 _labels = dict(COLUMN_LABELS[st.session_state.lang])
-if league == "seriea_brazil":
-    _labels["GD"] = WINS_LABEL[st.session_state.lang]
+_labels["W"] = WINS_LABEL[st.session_state.lang]
 styled_table, num_cols = style_probabilities_table(pos_pct_df, column_labels=_labels, zones=zones)
 zone_legend = "".join(
     f'<span><span class="swatch" style="background:{ZONE_COLORS[zone]}"></span>'
@@ -2226,7 +2246,7 @@ zone_legend = "".join(
 zone_legend = (f'<div class="zone-legend">{zone_legend}' + (f'<span class="zone-note">{t("zones_note")}</span>' if zone_legend else "")
                + f'<span class="table-note">{t("table_caption")}</span></div>')
 st.markdown(
-    f'<div class="table-card"><div class="table-wrapper">{add_cell_tooltips(styled_table.to_html(escape=False), pos_pct_df, load_recent_form(league, data_version), load_next_games(league, data_version))}</div>{zone_legend}</div>',
+    f'<div class="table-card"><div class="table-wrapper{" six-lead" if "W" in pos_pct_df.columns else ""}">{add_cell_tooltips(styled_table.to_html(escape=False), pos_pct_df, load_recent_form(league, data_version), load_next_games(league, data_version))}</div>{zone_legend}</div>',
     unsafe_allow_html=True
 )
 

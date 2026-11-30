@@ -6,6 +6,11 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ---
 
+## 30 November 2026
+
+- **Improved:** The Brasileirão table shows both wins and goal difference (it showed wins in place of goal difference), the first two tiebreaks there.
+- **Fixed:** A team with one game left showed "Next 1 games" in its hover; it now says "Next game".
+
 ## 27 November 2026
 
 - **Fixed:** The headline cards only list teams with some chance in that race. The expanded relegation card always showed eight teams, so when only seven could still go down (Brazil, 27 Nov), the eighth was a 0% team picked at random from the ties, such as 2nd-placed Palmeiras.
