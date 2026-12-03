@@ -6,6 +6,11 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ---
 
+## 3 December 2026
+
+- **Fixed:** The Brasileirão page crashed once the season finished, because the final table was read with one column too many.
+- **Fixed:** For a finished league, "Biggest changes", the ▲▼ changes and the trend chart now end at the final outcome (100% or 0%), instead of at the last run before the final round.
+
 ## 30 November 2026
 
 - **Improved:** The Brasileirão table shows both wins and goal difference (it showed wins in place of goal difference), the first two tiebreaks there.

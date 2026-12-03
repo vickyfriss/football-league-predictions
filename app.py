@@ -838,9 +838,14 @@ def load_history(league, data_version):
             counts = pd.read_csv(path)
         except Exception:
             continue
-        # A finished league is saved as its final table instead of counts
-        if counts.empty or "TEAM" in counts.columns:
+        if counts.empty:
             continue
+        # A finished league is saved as its final table instead of counts:
+        # each team finishes in its final position, so 100% there, 0% elsewhere
+        if "TEAM" in counts.columns:
+            final = counts.set_index("TEAM")["POS"].astype(int)
+            counts = pd.DataFrame({team: (np.arange(1, len(final) + 1) == pos).astype(float)
+                                   for team, pos in final.items()})
         pct = counts.div(counts.sum(axis=0), axis=1) * 100
         for metric, (first, last) in metrics.items():
             chance = pct.iloc[first - 1:last].sum()
@@ -2002,7 +2007,11 @@ else:
 # 10️⃣ PREPARE DATAFRAME
 
 if position_distribution_pct_all and league in position_distribution_pct_all:
-    pos_pct_df = position_distribution_pct_all[league].copy().reset_index()
+    pos_pct_df = position_distribution_pct_all[league].copy()
+    # A simulated league keeps POS..PTS in its index; a finished one is saved as
+    # its final table with them as columns already, and a plain row index that
+    # mustn't become a column
+    pos_pct_df = pos_pct_df.reset_index(drop="TEAM" in pos_pct_df.columns)
 else:
     pos_pct_df = pd.DataFrame(columns=["POS","TEAM","GP","PTS"])
 
