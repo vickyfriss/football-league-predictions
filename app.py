@@ -108,7 +108,7 @@ TRANSLATIONS = {
         "card_cutoff": "Top-{n} cut-off",
         "m_title": "Title",
         "m_top_ucl": "Top {n}",
-        "m_top_promotion": "Promotion",
+        "m_top_promotion": "Automatic promotion",
         "m_top_libertadores": "Libertadores",
         "m_playoff": "Top {n}",
         "m_relegation": "Relegation",
@@ -208,7 +208,7 @@ TRANSLATIONS = {
         "card_cutoff": "Corte: top {n}",
         "m_title": "Título",
         "m_top_ucl": "Top {n}",
-        "m_top_promotion": "Ascenso",
+        "m_top_promotion": "Ascenso directo",
         "m_top_libertadores": "Libertadores",
         "m_playoff": "Top {n}",
         "m_relegation": "Descenso",
@@ -308,7 +308,7 @@ TRANSLATIONS = {
         "card_cutoff": "Corte: top {n}",
         "m_title": "Título",
         "m_top_ucl": "Top {n}",
-        "m_top_promotion": "Acesso",
+        "m_top_promotion": "Acesso direto",
         "m_top_libertadores": "Libertadores",
         "m_playoff": "Top {n}",
         "m_relegation": "Rebaixamento",
@@ -408,7 +408,7 @@ TRANSLATIONS = {
         "card_cutoff": "Limite : top {n}",
         "m_title": "Titre",
         "m_top_ucl": "Top {n}",
-        "m_top_promotion": "Promotion",
+        "m_top_promotion": "Montée directe",
         "m_top_libertadores": "Libertadores",
         "m_playoff": "Top {n}",
         "m_relegation": "Relégation",
@@ -2455,6 +2455,13 @@ with st.container(key="trend_card"):
         data = history[history["metric"] == metric]
         now = data[data["day"] == data["day"].max()].set_index("team")["pct"].sort_values(ascending=False)
         defaults = list(now[now >= 0.5].index[:5]) or list(now.index[:2])
+        # Once the race is over every chance is 100% or 0%: show the teams that
+        # made it plus the two that missed out with the highest chance at any
+        # point this season (none that never got above 1%)
+        if now.isin([0, 100]).all():
+            made = list(now[now == 100].index)
+            peak = data.groupby("team")["pct"].max().drop(made, errors="ignore")
+            defaults = made + list(peak[peak > 1].sort_values(ascending=False).index[:2])
         options = [team for team in pos_pct_df["TEAM"] if team in now.index]
         teams = st.multiselect(t("trend_teams"), options, default=[team for team in defaults if team in options],
                                max_selections=len(TREND_COLORS), key=f"trend_teams_{league}_{metric}")

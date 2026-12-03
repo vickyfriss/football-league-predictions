@@ -10,6 +10,8 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 - **Fixed:** The Brasileirão page crashed once the season finished, because the final table was read with one column too many.
 - **Fixed:** For a finished league, "Biggest changes", the ▲▼ changes and the trend chart now end at the final outcome (100% or 0%), instead of at the last run before the final round.
+- **Improved:** Once a league has finished, "How the chances have moved" starts with the teams that made it (the champion, the top places or the relegated teams) plus the two that missed out with the highest chance at some point in the season.
+- **Improved:** In the Championship, the trend chart's and Biggest changes' "Promotion" is now "Automatic promotion", like the card, as the play-offs promote a team too.
 
 ## 30 November 2026
 
