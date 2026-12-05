@@ -1,5 +1,4 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-04T20:00:00Z,TIMED,Deportivo Alavés,RCD Espanyol de Barcelona
 2026-12-05T13:00:00Z,TIMED,Real Racing Club de Santander,RC Deportivo La Coruña
 2026-12-05T15:15:00Z,TIMED,Rayo Vallecano de Madrid,Levante UD
 2026-12-05T17:30:00Z,TIMED,Villarreal CF,Real Sociedad de Fútbol
@@ -24,9 +23,9 @@ utcDate,status,homeTeam,awayTeam
 2026-12-19T15:15:00Z,TIMED,Valencia CF,RCD Espanyol de Barcelona
 2026-12-19T17:30:00Z,TIMED,CA Osasuna,Villarreal CF
 2026-12-19T20:00:00Z,TIMED,FC Barcelona,Real Sociedad de Fútbol
-2026-12-20T00:00:00Z,SCHEDULED,Getafe CF,Levante UD
 2026-12-20T13:00:00Z,TIMED,Rayo Vallecano de Madrid,Málaga CF
 2026-12-20T15:15:00Z,TIMED,RC Celta de Vigo,Club Atlético de Madrid
+2026-12-20T17:30:00Z,TIMED,Getafe CF,Levante UD
 2026-12-20T17:30:00Z,TIMED,Deportivo Alavés,Elche CF
 2026-12-20T20:00:00Z,TIMED,RC Deportivo La Coruña,Real Madrid CF
 2026-12-21T20:00:00Z,TIMED,Athletic Club,Real Betis Balompié
