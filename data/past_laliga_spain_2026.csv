@@ -141,3 +141,7 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-02T18:00:00Z,23,FINISHED,Real Sociedad de Fútbol,Real Madrid CF,0,4,AWAY_TEAM
 2026-12-02T20:30:00Z,23,FINISHED,FC Barcelona,Club Atlético de Madrid,2,1,HOME_TEAM
 2026-12-04T20:00:00Z,15,FINISHED,Deportivo Alavés,RCD Espanyol de Barcelona,2,2,DRAW
+2026-12-05T13:00:00Z,15,FINISHED,Real Racing Club de Santander,RC Deportivo La Coruña,1,2,AWAY_TEAM
+2026-12-05T15:15:00Z,15,FINISHED,Rayo Vallecano de Madrid,Levante UD,2,1,HOME_TEAM
+2026-12-05T17:30:00Z,15,FINISHED,Villarreal CF,Real Sociedad de Fútbol,3,1,HOME_TEAM
+2026-12-05T20:00:00Z,15,FINISHED,FC Barcelona,RC Celta de Vigo,4,1,HOME_TEAM

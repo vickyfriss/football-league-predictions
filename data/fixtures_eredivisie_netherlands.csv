@@ -1,8 +1,6 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-06T11:15:00Z,TIMED,SC Heerenveen,SC Cambuur-Leeuwarden
-2026-12-06T13:30:00Z,TIMED,AFC Ajax,FC Utrecht
-2026-12-06T13:30:00Z,TIMED,Go Ahead Eagles,FC Twente '65
-2026-12-06T15:45:00Z,TIMED,ADO Den Haag,SBV Excelsior
+2026-12-06T13:30:00Z,IN_PLAY,AFC Ajax,FC Utrecht
+2026-12-06T13:30:00Z,IN_PLAY,Go Ahead Eagles,FC Twente '65
 2026-12-12T15:30:00Z,TIMED,FC Utrecht,Fortuna Sittard
 2026-12-12T17:45:00Z,TIMED,SC Heerenveen,Go Ahead Eagles
 2026-12-12T20:00:00Z,TIMED,PEC Zwolle,SBV Excelsior

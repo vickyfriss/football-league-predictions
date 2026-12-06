@@ -1,13 +1,6 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-05T12:30:00Z,TIMED,Chelsea FC,Liverpool FC
-2026-12-05T15:00:00Z,TIMED,Manchester United FC,Coventry City FC
-2026-12-05T15:00:00Z,TIMED,Leeds United FC,Ipswich Town FC
-2026-12-05T15:00:00Z,TIMED,AFC Bournemouth,Hull City AFC
-2026-12-05T15:00:00Z,TIMED,Aston Villa FC,Crystal Palace FC
-2026-12-05T17:30:00Z,TIMED,Nottingham Forest FC,Brighton & Hove Albion FC
-2026-12-05T20:00:00Z,TIMED,Brentford FC,Manchester City FC
-2026-12-06T14:00:00Z,TIMED,Newcastle United FC,Sunderland AFC
-2026-12-06T14:00:00Z,TIMED,Everton FC,Fulham FC
+2026-12-06T14:00:00Z,IN_PLAY,Newcastle United FC,Sunderland AFC
+2026-12-06T14:00:00Z,IN_PLAY,Everton FC,Fulham FC
 2026-12-06T16:30:00Z,TIMED,Tottenham Hotspur FC,Arsenal FC
 2026-12-12T15:00:00Z,TIMED,Ipswich Town FC,Newcastle United FC
 2026-12-12T15:00:00Z,TIMED,Liverpool FC,Leeds United FC
