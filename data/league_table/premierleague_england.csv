@@ -1,5 +1,5 @@
 position,team,gp,w,d,l,gf,ga,gd,pts
-1,Arsenal,13,9,3,1,20,10,10,30
+1,Arsenal,14,9,4,1,21,11,10,31
 2,Manchester City,14,8,3,3,27,17,10,27
 3,Liverpool,14,7,4,3,21,15,6,25
 4,Brighton & Hove Albion,14,7,3,4,26,10,16,24
@@ -8,14 +8,14 @@ position,team,gp,w,d,l,gf,ga,gd,pts
 7,Chelsea,14,7,1,6,27,24,3,22
 8,AFC Bournemouth,14,6,4,4,20,17,3,22
 9,Hull City,14,5,6,3,19,14,5,21
-10,Tottenham Hotspur,13,5,4,4,15,12,3,19
-11,Newcastle United,13,5,4,4,18,19,-1,19
-12,Aston Villa,14,4,7,3,21,23,-2,19
-13,Everton,13,4,5,4,14,17,-3,17
+10,Tottenham Hotspur,14,5,5,4,16,13,3,20
+11,Aston Villa,14,4,7,3,21,23,-2,19
+12,Newcastle United,14,5,4,5,18,20,-2,19
+13,Everton,14,4,6,4,16,19,-3,18
 14,Coventry City,14,5,0,9,16,27,-11,15
 15,Nottingham Forest,14,3,5,6,13,18,-5,14
-16,Fulham,13,2,6,5,13,16,-3,12
+16,Fulham,14,2,7,5,15,18,-3,13
 17,Ipswich Town,14,3,3,8,18,28,-10,12
-18,Manchester United,14,2,5,7,18,30,-12,11
-19,Sunderland,13,2,3,8,9,21,-12,9
+18,Sunderland,14,3,3,8,10,21,-11,12
+19,Manchester United,14,2,5,7,18,30,-12,11
 20,Crystal Palace,14,2,2,10,18,35,-17,8

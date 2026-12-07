@@ -1,12 +1,4 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-05T13:00:00Z,TIMED,Real Racing Club de Santander,RC Deportivo La Coruña
-2026-12-05T15:15:00Z,TIMED,Rayo Vallecano de Madrid,Levante UD
-2026-12-05T17:30:00Z,TIMED,Villarreal CF,Real Sociedad de Fútbol
-2026-12-05T20:00:00Z,TIMED,FC Barcelona,RC Celta de Vigo
-2026-12-06T13:00:00Z,TIMED,CA Osasuna,Elche CF
-2026-12-06T15:15:00Z,TIMED,Athletic Club,Real Madrid CF
-2026-12-06T17:30:00Z,TIMED,Getafe CF,Valencia CF
-2026-12-06T20:00:00Z,TIMED,Club Atlético de Madrid,Real Betis Balompié
 2026-12-07T20:00:00Z,TIMED,Sevilla FC,Málaga CF
 2026-12-09T19:00:00Z,TIMED,Rayo Vallecano de Madrid,Athletic Club
 2026-12-11T20:00:00Z,TIMED,Elche CF,Sevilla FC
@@ -29,16 +21,16 @@ utcDate,status,homeTeam,awayTeam
 2026-12-20T17:30:00Z,TIMED,Deportivo Alavés,Elche CF
 2026-12-20T20:00:00Z,TIMED,RC Deportivo La Coruña,Real Madrid CF
 2026-12-21T20:00:00Z,TIMED,Athletic Club,Real Betis Balompié
-2027-01-03T00:00:00Z,SCHEDULED,Real Madrid CF,Getafe CF
-2027-01-03T00:00:00Z,SCHEDULED,Real Sociedad de Fútbol,CA Osasuna
-2027-01-03T00:00:00Z,SCHEDULED,Levante UD,Valencia CF
-2027-01-03T00:00:00Z,SCHEDULED,Real Racing Club de Santander,Athletic Club
-2027-01-03T00:00:00Z,SCHEDULED,Málaga CF,Elche CF
-2027-01-03T00:00:00Z,SCHEDULED,Real Betis Balompié,Deportivo Alavés
-2027-01-03T00:00:00Z,SCHEDULED,RC Celta de Vigo,RC Deportivo La Coruña
-2027-01-03T00:00:00Z,SCHEDULED,RCD Espanyol de Barcelona,FC Barcelona
-2027-01-03T00:00:00Z,SCHEDULED,Villarreal CF,Sevilla FC
-2027-01-03T00:00:00Z,SCHEDULED,Rayo Vallecano de Madrid,Club Atlético de Madrid
+2027-01-02T13:00:00Z,TIMED,Rayo Vallecano de Madrid,Club Atlético de Madrid
+2027-01-02T15:15:00Z,TIMED,Levante UD,Valencia CF
+2027-01-02T17:30:00Z,TIMED,Real Sociedad de Fútbol,CA Osasuna
+2027-01-02T20:00:00Z,TIMED,RCD Espanyol de Barcelona,FC Barcelona
+2027-01-03T13:00:00Z,TIMED,Villarreal CF,Sevilla FC
+2027-01-03T15:15:00Z,TIMED,Real Madrid CF,Getafe CF
+2027-01-03T17:30:00Z,TIMED,Real Racing Club de Santander,Athletic Club
+2027-01-03T17:30:00Z,TIMED,Málaga CF,Elche CF
+2027-01-03T20:00:00Z,TIMED,RC Celta de Vigo,RC Deportivo La Coruña
+2027-01-04T20:00:00Z,TIMED,Real Betis Balompié,Deportivo Alavés
 2027-01-10T00:00:00Z,SCHEDULED,Athletic Club,Villarreal CF
 2027-01-10T00:00:00Z,SCHEDULED,Elche CF,Getafe CF
 2027-01-10T00:00:00Z,SCHEDULED,Real Madrid CF,Levante UD
