@@ -1,24 +1,24 @@
 position,team,gp,w,d,l,gf,ga,gd,pts
-1,Wolverhampton Wanderers,19,11,5,3,35,20,15,38
-2,West Bromwich Albion,19,11,5,3,31,18,13,38
-3,Stoke City,19,12,2,5,28,20,8,38
-4,Middlesbrough,19,10,6,3,35,23,12,36
-5,Swansea City,19,10,3,6,32,24,8,33
-6,Birmingham City,19,9,5,5,33,21,12,32
+1,Wolverhampton Wanderers,20,12,5,3,36,20,16,41
+2,Middlesbrough,20,11,6,3,37,23,14,39
+3,West Bromwich Albion,20,11,6,3,32,19,13,39
+4,Stoke City,19,12,2,5,28,20,8,38
+5,Birmingham City,20,9,6,5,36,24,12,33
+6,Swansea City,20,10,3,7,33,26,7,33
 7,Southampton,19,10,5,4,35,20,15,31
-8,Queens Park Rangers,19,7,8,4,27,21,6,29
-9,West Ham United,19,7,7,5,40,26,14,28
-10,Sheffield United,19,7,7,5,28,22,6,28
-11,Blackburn Rovers,19,8,4,7,27,28,-1,28
-12,Norwich City,19,8,3,8,37,28,9,27
-13,Wrexham,19,6,8,5,22,22,0,26
-14,Portsmouth,19,7,5,7,22,22,0,26
-15,Bolton Wanderers,19,7,3,9,29,36,-7,24
-16,Charlton Athletic,19,6,5,8,20,27,-7,23
-17,Millwall,19,6,3,10,26,32,-6,21
-18,Cardiff City,19,5,6,8,31,38,-7,21
+8,Sheffield United,20,7,8,5,30,24,6,29
+9,Queens Park Rangers,20,7,8,5,27,22,5,29
+10,Wrexham,20,7,8,5,24,22,2,29
+11,Blackburn Rovers,20,8,5,7,29,30,-1,29
+12,West Ham United,20,7,7,6,40,28,12,28
+13,Norwich City,20,8,4,8,39,30,9,28
+14,Bolton Wanderers,20,8,3,9,31,37,-6,27
+15,Portsmouth,19,7,5,7,22,22,0,26
+16,Charlton Athletic,20,6,5,9,20,29,-9,23
+17,Millwall,20,6,4,10,28,34,-6,22
+18,Cardiff City,20,5,7,8,32,39,-7,22
 19,Bristol City,19,5,4,10,19,32,-13,19
-20,Watford,19,4,4,11,14,30,-16,16
+20,Watford,20,4,5,11,17,33,-16,17
 21,Lincoln City,19,4,4,11,17,34,-17,16
 22,Burnley,19,2,9,8,26,36,-10,15
 23,Preston North End,19,3,5,11,20,33,-13,14
