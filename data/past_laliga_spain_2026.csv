@@ -150,4 +150,4 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-06T17:30:00Z,15,FINISHED,Getafe CF,Valencia CF,0,3,AWAY_TEAM
 2026-12-06T20:00:00Z,15,FINISHED,Club Atlético de Madrid,Real Betis Balompié,5,6,AWAY_TEAM
 2026-12-07T20:00:00Z,15,FINISHED,Sevilla FC,Málaga CF,6,1,HOME_TEAM
-2026-12-09T19:00:00Z,8,FINISHED,Rayo Vallecano de Madrid,Athletic Club,0,5,AWAY_TEAM
+2026-12-09T19:00:00Z,8,FINISHED,Rayo Vallecano de Madrid,Athletic Club,0,0,DRAW
