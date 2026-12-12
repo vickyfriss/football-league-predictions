@@ -115,3 +115,5 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-06T18:00:00Z,13,FINISHED,GD Estoril Praia,Vitória SC,0,0,DRAW
 2026-12-06T20:30:00Z,13,FINISHED,FC Famalicão,Académico de Viseu FC,3,1,HOME_TEAM
 2026-12-07T20:15:00Z,13,FINISHED,FC Alverca,Moreirense FC,4,2,HOME_TEAM
+2026-12-11T20:15:00Z,14,FINISHED,Académico de Viseu FC,FC Arouca,1,1,DRAW
+2026-12-12T15:30:00Z,14,FINISHED,GD Estoril Praia,CD Santa Clara,2,0,HOME_TEAM

@@ -1,10 +1,9 @@
 utcDate,status,homeTeam,awayTeam
 2026-12-11T19:45:00Z,TIMED,AJ Auxerre,Toulouse FC
-2026-12-12T16:15:00Z,TIMED,Paris Saint-Germain FC,Paris FC
-2026-12-12T19:45:00Z,TIMED,OGC Nice,Racing Club de Lens
-2026-12-12T19:45:00Z,TIMED,Angers SCO,RC Strasbourg Alsace
-2026-12-12T19:45:00Z,TIMED,Stade Brestois 29,ES Troyes AC
-2026-12-12T19:45:00Z,TIMED,Le Havre AC,Le Mans FC
+2026-12-12T19:45:00Z,IN_PLAY,OGC Nice,Racing Club de Lens
+2026-12-12T19:45:00Z,IN_PLAY,Angers SCO,RC Strasbourg Alsace
+2026-12-12T19:45:00Z,IN_PLAY,Stade Brestois 29,ES Troyes AC
+2026-12-12T19:45:00Z,IN_PLAY,Le Havre AC,Le Mans FC
 2026-12-13T14:00:00Z,TIMED,FC Lorient,Lille OSC
 2026-12-13T16:15:00Z,TIMED,Stade Rennais FC 1901,AS Monaco FC
 2026-12-13T19:45:00Z,TIMED,Olympique Lyonnais,Olympique de Marseille

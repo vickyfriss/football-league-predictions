@@ -1,25 +1,25 @@
 position,team,gp,w,d,l,gf,ga,gd,pts
-1,Wolverhampton Wanderers,20,12,5,3,36,20,16,41
-2,Middlesbrough,20,11,6,3,37,23,14,39
-3,West Bromwich Albion,20,11,6,3,32,19,13,39
-4,Stoke City,20,12,2,6,28,22,6,38
-5,Birmingham City,20,9,6,5,36,24,12,33
-6,Swansea City,20,10,3,7,33,26,7,33
-7,Southampton,20,10,6,4,36,21,15,32
-8,Bolton Wanderers,21,9,3,9,32,37,-5,30
-9,Sheffield United,20,7,8,5,30,24,6,29
-10,Queens Park Rangers,20,7,8,5,27,22,5,29
-11,Wrexham,21,7,8,6,24,23,1,29
-12,Portsmouth,20,8,5,7,23,22,1,29
-13,Blackburn Rovers,20,8,5,7,29,30,-1,29
-14,West Ham United,20,7,7,6,40,28,12,28
+1,Middlesbrough,21,12,6,3,40,24,16,42
+2,Wolverhampton Wanderers,21,12,6,3,37,21,16,42
+3,Stoke City,21,13,2,6,29,22,7,41
+4,West Bromwich Albion,21,11,6,4,32,20,12,39
+5,Birmingham City,21,10,6,5,37,24,13,36
+6,Swansea City,21,10,4,7,34,27,7,34
+7,Southampton,21,10,6,5,37,25,12,32
+8,Sheffield United,21,8,8,5,33,24,9,32
+9,Queens Park Rangers,21,8,8,5,30,24,6,32
+10,West Ham United,21,8,7,6,42,28,14,31
+11,Bolton Wanderers,21,9,3,9,32,37,-5,30
+12,Wrexham,21,7,8,6,24,23,1,29
+13,Portsmouth,21,8,5,8,23,23,0,29
+14,Blackburn Rovers,21,8,5,8,29,31,-2,29
 15,Norwich City,20,8,4,8,39,30,9,28
-16,Charlton Athletic,20,6,5,9,20,29,-9,23
-17,Millwall,20,6,4,10,28,34,-6,22
-18,Cardiff City,20,5,7,8,32,39,-7,22
+16,Cardiff City,21,6,7,8,36,40,-4,25
+17,Charlton Athletic,21,6,6,9,21,30,-9,24
+18,Millwall,21,6,5,10,29,35,-6,23
 19,Lincoln City,20,5,4,11,19,34,-15,19
-20,Bristol City,20,5,4,11,19,35,-16,19
-21,Watford,20,4,5,11,17,33,-16,17
-22,Burnley,20,2,10,8,27,37,-10,16
-23,Derby County,20,3,6,11,18,36,-18,15
-24,Preston North End,20,3,5,12,20,34,-14,14
+20,Bristol City,21,5,4,12,19,37,-18,19
+21,Derby County,21,4,6,11,19,36,-17,18
+22,Watford,21,4,5,12,19,36,-17,17
+23,Burnley,21,2,10,9,27,40,-13,16
+24,Preston North End,21,3,5,13,21,37,-16,14

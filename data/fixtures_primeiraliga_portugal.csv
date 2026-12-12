@@ -1,8 +1,7 @@
 utcDate,status,homeTeam,awayTeam
 2026-12-11T20:15:00Z,TIMED,Académico de Viseu FC,FC Arouca
-2026-12-12T15:30:00Z,TIMED,GD Estoril Praia,CD Santa Clara
-2026-12-12T18:00:00Z,TIMED,CS Marítimo,Rio Ave FC
-2026-12-12T20:30:00Z,TIMED,Gil Vicente FC,Sporting Clube de Portugal
+2026-12-12T18:00:00Z,FINISHED,CS Marítimo,Rio Ave FC
+2026-12-12T20:30:00Z,IN_PLAY,Gil Vicente FC,Sporting Clube de Portugal
 2026-12-13T15:30:00Z,TIMED,Casa Pia AC,CD Nacional
 2026-12-13T15:30:00Z,TIMED,Moreirense FC,FC Famalicão
 2026-12-13T18:00:00Z,TIMED,Vitória SC,FC Alverca
