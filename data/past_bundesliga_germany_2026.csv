@@ -107,6 +107,7 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-05T17:30:00Z,12,FINISHED,Eintracht Frankfurt,SV Werder Bremen,2,1,HOME_TEAM
 2026-12-06T14:30:00Z,12,FINISHED,FC Schalke 04,Borussia Dortmund,0,1,AWAY_TEAM
 2026-12-06T16:30:00Z,12,FINISHED,SV 07 Elversberg,VfB Stuttgart,5,2,HOME_TEAM
+2026-12-11T19:30:00Z,13,FINISHED,Hamburger SV,FC Schalke 04,1,3,AWAY_TEAM
 2026-12-12T14:30:00Z,13,FINISHED,Borussia Dortmund,FC Augsburg,4,2,HOME_TEAM
 2026-12-12T14:30:00Z,13,FINISHED,1. FC Köln,RB Leipzig,4,1,HOME_TEAM
 2026-12-12T14:30:00Z,13,FINISHED,SC Paderborn 07,SV 07 Elversberg,1,4,AWAY_TEAM
