@@ -119,3 +119,5 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-12T15:30:00Z,14,FINISHED,GD Estoril Praia,CD Santa Clara,2,0,HOME_TEAM
 2026-12-12T18:00:00Z,14,FINISHED,CS Marítimo,Rio Ave FC,1,2,AWAY_TEAM
 2026-12-12T20:30:00Z,14,FINISHED,Gil Vicente FC,Sporting Clube de Portugal,0,4,AWAY_TEAM
+2026-12-13T15:30:00Z,14,FINISHED,Casa Pia AC,CD Nacional,0,1,AWAY_TEAM
+2026-12-13T15:30:00Z,14,FINISHED,Moreirense FC,FC Famalicão,2,2,DRAW
