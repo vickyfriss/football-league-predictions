@@ -93,8 +93,8 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-11-21T16:15:00Z,11,FINISHED,OGC Nice,Paris Saint-Germain FC,2,3,AWAY_TEAM
 2026-11-21T19:45:00Z,11,FINISHED,RC Strasbourg Alsace,Stade Brestois 29,0,1,AWAY_TEAM
 2026-11-21T19:45:00Z,11,FINISHED,Lille OSC,Olympique Lyonnais,0,1,AWAY_TEAM
-2026-11-21T19:45:00Z,11,FINISHED,Racing Club de Lens,Toulouse FC,1,1,DRAW
 2026-11-21T19:45:00Z,11,FINISHED,AS Monaco FC,AJ Auxerre,1,1,DRAW
+2026-11-21T19:45:00Z,11,FINISHED,Racing Club de Lens,Toulouse FC,1,1,DRAW
 2026-11-22T14:00:00Z,11,FINISHED,Paris FC,Angers SCO,4,0,HOME_TEAM
 2026-11-22T16:15:00Z,11,FINISHED,FC Lorient,Stade Rennais FC 1901,1,1,DRAW
 2026-11-22T19:45:00Z,11,FINISHED,Olympique de Marseille,Le Mans FC,2,3,AWAY_TEAM
@@ -124,3 +124,4 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-12T19:45:00Z,14,FINISHED,Le Havre AC,Le Mans FC,2,0,HOME_TEAM
 2026-12-13T14:00:00Z,14,FINISHED,FC Lorient,Lille OSC,2,0,HOME_TEAM
 2026-12-13T16:15:00Z,14,FINISHED,Stade Rennais FC 1901,AS Monaco FC,4,2,HOME_TEAM
+2026-12-13T19:45:00Z,14,FINISHED,Olympique Lyonnais,Olympique de Marseille,1,2,AWAY_TEAM

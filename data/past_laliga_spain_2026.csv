@@ -158,3 +158,5 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-12T20:00:00Z,16,FINISHED,Real Betis Balompié,Real Racing Club de Santander,1,1,DRAW
 2026-12-13T13:00:00Z,16,FINISHED,Club Atlético de Madrid,Valencia CF,2,2,DRAW
 2026-12-13T15:15:00Z,16,FINISHED,RC Deportivo La Coruña,Athletic Club,1,1,DRAW
+2026-12-13T17:30:00Z,16,FINISHED,Real Sociedad de Fútbol,Getafe CF,2,0,HOME_TEAM
+2026-12-13T20:00:00Z,16,FINISHED,Real Madrid CF,CA Osasuna,5,0,HOME_TEAM
