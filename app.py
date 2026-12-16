@@ -165,9 +165,9 @@ TRANSLATIONS = {
         "step7_title": "Final positions:",
         "step7_desc": "how often each team finished in each place",
         "about_title": "About me",
-        "about_p1": "Hi, I’m <b>Victoria Friss de Kereki</b>, <b>Football Data Analyst</b> @ SkillCorner.",
+        "about_p1": "Hi, I’m <b>Victoria Friss de Kereki</b>, <b>Football Data Analyst</b> @ <a href=\"https://skillcorner.com\" target=\"_blank\">SkillCorner</a>.",
         "about_p2": "The Football League Simulator is a personal project. It started as a fairly simple idea: take a league table, play the rest of the season thousands of times using calculated win/draw/loss probabilities, and see where every team ends up. It kept growing from there. Today it covers nine leagues, blends past results with betting odds, shows how every team’s chances move week by week, and updates itself twice a day.",
-        "about_p3": "I write about how I build it, and about other football analytics projects, on <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_p3": "I write about the Simulator and my other football analytics projects on <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>, and about some of my work at SkillCorner on the <a href=\"https://skillcorner.com/news-analysis\" target=\"_blank\">SkillCorner website</a>.",
         "about_cta": "Want to talk football data? Get in touch.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Built with Python & Streamlit",
     },
@@ -262,9 +262,9 @@ TRANSLATIONS = {
         "step7_title": "Posiciones finales:",
         "step7_desc": "cuántas veces terminó cada equipo en cada puesto",
         "about_title": "Sobre mí",
-        "about_p1": "Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b> @ SkillCorner.",
+        "about_p1": "Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b> @ <a href=\"https://skillcorner.com\" target=\"_blank\">SkillCorner</a>.",
         "about_p2": "El Simulador de Ligas de Fútbol es un proyecto personal. Empezó como una idea bastante simple: tomar una tabla de liga, jugar el resto de la temporada miles de veces con probabilidades calculadas de victoria, empate y derrota, y ver dónde termina cada equipo. A partir de ahí no paró de crecer. Hoy cubre nueve ligas, combina resultados pasados con cuotas de apuestas, muestra cómo cambian las probabilidades de cada equipo semana a semana y se actualiza solo dos veces al día.",
-        "about_p3": "Escribo sobre cómo lo construyo, y sobre otros proyectos de análisis de fútbol, en <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_p3": "Escribo sobre el Simulador y mis otros proyectos de análisis de fútbol en <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>, y sobre parte de mi trabajo en SkillCorner en la <a href=\"https://skillcorner.com/news-analysis\" target=\"_blank\">web de SkillCorner</a>.",
         "about_cta": "¿Quieres hablar de datos de fútbol? Escríbeme.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Hecho con Python y Streamlit",
     },
@@ -359,9 +359,9 @@ TRANSLATIONS = {
         "step7_title": "Posições finais:",
         "step7_desc": "quantas vezes cada time terminou em cada posição",
         "about_title": "Sobre mim",
-        "about_p1": "Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b> @ SkillCorner.",
+        "about_p1": "Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b> @ <a href=\"https://skillcorner.com\" target=\"_blank\">SkillCorner</a>.",
         "about_p2": "O Simulador de Ligas de Futebol é um projeto pessoal. Começou como uma ideia bem simples: pegar a tabela de uma liga, jogar o resto da temporada milhares de vezes com probabilidades calculadas de vitória, empate e derrota, e ver onde cada time termina. A partir daí, não parou de crescer. Hoje cobre nove ligas, combina resultados anteriores com odds de apostas, mostra como as chances de cada time mudam semana a semana e se atualiza sozinho duas vezes por dia.",
-        "about_p3": "Escrevo sobre como o construo, e sobre outros projetos de análise de futebol, no <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_p3": "Escrevo sobre o Simulador e meus outros projetos de análise de futebol no <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>, e sobre parte do meu trabalho na SkillCorner no <a href=\"https://skillcorner.com/news-analysis\" target=\"_blank\">site da SkillCorner</a>.",
         "about_cta": "Quer conversar sobre dados de futebol? Fale comigo.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Feito com Python e Streamlit",
     },
@@ -456,9 +456,9 @@ TRANSLATIONS = {
         "step7_title": "Positions finales :",
         "step7_desc": "combien de fois chaque équipe a fini à chaque place",
         "about_title": "À propos de moi",
-        "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, <b>analyste de données football</b> @ SkillCorner.",
+        "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, <b>analyste de données football</b> @ <a href=\"https://skillcorner.com\" target=\"_blank\">SkillCorner</a>.",
         "about_p2": "Le Simulateur de Ligues de Football est un projet personnel. Au départ, l’idée était assez simple : prendre un classement, jouer le reste de la saison des milliers de fois avec des probabilités calculées de victoire, nul et défaite, et voir où finit chaque équipe. Il n’a pas cessé de grandir depuis. Aujourd’hui, il couvre neuf championnats, combine les résultats passés et les cotes des paris, montre comment les chances de chaque équipe évoluent semaine après semaine et se met à jour tout seul deux fois par jour.",
-        "about_p3": "J’écris sur la façon dont je le construis, et sur d’autres projets d’analyse football, sur <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_p3": "J’écris sur le Simulateur et mes autres projets d’analyse football sur <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>, et sur une partie de mon travail chez SkillCorner sur le <a href=\"https://skillcorner.com/news-analysis\" target=\"_blank\">site de SkillCorner</a>.",
         "about_cta": "Envie de parler de données football ? Écrivez-moi.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Créé avec Python et Streamlit",
     },
@@ -553,9 +553,9 @@ TRANSLATIONS = {
         "step7_title": "Posizioni finali:",
         "step7_desc": "quante volte ogni squadra è finita in ogni posizione",
         "about_title": "Chi Sono",
-        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati calcistici</b> @ SkillCorner.",
+        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati calcistici</b> @ <a href=\"https://skillcorner.com\" target=\"_blank\">SkillCorner</a>.",
         "about_p2": "Il Simulatore di Campionati di Calcio è un progetto personale. È nato da un’idea piuttosto semplice: prendere una classifica, giocare il resto della stagione migliaia di volte con probabilità calcolate di vittoria, pareggio e sconfitta, e vedere dove finisce ogni squadra. Da lì non ha smesso di crescere. Oggi copre nove campionati, combina i risultati passati con le quote delle scommesse, mostra come cambiano le probabilità di ogni squadra settimana dopo settimana e si aggiorna da solo due volte al giorno.",
-        "about_p3": "Scrivo di come lo costruisco, e di altri progetti di analisi calcistica, su <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_p3": "Scrivo del Simulatore e dei miei altri progetti di analisi calcistica su <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>, e di parte del mio lavoro in SkillCorner sul <a href=\"https://skillcorner.com/news-analysis\" target=\"_blank\">sito di SkillCorner</a>.",
         "about_cta": "Vuoi parlare di dati sul calcio? Scrivimi.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Realizzato con Python e Streamlit",
     },
@@ -1209,7 +1209,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 
 /* Between phone and desktop, the title would run into the language pills in
    the top-right corner: start it below them */
-@media (min-width: 601px) and (max-width: 1100px) {
+@media (min-width: 601px) and (max-width: 1320px) {
     .hero-banner { padding-top: 56px; }
 }
 @media (max-width: 600px) {
@@ -1282,7 +1282,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .method-flow {
     display: grid;
     grid-template-columns: repeat(8, 1fr);
-    max-width: 1200px;
+    max-width: 880px;
     margin: 32px auto 8px;
 }
 .flow-step { position: relative; padding: 0 6px; text-align: center; cursor: default; outline: none; }
@@ -1301,7 +1301,8 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     transition: background-color 0.15s ease, color 0.15s ease;
 }
 .flow-step:hover .flow-num, .flow-step:focus .flow-num { background-color: var(--accent-text); color: #fff; }
-.flow-title { display: block; margin-top: 10px; font-size: 14px; font-weight: 700; line-height: 1.3; color: var(--text-main); }
+/* One word per line ("Betting / odds"), so the row stays compact */
+.flow-title { display: block; width: min-content; margin: 10px auto 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: var(--text-main); }
 .flow-tip {
     position: absolute; top: 100%; left: 50%; transform: translateX(-50%); z-index: 5;
     width: 250px; margin-top: 10px; padding: 12px 14px;
@@ -1327,7 +1328,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     .method-flow { grid-template-columns: 1fr; row-gap: 14px; }
     .flow-step { display: grid; grid-template-columns: 36px 1fr; column-gap: 12px; text-align: left; }
     .flow-step::before { display: none; }
-    .flow-title { margin-top: 7px; }
+    .flow-title { width: auto; margin: 7px 0 0; }
     .flow-tip {
         position: static; grid-column: 2; width: auto; transform: none; margin: 2px 0 0; padding: 0;
         background: none; border: 0; box-shadow: none; opacity: 1; visibility: visible;
@@ -1360,12 +1361,13 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .about-band .icon-row { margin-top: 20px; }
 
-/* Small white chip behind each social icon in the About Me footer -- icons are
-   fixed-black PNGs, so they need a guaranteed-light backdrop in any theme. */
+/* Small white chip behind each contact icon in the About Me footer. The icons
+   are inline SVGs (sharp on any screen) drawn in the chip's dark colour, so
+   they need the guaranteed-light backdrop in any theme. */
 .icon-chip {
     display: inline-flex; align-items: center; justify-content: center;
     width: 40px; height: 40px; margin: 0 8px;
-    background: #ffffff; border-radius: 50%;
+    background: #ffffff; border-radius: 50%; color: #1f1f1f;
     box-shadow: 0 1px 3px rgba(0,0,0,0.15);
     text-decoration: none; transition: transform 0.2s ease;
 }
@@ -1883,7 +1885,9 @@ header { display: none; }
 .st-key-lang_switcher {
     position: absolute;
     top: 14px;
-    right: 20px;
+    /* The page's own side margin (Streamlit's 5rem block padding), so the
+       buttons line up with the right edge of the league buttons and cards */
+    right: 5rem;
     z-index: 101;
     width: 274px;
 }
@@ -2705,18 +2709,10 @@ st.markdown(f"""
 <p>{t("about_p3")}</p>
 <p class="about-cta-text">{t("about_cta")}</p>
 <div class="icon-row">
-<a href="mailto:vicky_friss@hotmail.com" class="icon-chip">
-  <img src="https://img.icons8.com/ios-filled/20/000000/new-post.png"/>
-</a>
-<a href="https://www.linkedin.com/in/victoria-friss-de-kereki/" target="_blank" class="icon-chip">
-  <img src="https://img.icons8.com/ios-filled/20/000000/linkedin.png"/>
-</a>
-<a href="https://medium.com/@vickyfrissdekereki" target="_blank" class="icon-chip">
-  <img src="https://img.icons8.com/ios-filled/20/000000/medium-monogram.png"/>
-</a>
-<a href="https://github.com/vickyfriss" target="_blank" class="icon-chip">
-  <img src="https://img.icons8.com/ios-filled/20/000000/github.png"/>
-</a>
+<a href="https://www.linkedin.com/in/victoria-friss-de-kereki/" target="_blank" class="icon-chip" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+<a href="https://medium.com/@vickyfrissdekereki" target="_blank" class="icon-chip" aria-label="Medium"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></a>
+<a href="https://github.com/vickyfriss" target="_blank" class="icon-chip" aria-label="GitHub"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+<a href="mailto:vicky_friss@hotmail.com" class="icon-chip" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a>
 </div>
 </div>
 </div>
