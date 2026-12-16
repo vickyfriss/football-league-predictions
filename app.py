@@ -179,10 +179,10 @@ TRANSLATIONS = {
         "step7_title": "Final Positions:",
         "step7_desc": "Aggregate the simulation results into probability distributions.",
         "about_title": "About me",
-        "about_p1": 'Hi, I’m <b>Victoria Friss de Kereki</b>, a <b>Football Data Analyst</b> turning football data into <b>data-driven insights</b>, with a growing focus on probabilistic modelling and simulation.',
-        "about_p2": "I build <b>data-driven insights</b>, <b>probabilistic simulations</b>, and <b>predictive models</b> to help sports organisations and analysts make informed decisions backed by data.",
-        "about_p3": 'My work can be explored on <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, where I share projects on football analytics, player performance, and simulations.',
-        "about_cta": "Interested in collaborating or discussing sports analytics? <br><b>Let’s connect!</b>",
+        "about_p1": "Hi, I’m <b>Victoria Friss de Kereki</b>, a <b>Football Data Analyst</b>.",
+        "about_p2": "The Football League Simulator is my side project. It started as a notebook and now updates itself twice a day for nine leagues.",
+        "about_p3": "I write about how I build it, and about other football analytics projects, on <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_cta": "Want to talk football data? Get in touch.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Built with Python & Streamlit",
     },
     "es": {
@@ -276,10 +276,10 @@ TRANSLATIONS = {
         "step7_title": "Posiciones Finales:",
         "step7_desc": "Resume los resultados de la simulación en distribuciones de probabilidad.",
         "about_title": "Sobre mí",
-        "about_p1": 'Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b> que transforma datos futbolísticos en <b>insights valiosos</b>, con un enfoque creciente en modelado probabilístico y simulación.',
-        "about_p2": "Construyo <b>insights basados en datos</b>, <b>simulaciones probabilísticas</b> y <b>modelos predictivos</b> para ayudar a organizaciones deportivas y analistas a tomar decisiones más informadas.",
-        "about_p3": 'Puedes explorar mi trabajo en <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, donde comparto proyectos sobre análisis de fútbol, rendimiento de jugadores y simulaciones.',
-        "about_cta": "¿Interesado(a) en colaborar o hablar sobre análisis deportivo? <br><b>¡Conectemos!</b>",
+        "about_p1": "Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b>.",
+        "about_p2": "El Simulador de Ligas de Fútbol es mi proyecto personal. Empezó como un notebook y ahora se actualiza solo dos veces al día para nueve ligas.",
+        "about_p3": "Escribo sobre cómo lo construyo, y sobre otros proyectos de análisis de fútbol, en <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_cta": "¿Quieres hablar de datos de fútbol? Escríbeme.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Hecho con Python y Streamlit",
     },
     "pt-BR": {
@@ -373,10 +373,10 @@ TRANSLATIONS = {
         "step7_title": "Posições Finais:",
         "step7_desc": "Resume os resultados da simulação em distribuições de probabilidade.",
         "about_title": "Sobre mim",
-        "about_p1": 'Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b> que transforma dados do futebol em <b>insights valiosos</b>, com foco crescente em modelagem probabilística e simulação.',
-        "about_p2": "Eu crio <b>insights orientados por dados</b>, <b>simulações probabilísticas</b> e <b>modelos preditivos</b> para ajudar organizações esportivas e analistas a tomar decisões mais informadas.",
-        "about_p3": 'Você pode conhecer meu trabalho no <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, onde compartilho projetos sobre análise de futebol, desempenho de jogadores e simulações.',
-        "about_cta": "Interessado(a) em colaborar ou discutir análise esportiva? <br><b>Vamos nos conectar!</b>",
+        "about_p1": "Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b>.",
+        "about_p2": "O Simulador de Ligas de Futebol é meu projeto pessoal. Começou como um notebook e agora se atualiza sozinho duas vezes por dia para nove ligas.",
+        "about_p3": "Escrevo sobre como o construo, e sobre outros projetos de análise de futebol, no <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_cta": "Quer conversar sobre dados de futebol? Fale comigo.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Feito com Python e Streamlit",
     },
     "fr": {
@@ -470,10 +470,10 @@ TRANSLATIONS = {
         "step7_title": "Positions Finales :",
         "step7_desc": "Agrège les résultats de la simulation en distributions de probabilité.",
         "about_title": "À propos de moi",
-        "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, une <b>analyste de données</b> spécialisée en football, qui transforme les données du jeu en <b>insights précieux</b>, avec un intérêt croissant pour la modélisation probabiliste et la simulation.",
-        "about_p2": "Je conçois des <b>insights basés sur les données</b>, des <b>simulations probabilistes</b> et des <b>modèles prédictifs</b> pour aider les organisations sportives et les analystes à prendre des décisions plus éclairées.",
-        "about_p3": 'Vous pouvez découvrir mon travail sur <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, où je partage des projets sur l\'analyse du football, la performance des joueurs et les simulations.',
-        "about_cta": "Intéressé(e) par une collaboration ou une discussion sur l'analyse sportive ? <br><b>Connectons-nous !</b>",
+        "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, <b>analyste de données football</b>.",
+        "about_p2": "Le Simulateur de Ligues de Football est mon projet personnel. Il a commencé comme un notebook et se met maintenant à jour tout seul deux fois par jour pour neuf championnats.",
+        "about_p3": "J’écris sur la façon dont je le construis, et sur d’autres projets d’analyse football, sur <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_cta": "Envie de parler de données football ? Écrivez-moi.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Créé avec Python et Streamlit",
     },
     "it": {
@@ -567,10 +567,10 @@ TRANSLATIONS = {
         "step7_title": "Posizioni Finali:",
         "step7_desc": "Aggrega i risultati delle simulazioni in distribuzioni di probabilità.",
         "about_title": "Chi Sono",
-        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati</b> specializzata nel calcio, che trasforma i dati del gioco in <b>insight preziosi</b>, con un interesse crescente per la modellazione probabilistica e la simulazione.",
-        "about_p2": "Sviluppo <b>analisi basate sui dati</b>, <b>simulazioni probabilistiche</b> e <b>modelli predittivi</b> per aiutare organizzazioni sportive e analisti a prendere decisioni più informate.",
-        "about_p3": 'Puoi scoprire il mio lavoro su <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, dove condivido progetti di analisi calcistica, prestazioni dei giocatori e simulazioni.',
-        "about_cta": "Ti interessa collaborare o parlare di analisi sportiva? <br><b>Mettiamoci in contatto!</b>",
+        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati calcistici</b>.",
+        "about_p2": "Il Simulatore di Campionati di Calcio è il mio progetto personale. È nato come notebook e ora si aggiorna da solo due volte al giorno per nove campionati.",
+        "about_p3": "Scrivo di come lo costruisco, e di altri progetti di analisi calcistica, su <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
+        "about_cta": "Vuoi parlare di dati sul calcio? Scrivimi.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Realizzato con Python e Streamlit",
     },
 }
@@ -1079,6 +1079,8 @@ st.markdown("""
     --page-bg: #f2f2f2;
     --card-bg: #ffffff;
     --text-main: #222222;
+    --card-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    --card-shadow-hover: 0 6px 18px rgba(0,0,0,0.10);
     --border-light: #e3e3e3;
     --accent-text: #2E7D32;
     --section-band-bg: #eaf5ec;
@@ -1086,13 +1088,18 @@ st.markdown("""
     --bad-text: #C62828;
     --good-bg: rgba(46,125,50,0.10);
     --bad-bg: rgba(198,40,40,0.08);
+    --hero-top: #e3f1e5;
+    --hero-glow: rgba(102,187,106,0.22);
     --hero-ink: #16301a;
+    --hero-line: rgba(46,125,50,0.28);
 }
 @media (prefers-color-scheme: dark) {
     :root {
         --page-bg: #121212;
         --card-bg: #1e1e1e;
         --text-main: #e6e6e6;
+        --card-shadow: 0 2px 10px rgba(0,0,0,0.45);
+        --card-shadow-hover: 0 6px 18px rgba(0,0,0,0.55);
         --border-light: #3a3a3a;
         --accent-text: #66bb6a;
         --section-band-bg: #16241a;
@@ -1100,7 +1107,10 @@ st.markdown("""
         --bad-text: #ff8a80;
         --good-bg: rgba(125,220,132,0.12);
         --bad-bg: rgba(255,138,128,0.12);
+        --hero-top: #17281b;
+        --hero-glow: rgba(102,187,106,0.14);
         --hero-ink: #f1f5f1;
+        --hero-line: rgba(102,187,106,0.35);
     }
 }
 
@@ -1144,39 +1154,53 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .app-card {
     background-color: var(--card-bg);
     color: var(--text-main);
-    border-radius: 8px;
-    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
+.app-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
 .app-card a, .app-card h1, .app-card h3 { color: var(--accent-text); }
 .app-card h3 { font-size: 22px; font-weight: 700; }
+/* A slim brand-green rule along the top edge of every card below the hero
+   banner -- a small, repeated visual anchor tying the rest of the page
+   back to the banner's colour without repeating its full treatment. */
+.app-card { border-top: 4px solid #2E7D32; }
 
-/* Hero: a short, plain, left-aligned intro, lined up with the league buttons
-   below it. margin-top cancels .block-container's 2rem top padding. */
+/* Hero: a short, centred intro on a soft green wash that fades into the page. Colours come from the theme
+   tokens, so it follows light and dark mode like the rest of the page.
+   Full-bleed via margin calc(-50vw + 50%) (100vw would overshoot by the
+   scrollbar gutter reserved further up); margin-top cancels
+   .block-container's 2rem top padding. */
 .hero-banner {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
     margin-top: -2rem;
     margin-bottom: 24px;
-    padding: 30px 0 4px;
+    padding: 30px 24px 26px;
+    background:
+        radial-gradient(ellipse 55% 90% at 85% 0%, var(--hero-glow), transparent 70%),
+        linear-gradient(180deg, var(--hero-top) 0%, var(--page-bg) 100%);
 }
-.hero-inner { max-width: 720px; text-align: left; }
+.hero-inner { max-width: 760px; margin: 0 auto; text-align: center; }
 .hero-banner .hero-copy h1 {
     color: var(--hero-ink) !important;
-    font-size: clamp(26px, 2.6vw, 34px);
+    font-size: clamp(30px, 3.2vw, 42px);
     font-weight: 800;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-    margin: 0 0 8px;
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    margin: 0 0 10px;
     padding: 0 !important;
-    text-align: left !important;
+    text-align: center !important;
     text-wrap: balance;
 }
 .hero-banner .hero-copy .hero-lead, .hero-banner .hero-copy .hero-description { text-wrap: balance; }
 .hero-banner .hero-copy .hero-lead {
-    color: var(--text-main);
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1.4;
-    margin: 0 0 4px;
-    text-align: left !important;
+    color: var(--accent-text);
+    font-size: clamp(16px, 1.4vw, 19px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 6px;
+    text-align: center !important;
 }
 .hero-banner .hero-copy .hero-description {
     color: var(--text-main);
@@ -1184,14 +1208,14 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     font-size: 14.5px;
     line-height: 1.55;
     max-width: 560px;
-    margin: 0 0 10px;
-    text-align: left !important;
+    margin: 0 auto 12px;
+    text-align: center !important;
 }
 .hero-banner .hero-copy .hero-meta {
     color: var(--text-main);
     font-size: 13px;
     margin: 0;
-    text-align: left !important;
+    text-align: center !important;
 }
 .hero-meta a {
     color: var(--accent-text) !important;
@@ -1208,7 +1232,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 @media (max-width: 600px) {
     /* Extra top padding clears the language pills, which sit over the top
        of this banner on phones */
-    .hero-banner { padding: 52px 0 4px; }
+    .hero-banner { padding: 52px 16px 20px; }
 }
 .app-card p, .app-card li { color: var(--text-main); font-size: 15px; line-height: 1.6; }
 
@@ -1327,41 +1351,52 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .icon-chip:hover { transform: scale(1.08); }
 
-/* "Last updated" line: a plain centred line with a dot (amber when stale),
-   the relative time in bold and the exact run time muted after it. */
+/* "Last updated" status pill (replaces the old full-width st.info()-style
+   box): a small centred chip with a live dot, the relative time in bold and
+   the exact run time muted after it. */
 .status-wrap { display: flex; justify-content: center; margin: 14px 0 28px; }
 .status-banner {
     display: inline-flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 4px 8px;
+    padding: 7px 16px; border-radius: 999px;
+    background-color: var(--card-bg); border: 1px solid var(--border-light); box-shadow: var(--card-shadow);
     color: var(--text-main); font-size: 13px; text-align: center;
 }
 .status-banner b { font-weight: 600; }
 .status-sep, .status-date { opacity: 0.6; font-variant-numeric: tabular-nums; }
 .status-dot {
     width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-    background-color: #2E7D32;
+    background-color: #2E7D32; box-shadow: 0 0 0 0 rgba(46,125,50,0.5);
+    animation: status-pulse 2s ease-out infinite;
 }
-.status-banner.stale .status-dot { background-color: #F0A04B; }
+.status-banner.stale .status-dot { background-color: #F0A04B; animation: none; }
+@keyframes status-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(46,125,50,0.5); }
+    70% { box-shadow: 0 0 0 7px rgba(46,125,50,0); }
+    100% { box-shadow: 0 0 0 0 rgba(46,125,50,0); }
+}
+@media (prefers-reduced-motion: reduce) { .status-dot { animation: none; } }
 /* Phones: the pill doesn't fit on one line, and wrapping left the "·" dangling
    at the end of the first line -- stack it as two centred lines instead. */
 @media (max-width: 600px) {
-    .status-banner { flex-direction: column; gap: 2px; }
+    .status-banner { flex-direction: column; gap: 2px; border-radius: 16px; padding: 8px 18px; }
     .status-banner b { display: inline-flex; align-items: center; gap: 8px; }
     .status-banner > .status-dot { display: none; }
     .status-banner b::before {
         content: ""; width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-        background-color: #2E7D32;
+        background-color: #2E7D32; animation: status-pulse 2s ease-out infinite;
     }
-    .status-banner.stale b::before { background-color: #F0A04B; }
+    .status-banner.stale b::before { background-color: #F0A04B; animation: none; }
     .status-sep { display: none; }
 }
+@media (max-width: 600px) and (prefers-reduced-motion: reduce) { .status-banner b::before { animation: none; } }
 
 /* Data table: deliberately a fixed light card in any theme, same reasoning as
    the icon chips -- the pandas-rendered cells inside are colour-graded assuming
    a light background, so the frame around them stays light too. */
 .table-card {
     background-color: #ffffff;
-    border-radius: 8px;
-    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
     padding: 20px 24px;
     width: 100%;
     margin: 30px auto 18px;
@@ -1448,11 +1483,13 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 @media (max-width: 600px) { .headline-cards.four, .headline-cards.five { grid-template-columns: 1fr; } }
 .headline-card {
     background-color: var(--card-bg);
-    border-radius: 8px;
-    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    border-top: 3px solid #2E7D32;
     padding: 20px 22px 14px;
     text-align: left;
 }
+.headline-card.relegation { border-top-color: #D84343; }
 .headline-title { font-size: 15px; font-weight: 700; color: var(--text-main); }
 .headline-sub { margin: 3px 0 16px; font-size: 13px; line-height: 1.4; color: var(--text-main); opacity: 0.7; }
 .headline-row {
@@ -1467,8 +1504,8 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 /* Cards expand on click to a longer list (hidden checkbox + full-card
    label). Every card stretches to the tallest in its row, with the toggle
    pushed to the bottom, so collapsed cards always line up. */
-.headline-card { display: flex; flex-direction: column; cursor: pointer; transition: border-color 0.2s ease; }
-.headline-card:hover { border-color: var(--accent-text); }
+.headline-card { display: flex; flex-direction: column; cursor: pointer; transition: box-shadow 0.2s ease; }
+.headline-card:hover { box-shadow: var(--card-shadow-hover); }
 .headline-check { display: none; }
 .headline-label { display: flex; flex-direction: column; flex: 1; cursor: pointer; margin: 0; }
 .headline-long, .headline-check:checked + .headline-label .headline-short { display: none; }
@@ -1488,6 +1525,7 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 .mover-row .mv-delta.bad { color: var(--bad-text); }
 .mover-row .mv-what { grid-column: 1 / -1; font-size: 11px; line-height: 1.2; opacity: 0.6;
     font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.headline-card.movers { border-top-color: #8A8F8B; }
 .headline-cutoff {
     margin: -2px 0 9px; padding-top: 4px; border-top: 1px dashed var(--accent-text);
     font-size: 11px; font-weight: 600; color: var(--accent-text); text-align: right;
@@ -1501,8 +1539,9 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 /* Season trend: a white card around Streamlit's own radio, multiselect and chart */
 .st-key-trend_card {
     background-color: var(--card-bg);
-    border-radius: 8px;
-    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    border-top: 3px solid #2E7D32;
     padding: 22px 24px 12px;
     margin-top: 22px;
 }
