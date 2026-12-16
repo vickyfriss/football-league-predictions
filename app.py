@@ -20,7 +20,7 @@ from matplotlib.colors import LinearSegmentedColormap
 st.set_page_config(page_title="Football League Simulator", layout="wide", page_icon="⚽")
 
 # -------------------------------
-# 2️⃣.5 INTERNATIONALISATION (English / Spanish / Brazilian Portuguese)
+# 2️⃣.5 INTERNATIONALISATION (English / Spanish / French / Italian / Brazilian Portuguese)
 # League names (Premier League, La Liga, Bundesliga, etc.) and country codes are
 # never translated -- they're proper nouns used the same way across languages
 # in football media everywhere. Only page chrome (labels, headings, captions) is.
@@ -34,6 +34,8 @@ MONTH_NAMES = {
               "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"],
     "fr": ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet",
            "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+    "it": ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio",
+           "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"],
 }
 
 # Short month names for the team-form dates ("17 Oct") -- written out rather
@@ -43,6 +45,7 @@ SHORT_MONTHS = {
     "es": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"],
     "pt-BR": ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
     "fr": ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."],
+    "it": ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"],
 }
 
 COLUMN_LABELS = {
@@ -50,9 +53,10 @@ COLUMN_LABELS = {
     "es": {"POS": "POS", "TEAM": "EQUIPO", "GP": "PJ", "GD": "DG", "PTS": "PTS"},
     "pt-BR": {"POS": "POS", "TEAM": "TIME", "GP": "J", "GD": "SG", "PTS": "PTS"},
     "fr": {"POS": "POS", "TEAM": "ÉQUIPE", "GP": "MJ", "GD": "DB", "PTS": "PTS"},
+    "it": {"POS": "POS", "TEAM": "SQUADRA", "GP": "G", "GD": "DR", "PTS": "PT"},
 }
 # Brazil's table shows wins where the other leagues show goal difference
-WINS_LABEL = {"en": "W", "es": "PG", "pt-BR": "V", "fr": "G"}
+WINS_LABEL = {"en": "W", "es": "PG", "pt-BR": "V", "fr": "G", "it": "V"}
 
 TRANSLATIONS = {
     "en": {
@@ -455,16 +459,116 @@ TRANSLATIONS = {
         "about_cta": "Intéressé(e) par une collaboration ou une discussion sur l'analyse sportive ? <br><b>Connectons-nous !</b>",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Créé avec Python et Streamlit",
     },
+    "it": {
+        "hero_title": "Simulatore di Campionati di Calcio",
+        "hero_byline": "di Victoria Friss de Kereki",
+        "hero_lead": "Ogni partita rimanente, giocata 10.000 volte.",
+        "hero_description": "Le probabilità di ogni squadra di finire in ogni posizione, dal titolo alla retrocessione, calcolate da risultati e quote delle scommesse.",
+        "loading_spinner": "Caricamento dei dati della simulazione...",
+        "data_not_ready": "⚠️ I dati della simulazione non sono ancora pronti. Ricarica più tardi.",
+        "last_run": "Ultima esecuzione delle simulazioni: {date} UTC",
+        "ago_now": "proprio ora",
+        "ago_minutes": "{n} min fa",
+        "ago_hour": "1 ora fa",
+        "ago_hours": "{n} ore fa",
+        "ago_day": "1 giorno fa",
+        "ago_days": "{n} giorni fa",
+        "updated_ago": "Aggiornato {ago}",
+        "season_progress": "Giornata {md} di {total} · {left} da giocare",
+        "results_header": "Risultati della Simulazione: {league}",
+        "table_caption": "Probabilità di ogni posizione finale, su 10.000 stagioni simulate",
+        "cell_tooltip": "{team}: {pct} di probabilità di finire {pos}",
+        "last_games": "Ultime {n} partite",
+        "next_games": "Prossime {n} partite",
+        "next_game": "Prossima partita",
+        "form_W": "V",
+        "form_D": "N",
+        "form_L": "P",
+        "form_home": "C",
+        "form_away": "T",
+        "card_title_title": "Corsa al titolo",
+        "card_title_sub": "Probabilità di vincere il campionato",
+        "card_race_title_ucl": "Corsa alla Champions League",
+        "card_race_title_promotion": "Corsa alla promozione diretta",
+        "card_race_title_libertadores": "Corsa alla Libertadores",
+        "card_playoff_title": "Corsa ai play-off",
+        "card_race_sub": "Probabilità di top {n}, attorno al limite",
+        "card_race_sub_settled": "Deciso: ecco le prime {n}",
+        "card_rel_title": "Lotta per la salvezza",
+        "card_rel_sub": "Probabilità di retrocessione ({first}–{last})",
+        "card_rel_sub_playoff": "Retrocessione diretta ({first}–{last})",
+        "card_movers_title": "Maggiori variazioni",
+        "card_movers_sub": "Le variazioni più grandi della settimana",
+        "zone_ucl": "Champions League",
+        "zone_top_maybe": "Possibile 5º posto in Champions League",
+        "zone_promotion": "Promozione",
+        "zone_libertadores": "Libertadores",
+        "zone_top_playoff": "Play-off promozione",
+        "zone_rel_playoff": "Spareggio salvezza",
+        "zone_relegation": "Retrocessione",
+        "zones_note": "Zone in base alla posizione attuale",
+        "card_show_more": "Mostra di più",
+        "card_show_less": "Mostra meno",
+        "card_cutoff": "Limite: top {n}",
+        "m_title": "Titolo",
+        "m_top_ucl": "Top {n}",
+        "m_top_promotion": "Promozione diretta",
+        "m_top_libertadores": "Libertadores",
+        "m_playoff": "Top {n}",
+        "m_relegation": "Retrocessione",
+        "delta_note": "▲▼ variazione negli ultimi 7 giorni (dal {date})",
+        "delta_tip": "Variazione dal {date}",
+        "trend_eyebrow": "La Stagione Finora",
+        "trend_title": "Come Sono Cambiate le Probabilità",
+        "trend_sub": "Le probabilità di ogni squadra dopo ogni aggiornamento della stagione",
+        "trend_teams": "Squadre",
+        "md_short": "G",
+        "no_games": "Nessuna partita",
+        "break_international": "Sosta per le nazionali",
+        "break_world_cup": "Mondiali 2026",
+        "trend_empty": "Non ci sono ancora abbastanza aggiornamenti in questa stagione per mostrare un andamento.",
+        "trend_date": "Data",
+        "trend_team": "Squadra",
+        "methodology_eyebrow": "Il Metodo",
+        "methodology_title": "Come Funziona Questa Simulazione",
+        "methodology_intro": (
+            "Questa simulazione combina <b>risultati storici</b> e <b>quote delle scommesse</b> per stimare le probabilità dei risultati delle partite.  "
+            "Poi esegue <b>10.000 simulazioni Monte Carlo</b> di tutte le partite rimanenti per calcolare la probabilità che ogni squadra finisca in ogni posizione della classifica."
+        ),
+        "step1_title": "Dati Storici:",
+        "step1_desc": 'Raccoglie la classifica attuale tramite web scraping (<a href="https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026" target="_blank">ESPN</a>).',
+        "step2_title": "Calendario:",
+        "step2_desc": 'Risultati storici e partite rimanenti ottenuti tramite l\'<a href="https://www.football-data.org/" target="_blank">API di Football-Data.org</a>.',
+        "step3_title": "Quote delle Scommesse:",
+        "step3_desc": 'Le partite già quotate dai bookmaker (<a href="https://the-odds-api.com/" target="_blank">The Odds API</a>) usano direttamente le loro quote, senza il margine.',
+        "step4_title": "Forza delle Squadre:",
+        "step4_desc": "Calcola la forza offensiva e difensiva di ogni squadra da ciò che implicano le quote delle ultime sei settimane. Una squadra poco quotata resta vicina alla sua forza calcolata sui gol, avvicinata alla media del campionato (o a quella di una tipica neopromossa o retrocessa) fino a metà stagione.",
+        "step_home_title": "Fattore Campo:",
+        "step_home_desc": "Aumenta i gol attesi della squadra di casa in base alla differenza storica di gol tra casa e trasferta in ogni campionato.",
+        "step5_title": "Probabilità delle Partite:",
+        "step5_desc": "Genera le probabilità dei risultati combinando modelli di Poisson e le quote del mercato.",
+        "step6_title": "Simulazioni Monte Carlo:",
+        "step6_desc": "Esegue 10.000 simulazioni complete della stagione per coprire tutti gli scenari possibili.",
+        "step7_title": "Posizioni Finali:",
+        "step7_desc": "Aggrega i risultati delle simulazioni in distribuzioni di probabilità.",
+        "about_eyebrow": "La Creatrice",
+        "about_title": "Chi Sono",
+        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati</b> specializzata nel calcio, che trasforma i dati del gioco in <b>insight preziosi</b>, con un interesse crescente per la modellazione probabilistica e la simulazione.",
+        "about_p2": "Sviluppo <b>analisi basate sui dati</b>, <b>simulazioni probabilistiche</b> e <b>modelli predittivi</b> per aiutare organizzazioni sportive e analisti a prendere decisioni più informate.",
+        "about_p3": 'Puoi scoprire il mio lavoro su <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, dove condivido progetti di analisi calcistica, prestazioni dei giocatori e simulazioni.',
+        "about_cta": "Ti interessa collaborare o parlare di analisi sportiva? <br><b>Mettiamoci in contatto!</b>",
+        "footer": "© 2026 Victoria Friss de Kereki &middot; Realizzato con Python e Streamlit",
+    },
 }
 
 # First visit opens in the language from the link (?lang=es), else the
-# browser's own language (e.g. "pt-BR", "es-AR", "fr-FR") when it's one we
+# browser's own language (e.g. "pt-BR", "es-AR", "fr-FR", "it-IT") when it's one we
 # have, else English; the switcher still works.
 if "lang" not in st.session_state:
     url_lang = st.query_params.get("lang")
     browser_lang = (st.context.locale or "").lower()
     st.session_state.lang = url_lang if url_lang in TRANSLATIONS else next(
-        (code for prefix, code in [("es", "es"), ("fr", "fr"), ("pt", "pt-BR")] if browser_lang.startswith(prefix)),
+        (code for prefix, code in [("es", "es"), ("fr", "fr"), ("it", "it"), ("pt", "pt-BR")] if browser_lang.startswith(prefix)),
         "en",
     )
 
@@ -496,7 +600,7 @@ def format_run_date(run_dt, lang):
         month = MONTH_NAMES[lang][run_dt.month - 1]
         return f"{day:02d} {month} {run_dt.year}, {time_str}"
     month = MONTH_NAMES[lang][run_dt.month - 1].lower()
-    if lang == "fr":
+    if lang in ("fr", "it"):
         return f"{day} {month} {run_dt.year}, {time_str}"
     return f"{day} de {month} de {run_dt.year}, {time_str}"
 
@@ -1779,7 +1883,7 @@ header { display: none; }
     top: 14px;
     right: 20px;
     z-index: 101;
-    width: 218px;
+    width: 274px;
 }
 .st-key-lang_switcher [data-testid="stHorizontalBlock"] {
     gap: 6px !important;
@@ -1871,7 +1975,7 @@ header { display: none; }
 # -------------------------------
 # 5️⃣.5 LANGUAGE SWITCHER (top right, pill toggle)
 
-LANGUAGE_TOGGLE = [("en", "🇬🇧 EN"), ("es", "🇪🇸 ES"), ("fr", "🇫🇷 FR"), ("pt-BR", "🇧🇷 PT")]
+LANGUAGE_TOGGLE = [("en", "🇬🇧 EN"), ("es", "🇪🇸 ES"), ("fr", "🇫🇷 FR"), ("it", "🇮🇹 IT"), ("pt-BR", "🇧🇷 PT")]
 
 with st.container(key="lang_switcher"):
     lang_cols = st.columns(len(LANGUAGE_TOGGLE), gap="small")
