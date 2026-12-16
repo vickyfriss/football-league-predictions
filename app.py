@@ -1352,6 +1352,8 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .about-band-inner { max-width: 680px; margin: 0 auto; }
 .about-band .about-heading { color: var(--text-main); }
+/* Room between these two section titles and the text under them */
+.about-band .about-heading, .methodology-band .methodology-heading { margin-bottom: 18px !important; }
 .about-band p { color: var(--text-main); font-size: 16px; line-height: 1.6; margin: 0 0 12px; }
 .about-band .about-cta-text {
     margin: 8px 0 0; font-size: 17px; font-weight: 700; color: var(--accent-text);
