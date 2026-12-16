@@ -8,6 +8,7 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ## 16 December 2026
 
+- **Improved:** Once a league has finished, "Biggest changes" and the ▲▼ changes show the season's final week, instead of disappearing a week after the last game.
 - **Improved:** Section titles in normal sentence case without the small capitals label above them, "How this simulation works" as one row of steps that open their details on hover (or tap), with the text brought up to date, a calmer header without the glow or the pulsing dot, a new "About me", and slightly bigger text in the cards and small print (nothing under 12px), with long club names wrapping instead of being cut off.
 - **Improved:** Club names without the prefixes and suffixes nobody uses ("Bournemouth", "Union Berlin", "Hoffenheim", "Inter", "Ajax").
 - **New:** Italian, the fifth language, with its own dates ("16 dicembre 2026"), table headers (SQUADRA, G, DR, PT) and form letters (V, N, P). The site opens in Italian for browsers set to it, or with ?lang=it.

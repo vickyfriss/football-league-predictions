@@ -114,6 +114,7 @@ TRANSLATIONS = {
         "card_rel_sub_playoff": "Chance of direct relegation ({first}–{last})",
         "card_movers_title": "Biggest changes",
         "card_movers_sub": "This week’s biggest moves",
+        "card_movers_sub_final": "The final week’s biggest moves",
         "zone_ucl": "Champions League",
         "zone_top_maybe": "Possible 5th Champions League place",
         "zone_promotion": "Promotion",
@@ -132,6 +133,7 @@ TRANSLATIONS = {
         "m_playoff": "Top {n}",
         "m_relegation": "Relegation",
         "delta_note": "▲▼ change in the last 7 days (since {date})",
+        "delta_note_final": "▲▼ change in the season’s final week (since {date})",
         "delta_tip": "Change since {date}",
         "trend_title": "How the chances have moved",
         "trend_sub": "Each team’s chance after every update this season",
@@ -211,6 +213,7 @@ TRANSLATIONS = {
         "card_rel_sub_playoff": "Descenso directo ({first}–{last})",
         "card_movers_title": "Mayores cambios",
         "card_movers_sub": "Cambios de la semana",
+        "card_movers_sub_final": "Cambios de la última semana",
         "zone_ucl": "Champions League",
         "zone_top_maybe": "Posible 5.ª plaza de Champions League",
         "zone_promotion": "Ascenso",
@@ -229,6 +232,7 @@ TRANSLATIONS = {
         "m_playoff": "Top {n}",
         "m_relegation": "Descenso",
         "delta_note": "▲▼ cambio en los últimos 7 días (desde el {date})",
+        "delta_note_final": "▲▼ cambio en la última semana de la temporada (desde el {date})",
         "delta_tip": "Cambio desde el {date}",
         "trend_title": "Cómo han cambiado las probabilidades",
         "trend_sub": "La probabilidad de cada equipo tras cada actualización de esta temporada",
@@ -308,6 +312,7 @@ TRANSLATIONS = {
         "card_rel_sub_playoff": "Rebaixamento direto ({first}–{last})",
         "card_movers_title": "Maiores mudanças",
         "card_movers_sub": "Mudanças da semana",
+        "card_movers_sub_final": "Mudanças da última semana",
         "zone_ucl": "Champions League",
         "zone_top_maybe": "Possível 5ª vaga na Champions League",
         "zone_promotion": "Acesso",
@@ -326,6 +331,7 @@ TRANSLATIONS = {
         "m_playoff": "Top {n}",
         "m_relegation": "Rebaixamento",
         "delta_note": "▲▼ variação nos últimos 7 dias (desde {date})",
+        "delta_note_final": "▲▼ variação na última semana da temporada (desde {date})",
         "delta_tip": "Variação desde {date}",
         "trend_title": "Como as chances mudaram",
         "trend_sub": "A chance de cada time após cada atualização desta temporada",
@@ -405,6 +411,7 @@ TRANSLATIONS = {
         "card_rel_sub_playoff": "Relégation directe ({first}–{last})",
         "card_movers_title": "Plus grands changements",
         "card_movers_sub": "Écarts de la semaine",
+        "card_movers_sub_final": "Écarts de la dernière semaine",
         "zone_ucl": "Ligue des champions",
         "zone_top_maybe": "Possible 5e place en Ligue des champions",
         "zone_promotion": "Montée",
@@ -423,6 +430,7 @@ TRANSLATIONS = {
         "m_playoff": "Top {n}",
         "m_relegation": "Relégation",
         "delta_note": "▲▼ évolution sur les 7 derniers jours (depuis le {date})",
+        "delta_note_final": "▲▼ évolution sur la dernière semaine de la saison (depuis le {date})",
         "delta_tip": "Évolution depuis le {date}",
         "trend_title": "L’évolution des probabilités",
         "trend_sub": "Les chances de chaque équipe après chaque mise à jour de la saison",
@@ -502,6 +510,7 @@ TRANSLATIONS = {
         "card_rel_sub_playoff": "Retrocessione diretta ({first}–{last})",
         "card_movers_title": "Maggiori variazioni",
         "card_movers_sub": "Le variazioni più grandi della settimana",
+        "card_movers_sub_final": "Le variazioni più grandi dell’ultima settimana",
         "zone_ucl": "Champions League",
         "zone_top_maybe": "Possibile 5º posto in Champions League",
         "zone_promotion": "Promozione",
@@ -520,6 +529,7 @@ TRANSLATIONS = {
         "m_playoff": "Top {n}",
         "m_relegation": "Retrocessione",
         "delta_note": "▲▼ variazione negli ultimi 7 giorni (dal {date})",
+        "delta_note_final": "▲▼ variazione nell’ultima settimana della stagione (dal {date})",
         "delta_tip": "Variazione dal {date}",
         "trend_title": "Come sono cambiate le probabilità",
         "trend_sub": "Le probabilità di ogni squadra dopo ogni aggiornamento della stagione",
@@ -1018,17 +1028,32 @@ def load_matchday_dates(league, data_version):
 
 def week_changes(history, days=7):
     """(change in percentage points per (team, metric) since the last run at
-    least `days` days before the latest one, that run's date), or (None, None)."""
+    least `days` days before the latest one, that run's date, whether these
+    are a finished season's final days), or (None, None, False).
+
+    Once a season is over every chance sits at 0% or 100% and nothing moves
+    any more, so the week is measured up to the day the final outcome was
+    reached instead: the season's final week stays on the page."""
     if history.empty:
-        return None, None
+        return None, None, False
     latest = history["day"].max()
+    final = False
+    last = history[history["day"] == latest].set_index(["team", "metric"])["pct"]
+    if last.isin([0, 100]).all():
+        settled = latest
+        for day in sorted(history["day"].unique(), reverse=True)[1:]:
+            if not history[history["day"] == day].set_index(["team", "metric"])["pct"].reindex(last.index).equals(last):
+                break
+            settled = day
+        if latest - settled >= pd.Timedelta(days=days):
+            latest, final = settled, True
     earlier = history.loc[history["day"] <= latest - pd.Timedelta(days=days), "day"]
     if earlier.empty:
-        return None, None
+        return None, None, False
     base_day = earlier.max()
     now = history[history["day"] == latest].set_index(["team", "metric"])["pct"]
     then = history[history["day"] == base_day].set_index(["team", "metric"])["pct"]
-    return (now - then).dropna(), base_day
+    return (now - then).dropna(), base_day, final
 
 def metric_label(league, metric):
     # "Title", "Top 4", "Promotion", "Relegation"... for one tracked metric
@@ -2199,7 +2224,7 @@ def zone_pct(first, last):
 # Change in each card's chance over the last 7 days, from the saved runs
 data_version = os.path.getmtime("data/last_updated.txt") if os.path.exists("data/last_updated.txt") else None
 history = load_history(league, data_version)
-changes, base_day = week_changes(history)
+changes, base_day, final_week = week_changes(history)
 delta_tip = html.escape(t("delta_tip", date=short_date(base_day, st.session_state.lang))) if base_day is not None else ""
 
 def metric_changes(metric):
@@ -2338,14 +2363,14 @@ if pos_cols and zones:
             cards.append(
                 f'<div class="headline-card movers"><input type="checkbox" id="hc-{league}-movers" class="headline-check">'
                 f'<label for="hc-{league}-movers" class="headline-label">'
-                f'<div class="headline-title">{t("card_movers_title")}</div><div class="headline-sub">{t("card_movers_sub")}</div>'
+                f'<div class="headline-title">{t("card_movers_title")}</div><div class="headline-sub">{t("card_movers_sub_final" if final_week else "card_movers_sub")}</div>'
                 f'<div class="headline-short">{mover_rows(moves[:4])}</div>'
                 f'<div class="headline-long">{mover_rows(moves[:8])}</div>'
                 + (f'<span class="headline-toggle"><span class="more">{t("card_show_more")} ▾</span>'
                    f'<span class="less">{t("card_show_less")} ▴</span></span>' if len(moves) > 4 else "")
                 + '</label></div>'
             )
-    delta_note = (f'<div class="delta-note">{t("delta_note", date=short_date(base_day, st.session_state.lang))}</div>'
+    delta_note = (f'<div class="delta-note">{t("delta_note_final" if final_week else "delta_note", date=short_date(base_day, st.session_state.lang))}</div>'
                   if base_day is not None else "")
     layout = {4: " four", 5: " five"}.get(len(cards), "")
     st.markdown(f'<div class="headline-cards{layout}">{"".join(cards)}</div>{delta_note}', unsafe_allow_html=True)
