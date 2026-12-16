@@ -62,11 +62,15 @@ def match_probabilities_league(home, away, attack, defense, league_avg, home_adv
 # (Backtest).ipynb" on football-data.co.uk pre-match odds, forecasting every match not yet priced:
 # the weight was chosen on 2023/24 and 2024/25 (100% market was best at every stage of the season,
 # in all nine leagues) and confirmed, unchanged, on 2025/26 and 2026/27. The goals-based ratings
-# still anchor teams the market has barely priced (MARKET_RIDGE) and stand in when there are no odds.
+# still anchor teams the market has barely priced (MARKET_RIDGE), and stand in only for a league
+# that has never had any saved odds.
 MARKET_WEIGHT = 1.0           # share of the market-implied rating in each team's final (log) rating
 MARKET_WINDOW_DAYS = 42       # use prices from the last six weeks...
 MARKET_HALF_LIFE_DAYS = 21    # ...with a three-week-old price counting half as much as today's
 MARKET_RIDGE = 0.5            # pulls a team with little market data back towards its goals-based rating
+MARKET_MAX_GAP_DAYS = 14      # time without any saved prices (the summer break) counts as at most two
+                              # weeks, so last season's final prices carry over the summer and fade out
+                              # as the new season's build up, instead of leaving the goals model alone
 
 _GOAL_RANGE = np.arange(11)
 
@@ -85,7 +89,8 @@ def rates_from_market_probs(p_home, p_draw, p_away, start=(0.35, 0.1)):
     return tuple(np.exp(fit.x))
 
 def market_implied_ratings(odds_history, attack, defense, league_avg, home_adv, as_of,
-                           window_days=MARKET_WINDOW_DAYS, half_life_days=MARKET_HALF_LIFE_DAYS, ridge=MARKET_RIDGE):
+                           window_days=MARKET_WINDOW_DAYS, half_life_days=MARKET_HALF_LIFE_DAYS, ridge=MARKET_RIDGE,
+                           max_gap_days=MARKET_MAX_GAP_DAYS):
     """Attack/defence ratings implied by recent betting prices, on the same scale as `attack`/`defense`.
 
     `odds_history`: one row per (snapshot, match) with snap_time, homeTeam, awayTeam and the
@@ -93,11 +98,21 @@ def market_implied_ratings(odds_history, attack, defense, league_avg, home_adv, 
     latest price before `as_of` is turned into expected goals, then
     log(goals) = log(league_avg) [+ home_adv] + log(attack) + log(opponent's defence)
     is fitted by weighted ridge regression, pulled towards the goals-based ratings so a team the
-    market has barely priced keeps (close to) its own rating. Returns None without recent prices."""
+    market has barely priced keeps (close to) its own rating. A price's age leaves out time with no
+    saved prices at all beyond `max_gap_days` (None: plain calendar age). Returns None without prices."""
     if odds_history is None or odds_history.empty:
         return None
-    window = odds_history[(odds_history["snap_time"] <= as_of)
-                          & (odds_history["snap_time"] > as_of - pd.Timedelta(days=window_days))]
+    past = odds_history[odds_history["snap_time"] <= as_of]
+    if past.empty:
+        return None
+    # Age of each snapshot: days to as_of, with every stretch without prices capped at max_gap_days
+    times = np.sort(past["snap_time"].unique())
+    gaps = np.diff(np.append(times, np.datetime64(as_of))) / np.timedelta64(1, "D")
+    if max_gap_days is not None:
+        gaps = np.minimum(gaps, max_gap_days)
+    age_by_time = pd.Series(np.cumsum(gaps[::-1])[::-1], index=times)
+    past = past.assign(age_days=past["snap_time"].map(age_by_time).to_numpy())
+    window = past[past["age_days"] < window_days]
     if window.empty:
         return None
     latest = window.sort_values("snap_time").groupby(["homeTeam", "awayTeam"]).tail(1)
@@ -112,7 +127,7 @@ def market_implied_ratings(odds_history, attack, defense, league_avg, home_adv, 
         start = (log_avg + home_adv + log_att.get(r.homeTeam, 0.0) + log_def.get(r.awayTeam, 0.0),
                  log_avg + log_att.get(r.awayTeam, 0.0) + log_def.get(r.homeTeam, 0.0))
         lam_home, lam_away = rates_from_market_probs(r.p_home_book, r.p_draw_book, r.p_away_book, start)
-        weight = 0.5 ** ((as_of - r.snap_time).days / half_life_days)
+        weight = 0.5 ** (int(r.age_days) / half_life_days)
         row = np.zeros(2 * n); row[ix[r.homeTeam]] = 1; row[n + ix[r.awayTeam]] = 1
         rows.append(row); y.append(np.log(lam_home) - log_avg - home_adv); w.append(weight)
         row = np.zeros(2 * n); row[ix[r.awayTeam]] = 1; row[n + ix[r.homeTeam]] = 1
