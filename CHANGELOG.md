@@ -8,7 +8,7 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ## 16 December 2026
 
-- **Improved:** Section titles in normal sentence case without the small capitals label above them, "How this simulation works" as a numbered list instead of eight boxes, and a shorter "About me".
+- **Improved:** Section titles in normal sentence case without the small capitals label above them, "How this simulation works" as one row of steps that open their details on hover (or tap), with the text brought up to date, a calmer header without the glow or the pulsing dot, and a new "About me".
 - **Improved:** Shorter team names, the ones fans use ("Man City", "Brighton", "Wolves", "Nott'm Forest", "PSG"), so long names no longer get cut off on phones.
 - **New:** Italian, the fifth language, with its own dates ("16 dicembre 2026"), table headers (SQUADRA, G, DR, PT) and form letters (V, N, P). The site opens in Italian for browsers set to it, or with ?lang=it.
 - **Model:** Betting-market ratings carry over the summer break, so the first weeks of a new season start from last season's prices instead of falling back on the goals model. Ratings during the season are unchanged.

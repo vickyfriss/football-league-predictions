@@ -162,25 +162,25 @@ TRANSLATIONS = {
             "This simulation combines <b>historical results</b> and <b>betting odds</b> to estimate match outcome probabilities.  "
             "It then runs <b>10,000 Monte Carlo simulations</b> for all remaining fixtures to calculate how likely each team is to finish in each league position."
         ),
-        "step1_title": "Historical Data:",
-        "step1_desc": 'Collect current standings via web scraping (<a href="https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026" target="_blank">ESPN</a>).',
+        "step1_title": "Standings:",
+        "step1_desc": "the current table, from <a href=\"https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026\" target=\"_blank\">ESPN</a>",
         "step2_title": "Fixtures:",
-        "step2_desc": 'Historical match results and remaining fixtures obtained via the <a href="https://www.football-data.org/" target="_blank">Football-Data.org API</a>.',
-        "step3_title": "Betting Odds:",
-        "step3_desc": 'Matches the bookmakers have already priced (<a href="https://the-odds-api.com/" target="_blank">The Odds API</a>) use their odds directly, with the margin removed.',
-        "step4_title": "Team Strengths:",
-        "step4_desc": "Work out each team’s attacking and defensive strength from what the last six weeks of odds imply. A team the market has barely priced stays close to its strength from goals, which is pulled towards the league average (or a typical promoted or relegated side) until half a season of games is in.",
-        "step_home_title": "Home Advantage:",
-        "step_home_desc": "Boost the home team's expected goals using each league's historical home-versus-away scoring gap.",
-        "step5_title": "Match Probabilities:",
-        "step5_desc": "Generate outcome probabilities using Poisson and betting-based models.",
-        "step6_title": "Monte Carlo Simulations:",
-        "step6_desc": "Run 10,000 full season simulations to cover all possible scenarios.",
-        "step7_title": "Final Positions:",
-        "step7_desc": "Aggregate the simulation results into probability distributions.",
+        "step2_desc": "past results and the games left, from the <a href=\"https://www.football-data.org/\" target=\"_blank\">Football-Data.org API</a>",
+        "step3_title": "Betting odds:",
+        "step3_desc": "bookmakers’ prices from <a href=\"https://the-odds-api.com/\" target=\"_blank\">The Odds API</a>, with their margin removed",
+        "step4_title": "Team strengths:",
+        "step4_desc": "each team’s attack and defence, from the last six weeks of odds. Teams with few prices lean on goals, and last season’s prices carry over between seasons.",
+        "step_home_title": "Home advantage:",
+        "step_home_desc": "each league’s own home-versus-away scoring gap",
+        "step5_title": "Match probabilities:",
+        "step5_desc": "a home win, draw or away win in every game left, from the odds where there are any and a Poisson model where there aren’t",
+        "step6_title": "10,000 seasons:",
+        "step6_desc": "every remaining game played 10,000 times",
+        "step7_title": "Final positions:",
+        "step7_desc": "how often each team finished in each place",
         "about_title": "About me",
-        "about_p1": "Hi, I’m <b>Victoria Friss de Kereki</b>, a <b>Football Data Analyst</b>.",
-        "about_p2": "The Football League Simulator is my side project. It started as a notebook and now updates itself twice a day for nine leagues.",
+        "about_p1": "Hi, I’m <b>Victoria Friss de Kereki</b>, <b>Football Data Analyst</b> @ SkillCorner.",
+        "about_p2": "The Football League Simulator is a personal project. It started as a fairly simple idea: take a league table, play the rest of the season thousands of times using calculated win/draw/loss probabilities, and see where every team ends up. It kept growing from there. Today it covers nine leagues, blends past results with betting odds, shows how every team’s chances move week by week, and updates itself twice a day.",
         "about_p3": "I write about how I build it, and about other football analytics projects, on <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
         "about_cta": "Want to talk football data? Get in touch.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Built with Python & Streamlit",
@@ -259,25 +259,25 @@ TRANSLATIONS = {
             "Esta simulación combina <b>resultados históricos</b> y <b>cuotas de las casas de apuestas</b> para estimar las probabilidades de resultado de cada partido.  "
             "Luego ejecuta <b>10.000 simulaciones de Monte Carlo</b> sobre todos los partidos restantes para calcular la probabilidad de que cada equipo termine en cada posición de la liga."
         ),
-        "step1_title": "Datos Históricos:",
-        "step1_desc": 'Recopila la clasificación actual mediante web scraping (<a href="https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026" target="_blank">ESPN</a>).',
+        "step1_title": "Clasificación:",
+        "step1_desc": "la tabla actual, de <a href=\"https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026\" target=\"_blank\">ESPN</a>",
         "step2_title": "Calendario:",
-        "step2_desc": 'Resultados históricos y partidos restantes obtenidos a través de la <a href="https://www.football-data.org/" target="_blank">API de Football-Data.org</a>.',
-        "step3_title": "Cuotas de Apuestas:",
-        "step3_desc": 'Los partidos que ya tienen cuota (<a href="https://the-odds-api.com/" target="_blank">The Odds API</a>) usan directamente sus probabilidades, sin el margen.',
-        "step4_title": "Fuerza de los Equipos:",
-        "step4_desc": "Calcula la fuerza ofensiva y defensiva de cada equipo a partir de lo que implican las cuotas de las últimas seis semanas. Un equipo con pocas cuotas se queda cerca de su fuerza según los goles, que se acerca a la media de la liga (o a la de un equipo ascendido o descendido típico) hasta que se ha jugado media temporada.",
-        "step_home_title": "Ventaja de Local:",
-        "step_home_desc": "Aumenta los goles esperados del equipo local según la diferencia histórica de goles entre local y visitante en cada liga.",
-        "step5_title": "Probabilidades de Partido:",
-        "step5_desc": "Genera probabilidades de resultado combinando modelos de Poisson con las cuotas de las casas de apuestas.",
-        "step6_title": "Simulaciones de Monte Carlo:",
-        "step6_desc": "Ejecuta 10.000 simulaciones completas de la temporada para cubrir todos los escenarios posibles.",
-        "step7_title": "Posiciones Finales:",
-        "step7_desc": "Resume los resultados de la simulación en distribuciones de probabilidad.",
+        "step2_desc": "resultados pasados y partidos que quedan, de la <a href=\"https://www.football-data.org/\" target=\"_blank\">API de Football-Data.org</a>",
+        "step3_title": "Cuotas:",
+        "step3_desc": "precios de las casas de apuestas de <a href=\"https://the-odds-api.com/\" target=\"_blank\">The Odds API</a>, sin su margen",
+        "step4_title": "Fuerza de los equipos:",
+        "step4_desc": "ataque y defensa de cada equipo según las cuotas de las últimas seis semanas. Los equipos con pocas cuotas se apoyan en los goles, y las cuotas de la temporada pasada se mantienen entre temporadas.",
+        "step_home_title": "Ventaja de local:",
+        "step_home_desc": "la diferencia de goles en casa y fuera propia de cada liga",
+        "step5_title": "Probabilidades de partido:",
+        "step5_desc": "victoria local, empate o victoria visitante en cada partido que queda, según las cuotas si las hay y un modelo de Poisson si no",
+        "step6_title": "10.000 temporadas:",
+        "step6_desc": "cada partido que queda, jugado 10.000 veces",
+        "step7_title": "Posiciones finales:",
+        "step7_desc": "cuántas veces terminó cada equipo en cada puesto",
         "about_title": "Sobre mí",
-        "about_p1": "Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b>.",
-        "about_p2": "El Simulador de Ligas de Fútbol es mi proyecto personal. Empezó como un notebook y ahora se actualiza solo dos veces al día para nueve ligas.",
+        "about_p1": "Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b> @ SkillCorner.",
+        "about_p2": "El Simulador de Ligas de Fútbol es un proyecto personal. Empezó como una idea bastante simple: tomar una tabla de liga, jugar el resto de la temporada miles de veces con probabilidades calculadas de victoria, empate y derrota, y ver dónde termina cada equipo. A partir de ahí no paró de crecer. Hoy cubre nueve ligas, combina resultados pasados con cuotas de apuestas, muestra cómo cambian las probabilidades de cada equipo semana a semana y se actualiza solo dos veces al día.",
         "about_p3": "Escribo sobre cómo lo construyo, y sobre otros proyectos de análisis de fútbol, en <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
         "about_cta": "¿Quieres hablar de datos de fútbol? Escríbeme.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Hecho con Python y Streamlit",
@@ -356,25 +356,25 @@ TRANSLATIONS = {
             "Esta simulação combina <b>resultados históricos</b> e <b>odds de apostas</b> para estimar as probabilidades de resultado de cada partida.  "
             "Em seguida, executa <b>10.000 simulações de Monte Carlo</b> para todas as partidas restantes, calculando a probabilidade de cada time terminar em cada posição da liga."
         ),
-        "step1_title": "Dados Históricos:",
-        "step1_desc": 'Coleta a tabela de classificação atual via web scraping (<a href="https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026" target="_blank">ESPN</a>).',
+        "step1_title": "Classificação:",
+        "step1_desc": "a tabela atual, da <a href=\"https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026\" target=\"_blank\">ESPN</a>",
         "step2_title": "Calendário:",
-        "step2_desc": 'Resultados históricos e partidas restantes obtidos através da <a href="https://www.football-data.org/" target="_blank">API do Football-Data.org</a>.',
-        "step3_title": "Odds de Apostas:",
-        "step3_desc": 'As partidas que já têm odds (<a href="https://the-odds-api.com/" target="_blank">The Odds API</a>) usam diretamente as probabilidades das casas, sem a margem.',
-        "step4_title": "Força dos Times:",
-        "step4_desc": "Calcula a força ofensiva e defensiva de cada time a partir do que as odds das últimas seis semanas indicam. Um time com poucas odds fica perto da força calculada pelos gols, que é puxada para a média da liga (ou para a de um time promovido ou rebaixado típico) até que se tenha jogado meia temporada.",
-        "step_home_title": "Vantagem de Jogar em Casa:",
-        "step_home_desc": "Aumenta os gols esperados do time mandante com base na diferença histórica de gols entre mandante e visitante em cada liga.",
-        "step5_title": "Probabilidades de Partida:",
-        "step5_desc": "Gera probabilidades de resultado combinando modelos de Poisson com as odds do mercado.",
-        "step6_title": "Simulações de Monte Carlo:",
-        "step6_desc": "Executa 10.000 simulações completas da temporada para cobrir todos os cenários possíveis.",
-        "step7_title": "Posições Finais:",
-        "step7_desc": "Resume os resultados da simulação em distribuições de probabilidade.",
+        "step2_desc": "resultados anteriores e jogos que faltam, da <a href=\"https://www.football-data.org/\" target=\"_blank\">API do Football-Data.org</a>",
+        "step3_title": "Odds:",
+        "step3_desc": "preços das casas de apostas da <a href=\"https://the-odds-api.com/\" target=\"_blank\">The Odds API</a>, sem a margem",
+        "step4_title": "Força dos times:",
+        "step4_desc": "ataque e defesa de cada time pelas odds das últimas seis semanas. Times com poucas odds se apoiam nos gols, e as odds da temporada passada continuam valendo entre uma temporada e outra.",
+        "step_home_title": "Vantagem de jogar em casa:",
+        "step_home_desc": "a diferença de gols em casa e fora de cada liga",
+        "step5_title": "Probabilidades de partida:",
+        "step5_desc": "vitória do mandante, empate ou vitória do visitante em cada jogo que falta, pelas odds quando existem e por um modelo de Poisson quando não",
+        "step6_title": "10.000 temporadas:",
+        "step6_desc": "cada jogo que falta, disputado 10.000 vezes",
+        "step7_title": "Posições finais:",
+        "step7_desc": "quantas vezes cada time terminou em cada posição",
         "about_title": "Sobre mim",
-        "about_p1": "Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b>.",
-        "about_p2": "O Simulador de Ligas de Futebol é meu projeto pessoal. Começou como um notebook e agora se atualiza sozinho duas vezes por dia para nove ligas.",
+        "about_p1": "Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b> @ SkillCorner.",
+        "about_p2": "O Simulador de Ligas de Futebol é um projeto pessoal. Começou como uma ideia bem simples: pegar a tabela de uma liga, jogar o resto da temporada milhares de vezes com probabilidades calculadas de vitória, empate e derrota, e ver onde cada time termina. A partir daí, não parou de crescer. Hoje cobre nove ligas, combina resultados anteriores com odds de apostas, mostra como as chances de cada time mudam semana a semana e se atualiza sozinho duas vezes por dia.",
         "about_p3": "Escrevo sobre como o construo, e sobre outros projetos de análise de futebol, no <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
         "about_cta": "Quer conversar sobre dados de futebol? Fale comigo.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Feito com Python e Streamlit",
@@ -453,25 +453,25 @@ TRANSLATIONS = {
             "Cette simulation combine <b>résultats historiques</b> et <b>cotes des paris</b> pour estimer les probabilités de résultat des matchs.  "
             "Elle exécute ensuite <b>10 000 simulations de Monte-Carlo</b> pour tous les matchs restants afin de calculer la probabilité que chaque équipe termine à chaque place du classement."
         ),
-        "step1_title": "Données Historiques :",
-        "step1_desc": 'Récupère le classement actuel via web scraping (<a href="https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026" target="_blank">ESPN</a>).',
+        "step1_title": "Classement :",
+        "step1_desc": "le classement actuel, d’<a href=\"https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026\" target=\"_blank\">ESPN</a>",
         "step2_title": "Calendrier :",
-        "step2_desc": 'Résultats historiques et matchs restants obtenus via l\'<a href="https://www.football-data.org/" target="_blank">API Football-Data.org</a>.',
-        "step3_title": "Cotes des Paris :",
-        "step3_desc": 'Les matchs déjà cotés (<a href="https://the-odds-api.com/" target="_blank">The Odds API</a>) utilisent directement les probabilités des bookmakers, sans leur marge.',
-        "step4_title": "Force des Équipes :",
-        "step4_desc": "Calcule la force offensive et défensive de chaque équipe à partir de ce qu'impliquent les cotes des six dernières semaines. Une équipe peu cotée reste proche de sa force calculée sur les buts, rapprochée de la moyenne de la ligue (ou de celle d'un promu ou d'un relégué typique) jusqu'à la mi-saison.",
-        "step_home_title": "Avantage du Terrain :",
-        "step_home_desc": "Augmente les buts attendus de l'équipe à domicile selon l'écart historique de buts entre domicile et extérieur pour chaque championnat.",
-        "step5_title": "Probabilités de Match :",
-        "step5_desc": "Génère des probabilités de résultat en combinant des modèles de Poisson et les cotes du marché.",
-        "step6_title": "Simulations de Monte-Carlo :",
-        "step6_desc": "Exécute 10 000 simulations complètes de la saison pour couvrir tous les scénarios possibles.",
-        "step7_title": "Positions Finales :",
-        "step7_desc": "Agrège les résultats de la simulation en distributions de probabilité.",
+        "step2_desc": "résultats passés et matchs restants, via l’<a href=\"https://www.football-data.org/\" target=\"_blank\">API Football-Data.org</a>",
+        "step3_title": "Cotes :",
+        "step3_desc": "les cotes des bookmakers de <a href=\"https://the-odds-api.com/\" target=\"_blank\">The Odds API</a>, sans leur marge",
+        "step4_title": "Force des équipes :",
+        "step4_desc": "l’attaque et la défense de chaque équipe, d’après les cotes des six dernières semaines. Les équipes peu cotées s’appuient sur les buts, et les cotes de la saison passée sont conservées d’une saison à l’autre.",
+        "step_home_title": "Avantage du terrain :",
+        "step_home_desc": "l’écart de buts domicile-extérieur propre à chaque championnat",
+        "step5_title": "Probabilités de match :",
+        "step5_desc": "victoire à domicile, nul ou victoire à l’extérieur pour chaque match restant, d’après les cotes quand il y en a, sinon un modèle de Poisson",
+        "step6_title": "10 000 saisons :",
+        "step6_desc": "chaque match restant, joué 10 000 fois",
+        "step7_title": "Positions finales :",
+        "step7_desc": "combien de fois chaque équipe a fini à chaque place",
         "about_title": "À propos de moi",
-        "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, <b>analyste de données football</b>.",
-        "about_p2": "Le Simulateur de Ligues de Football est mon projet personnel. Il a commencé comme un notebook et se met maintenant à jour tout seul deux fois par jour pour neuf championnats.",
+        "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, <b>analyste de données football</b> @ SkillCorner.",
+        "about_p2": "Le Simulateur de Ligues de Football est un projet personnel. Au départ, l’idée était assez simple : prendre un classement, jouer le reste de la saison des milliers de fois avec des probabilités calculées de victoire, nul et défaite, et voir où finit chaque équipe. Il n’a pas cessé de grandir depuis. Aujourd’hui, il couvre neuf championnats, combine les résultats passés et les cotes des paris, montre comment les chances de chaque équipe évoluent semaine après semaine et se met à jour tout seul deux fois par jour.",
         "about_p3": "J’écris sur la façon dont je le construis, et sur d’autres projets d’analyse football, sur <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
         "about_cta": "Envie de parler de données football ? Écrivez-moi.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Créé avec Python et Streamlit",
@@ -550,25 +550,25 @@ TRANSLATIONS = {
             "Questa simulazione combina <b>risultati storici</b> e <b>quote delle scommesse</b> per stimare le probabilità dei risultati delle partite.  "
             "Poi esegue <b>10.000 simulazioni Monte Carlo</b> di tutte le partite rimanenti per calcolare la probabilità che ogni squadra finisca in ogni posizione della classifica."
         ),
-        "step1_title": "Dati Storici:",
-        "step1_desc": 'Raccoglie la classifica attuale tramite web scraping (<a href="https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026" target="_blank">ESPN</a>).',
+        "step1_title": "Classifica:",
+        "step1_desc": "la classifica attuale, da <a href=\"https://www.espn.com/soccer/standings/_/league/ENG.1/season/2026\" target=\"_blank\">ESPN</a>",
         "step2_title": "Calendario:",
-        "step2_desc": 'Risultati storici e partite rimanenti ottenuti tramite l\'<a href="https://www.football-data.org/" target="_blank">API di Football-Data.org</a>.',
-        "step3_title": "Quote delle Scommesse:",
-        "step3_desc": 'Le partite già quotate dai bookmaker (<a href="https://the-odds-api.com/" target="_blank">The Odds API</a>) usano direttamente le loro quote, senza il margine.',
-        "step4_title": "Forza delle Squadre:",
-        "step4_desc": "Calcola la forza offensiva e difensiva di ogni squadra da ciò che implicano le quote delle ultime sei settimane. Una squadra poco quotata resta vicina alla sua forza calcolata sui gol, avvicinata alla media del campionato (o a quella di una tipica neopromossa o retrocessa) fino a metà stagione.",
-        "step_home_title": "Fattore Campo:",
-        "step_home_desc": "Aumenta i gol attesi della squadra di casa in base alla differenza storica di gol tra casa e trasferta in ogni campionato.",
-        "step5_title": "Probabilità delle Partite:",
-        "step5_desc": "Genera le probabilità dei risultati combinando modelli di Poisson e le quote del mercato.",
-        "step6_title": "Simulazioni Monte Carlo:",
-        "step6_desc": "Esegue 10.000 simulazioni complete della stagione per coprire tutti gli scenari possibili.",
-        "step7_title": "Posizioni Finali:",
-        "step7_desc": "Aggrega i risultati delle simulazioni in distribuzioni di probabilità.",
+        "step2_desc": "risultati passati e partite rimanenti, dall’<a href=\"https://www.football-data.org/\" target=\"_blank\">API di Football-Data.org</a>",
+        "step3_title": "Quote:",
+        "step3_desc": "le quote dei bookmaker da <a href=\"https://the-odds-api.com/\" target=\"_blank\">The Odds API</a>, senza il loro margine",
+        "step4_title": "Forza delle squadre:",
+        "step4_desc": "attacco e difesa di ogni squadra, dalle quote delle ultime sei settimane. Le squadre poco quotate si basano sui gol, e le quote della stagione passata restano valide da una stagione all’altra.",
+        "step_home_title": "Fattore campo:",
+        "step_home_desc": "lo scarto di gol casa-trasferta proprio di ogni campionato",
+        "step5_title": "Probabilità delle partite:",
+        "step5_desc": "vittoria in casa, pareggio o vittoria in trasferta in ogni partita rimanente, dalle quote se ci sono, altrimenti da un modello di Poisson",
+        "step6_title": "10.000 stagioni:",
+        "step6_desc": "ogni partita rimanente, giocata 10.000 volte",
+        "step7_title": "Posizioni finali:",
+        "step7_desc": "quante volte ogni squadra è finita in ogni posizione",
         "about_title": "Chi Sono",
-        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati calcistici</b>.",
-        "about_p2": "Il Simulatore di Campionati di Calcio è il mio progetto personale. È nato come notebook e ora si aggiorna da solo due volte al giorno per nove campionati.",
+        "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati calcistici</b> @ SkillCorner.",
+        "about_p2": "Il Simulatore di Campionati di Calcio è un progetto personale. È nato da un’idea piuttosto semplice: prendere una classifica, giocare il resto della stagione migliaia di volte con probabilità calcolate di vittoria, pareggio e sconfitta, e vedere dove finisce ogni squadra. Da lì non ha smesso di crescere. Oggi copre nove campionati, combina i risultati passati con le quote delle scommesse, mostra come cambiano le probabilità di ogni squadra settimana dopo settimana e si aggiorna da solo due volte al giorno.",
         "about_p3": "Scrivo di come lo costruisco, e di altri progetti di analisi calcistica, su <a href=\"https://medium.com/@vickyfrissdekereki\" target=\"_blank\">Medium</a>.",
         "about_cta": "Vuoi parlare di dati sul calcio? Scrivimi.",
         "footer": "© 2026 Victoria Friss de Kereki &middot; Realizzato con Python e Streamlit",
@@ -1089,7 +1089,6 @@ st.markdown("""
     --good-bg: rgba(46,125,50,0.10);
     --bad-bg: rgba(198,40,40,0.08);
     --hero-top: #e3f1e5;
-    --hero-glow: rgba(102,187,106,0.22);
     --hero-ink: #16301a;
     --hero-line: rgba(46,125,50,0.28);
 }
@@ -1108,7 +1107,6 @@ st.markdown("""
         --good-bg: rgba(125,220,132,0.12);
         --bad-bg: rgba(255,138,128,0.12);
         --hero-top: #17281b;
-        --hero-glow: rgba(102,187,106,0.14);
         --hero-ink: #f1f5f1;
         --hero-line: rgba(102,187,106,0.35);
     }
@@ -1154,11 +1152,11 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .app-card {
     background-color: var(--card-bg);
     color: var(--text-main);
-    border-radius: 12px;
+    border-radius: 8px;
     box-shadow: var(--card-shadow);
     transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
-.app-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
+.app-card:hover { box-shadow: var(--card-shadow-hover); }
 .app-card a, .app-card h1, .app-card h3 { color: var(--accent-text); }
 .app-card h3 { font-size: 22px; font-weight: 700; }
 /* A slim brand-green rule along the top edge of every card below the hero
@@ -1166,7 +1164,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
    back to the banner's colour without repeating its full treatment. */
 .app-card { border-top: 4px solid #2E7D32; }
 
-/* Hero: a short, centred intro on a soft green wash that fades into the page. Colours come from the theme
+/* Hero: a short, centred intro on a light green band that fades into the page. Colours come from the theme
    tokens, so it follows light and dark mode like the rest of the page.
    Full-bleed via margin calc(-50vw + 50%) (100vw would overshoot by the
    scrollbar gutter reserved further up); margin-top cancels
@@ -1178,7 +1176,6 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     margin-bottom: 24px;
     padding: 30px 24px 26px;
     background:
-        radial-gradient(ellipse 55% 90% at 85% 0%, var(--hero-glow), transparent 70%),
         linear-gradient(180deg, var(--hero-top) 0%, var(--page-bg) 100%);
 }
 .hero-inner { max-width: 760px; margin: 0 auto; text-align: center; }
@@ -1236,12 +1233,6 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .app-card p, .app-card li { color: var(--text-main); font-size: 15px; line-height: 1.6; }
 
-/* Step numbers in the methodology list: plain green figures, like a
-   numbered list in print */
-.step-circle {
-    color: var(--accent-text); font-weight: 800; font-size: 18px; line-height: 1.3;
-    font-variant-numeric: tabular-nums; width: 28px; flex-shrink: 0;
-}
 
 /* Full-bleed methodology band -- same edge-to-edge technique as .hero-banner,
    but a light green tint instead of solid brand green: this section needs to
@@ -1299,23 +1290,62 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     font-size: 15px; line-height: 1.6;
     text-align: center !important;
 }
-/* Steps as a plain numbered list in two columns (one on phones), each step
-   on a thin rule, so the full page width doesn't leave one long thin list */
-.method-steps-grid {
+/* The method as a row of steps joined by a line. Each step shows its number
+   and name; its details open in a small box on hover, or on tap (focus) on
+   touch screens. 4 + 4 on medium screens, a plain list on phones. */
+.method-flow {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
-    gap: 0 40px;
-    max-width: 980px;
-    margin: 24px auto 0;
-    text-align: left;
+    grid-template-columns: repeat(8, 1fr);
+    max-width: 1200px;
+    margin: 32px auto 8px;
 }
-.method-step-card {
-    display: flex;
-    gap: 6px;
-    padding: 14px 0;
-    border-top: 1px solid var(--border-light);
+.flow-step { position: relative; padding: 0 6px; text-align: center; cursor: default; outline: none; }
+.flow-step::before {
+    content: ""; position: absolute; top: 17px; left: -50%; width: 100%; height: 2px;
+    background-color: var(--accent-text); opacity: 0.3;
 }
-.method-step-card p { margin: 0; color: var(--text-main); font-size: 14px; line-height: 1.55; text-align: left !important; }
+.flow-step:first-child::before { display: none; }
+.flow-num {
+    position: relative; display: inline-flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 50%;
+    background-color: var(--section-band-bg); border: 2px solid var(--accent-text);
+    color: var(--accent-text); font-weight: 800; font-size: 15px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+.flow-step:hover .flow-num, .flow-step:focus .flow-num { background-color: var(--accent-text); color: #fff; }
+.flow-title { display: block; margin-top: 10px; font-size: 14px; font-weight: 700; line-height: 1.3; color: var(--text-main); }
+.flow-tip {
+    position: absolute; top: 100%; left: 50%; transform: translateX(-50%); z-index: 5;
+    width: 250px; margin-top: 10px; padding: 12px 14px;
+    background-color: var(--card-bg); border: 1px solid var(--border-light); border-radius: 8px;
+    box-shadow: var(--card-shadow); color: var(--text-main);
+    font-size: 13px; line-height: 1.5; text-align: left;
+    opacity: 0; visibility: hidden; transition: opacity 0.15s ease;
+}
+/* The details read as a sentence in the box */
+.flow-tip::first-letter { text-transform: uppercase; }
+/* Invisible bridge over the gap, so the box stays open on the way to its links */
+.flow-tip::before { content: ""; position: absolute; top: -12px; left: 0; right: 0; height: 12px; }
+.flow-step:hover .flow-tip, .flow-step:focus .flow-tip, .flow-step:focus-within .flow-tip { opacity: 1; visibility: visible; }
+.flow-step:first-child .flow-tip { left: 0; transform: none; }
+.flow-step:last-child .flow-tip { left: auto; right: 0; transform: none; }
+@media (max-width: 1000px) {
+    .method-flow { grid-template-columns: repeat(4, 1fr); row-gap: 28px; }
+    .flow-step:nth-child(5)::before { display: none; }
+    .flow-step:nth-child(4) .flow-tip, .flow-step:nth-child(8) .flow-tip { left: auto; right: 0; transform: none; }
+    .flow-step:nth-child(5) .flow-tip { left: 0; transform: none; }
+}
+@media (max-width: 600px) {
+    .method-flow { grid-template-columns: 1fr; row-gap: 14px; }
+    .flow-step { display: grid; grid-template-columns: 36px 1fr; column-gap: 12px; text-align: left; }
+    .flow-step::before { display: none; }
+    .flow-title { margin-top: 7px; }
+    .flow-tip {
+        position: static; grid-column: 2; width: auto; transform: none; margin: 2px 0 0; padding: 0;
+        background: none; border: 0; box-shadow: none; opacity: 1; visibility: visible;
+    }
+    .flow-tip::before { display: none; }
+}
 
 /* Full-bleed "About Me" closing band -- same edge-to-edge technique as the
    hero, but the methodology band's light tint rather than a solid brand-green
@@ -1365,16 +1395,9 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .status-sep, .status-date { opacity: 0.6; font-variant-numeric: tabular-nums; }
 .status-dot {
     width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-    background-color: #2E7D32; box-shadow: 0 0 0 0 rgba(46,125,50,0.5);
-    animation: status-pulse 2s ease-out infinite;
+    background-color: #2E7D32;
 }
-.status-banner.stale .status-dot { background-color: #F0A04B; animation: none; }
-@keyframes status-pulse {
-    0% { box-shadow: 0 0 0 0 rgba(46,125,50,0.5); }
-    70% { box-shadow: 0 0 0 7px rgba(46,125,50,0); }
-    100% { box-shadow: 0 0 0 0 rgba(46,125,50,0); }
-}
-@media (prefers-reduced-motion: reduce) { .status-dot { animation: none; } }
+.status-banner.stale .status-dot { background-color: #F0A04B; }
 /* Phones: the pill doesn't fit on one line, and wrapping left the "·" dangling
    at the end of the first line -- stack it as two centred lines instead. */
 @media (max-width: 600px) {
@@ -1383,19 +1406,18 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     .status-banner > .status-dot { display: none; }
     .status-banner b::before {
         content: ""; width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-        background-color: #2E7D32; animation: status-pulse 2s ease-out infinite;
+        background-color: #2E7D32;
     }
-    .status-banner.stale b::before { background-color: #F0A04B; animation: none; }
+    .status-banner.stale b::before { background-color: #F0A04B; }
     .status-sep { display: none; }
 }
-@media (max-width: 600px) and (prefers-reduced-motion: reduce) { .status-banner b::before { animation: none; } }
 
 /* Data table: deliberately a fixed light card in any theme, same reasoning as
    the icon chips -- the pandas-rendered cells inside are colour-graded assuming
    a light background, so the frame around them stays light too. */
 .table-card {
     background-color: #ffffff;
-    border-radius: 12px;
+    border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.06);
     padding: 20px 24px;
     width: 100%;
@@ -1483,7 +1505,7 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 @media (max-width: 600px) { .headline-cards.four, .headline-cards.five { grid-template-columns: 1fr; } }
 .headline-card {
     background-color: var(--card-bg);
-    border-radius: 12px;
+    border-radius: 8px;
     box-shadow: var(--card-shadow);
     border-top: 3px solid #2E7D32;
     padding: 20px 22px 14px;
@@ -1539,7 +1561,7 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 /* Season trend: a white card around Streamlit's own radio, multiselect and chart */
 .st-key-trend_card {
     background-color: var(--card-bg);
-    border-radius: 12px;
+    border-radius: 8px;
     box-shadow: var(--card-shadow);
     border-top: 3px solid #2E7D32;
     padding: 22px 24px 12px;
@@ -1912,7 +1934,6 @@ header { display: none; }
 .st-key-lang_switcher div.stButton > button[kind="secondary"]:hover {
     background-color: #ffffff !important;
     color: #2E7D32 !important;
-    transform: translateY(-1px);
     box-shadow: 0 2px 6px rgba(0,0,0,0.25) !important;
 }
 /* A white pill with a thin green ring (tried first) read too close to the
@@ -2666,39 +2687,15 @@ st.markdown(f"""
 <div class="methodology-inner">
 <h2 class="methodology-heading">{t("methodology_title")}</h2>
 <p class="methodology-intro-text">{t("methodology_intro")}</p>
-<div class="method-steps-grid">
-<div class="method-step-card">
-<div class="step-circle">1</div>
-<p><b>{t("step1_title")}</b> {t("step1_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">2</div>
-<p><b>{t("step2_title")}</b> {t("step2_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">3</div>
-<p><b>{t("step3_title")}</b> {t("step3_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">4</div>
-<p><b>{t("step4_title")}</b> {t("step4_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">5</div>
-<p><b>{t("step_home_title")}</b> {t("step_home_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">6</div>
-<p><b>{t("step5_title")}</b> {t("step5_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">7</div>
-<p><b>{t("step6_title")}</b> {t("step6_desc")}</p>
-</div>
-<div class="method-step-card">
-<div class="step-circle">8</div>
-<p><b>{t("step7_title")}</b> {t("step7_desc")}</p>
-</div>
+<div class="method-flow">
+<div class="flow-step" tabindex="0"><span class="flow-num">1</span><span class="flow-title">{t("step1_title").rstrip(" :")}</span><span class="flow-tip">{t("step1_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">2</span><span class="flow-title">{t("step2_title").rstrip(" :")}</span><span class="flow-tip">{t("step2_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">3</span><span class="flow-title">{t("step3_title").rstrip(" :")}</span><span class="flow-tip">{t("step3_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">4</span><span class="flow-title">{t("step4_title").rstrip(" :")}</span><span class="flow-tip">{t("step4_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">5</span><span class="flow-title">{t("step_home_title").rstrip(" :")}</span><span class="flow-tip">{t("step_home_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">6</span><span class="flow-title">{t("step5_title").rstrip(" :")}</span><span class="flow-tip">{t("step5_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">7</span><span class="flow-title">{t("step6_title").rstrip(" :")}</span><span class="flow-tip">{t("step6_desc")}</span></div>
+<div class="flow-step" tabindex="0"><span class="flow-num">8</span><span class="flow-title">{t("step7_title").rstrip(" :")}</span><span class="flow-tip">{t("step7_desc")}</span></div>
 </div>
 </div>
 </div>
