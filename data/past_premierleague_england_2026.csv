@@ -100,9 +100,9 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-11-08T14:00:00Z,10,FINISHED,Brighton & Hove Albion FC,Brentford FC,2,0,HOME_TEAM
 2026-11-08T16:30:00Z,10,FINISHED,Manchester United FC,Aston Villa FC,4,4,DRAW
 2026-11-21T12:30:00Z,11,FINISHED,Manchester City FC,Fulham FC,1,1,DRAW
-2026-11-21T15:00:00Z,11,FINISHED,Aston Villa FC,Sunderland AFC,0,0,DRAW
 2026-11-21T15:00:00Z,11,FINISHED,Coventry City FC,Crystal Palace FC,3,2,HOME_TEAM
 2026-11-21T15:00:00Z,11,FINISHED,Tottenham Hotspur FC,Ipswich Town FC,2,0,HOME_TEAM
+2026-11-21T15:00:00Z,11,FINISHED,Aston Villa FC,Sunderland AFC,0,0,DRAW
 2026-11-21T15:00:00Z,11,FINISHED,Chelsea FC,Leeds United FC,1,4,AWAY_TEAM
 2026-11-21T15:00:00Z,11,FINISHED,AFC Bournemouth,Nottingham Forest FC,2,0,HOME_TEAM
 2026-11-21T17:30:00Z,11,FINISHED,Newcastle United FC,Arsenal FC,2,2,DRAW
@@ -120,14 +120,14 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-11-29T14:05:00Z,12,FINISHED,Crystal Palace FC,Hull City AFC,2,3,AWAY_TEAM
 2026-11-29T16:30:00Z,12,FINISHED,Arsenal FC,Manchester City FC,2,2,DRAW
 2026-12-01T20:00:00Z,13,FINISHED,Coventry City FC,Ipswich Town FC,2,0,HOME_TEAM
-2026-12-02T19:30:00Z,13,FINISHED,Manchester City FC,Leeds United FC,2,0,HOME_TEAM
-2026-12-02T19:30:00Z,13,FINISHED,Chelsea FC,Crystal Palace FC,2,1,HOME_TEAM
 2026-12-02T19:30:00Z,13,FINISHED,Liverpool FC,Sunderland AFC,2,1,HOME_TEAM
 2026-12-02T19:30:00Z,13,FINISHED,Hull City AFC,Nottingham Forest FC,1,1,DRAW
-2026-12-02T20:15:00Z,13,FINISHED,AFC Bournemouth,Brighton & Hove Albion FC,0,0,DRAW
+2026-12-02T19:30:00Z,13,FINISHED,Chelsea FC,Crystal Palace FC,2,1,HOME_TEAM
+2026-12-02T19:30:00Z,13,FINISHED,Manchester City FC,Leeds United FC,2,0,HOME_TEAM
 2026-12-02T20:15:00Z,13,FINISHED,Aston Villa FC,Everton FC,2,1,HOME_TEAM
 2026-12-02T20:15:00Z,13,FINISHED,Brentford FC,Arsenal FC,1,1,DRAW
 2026-12-02T20:15:00Z,13,FINISHED,Newcastle United FC,Manchester United FC,2,1,HOME_TEAM
+2026-12-02T20:15:00Z,13,FINISHED,AFC Bournemouth,Brighton & Hove Albion FC,0,0,DRAW
 2026-12-03T20:00:00Z,13,FINISHED,Tottenham Hotspur FC,Fulham FC,1,1,DRAW
 2026-12-05T12:30:00Z,14,FINISHED,Chelsea FC,Liverpool FC,3,0,HOME_TEAM
 2026-12-05T15:00:00Z,14,FINISHED,Leeds United FC,Ipswich Town FC,2,1,HOME_TEAM
@@ -148,3 +148,4 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-13T14:00:00Z,15,FINISHED,Arsenal FC,AFC Bournemouth,4,1,HOME_TEAM
 2026-12-13T16:30:00Z,15,FINISHED,Coventry City FC,Aston Villa FC,0,6,AWAY_TEAM
 2026-12-13T19:00:00Z,15,FINISHED,Crystal Palace FC,Manchester United FC,2,1,HOME_TEAM
+2026-12-14T20:00:00Z,15,FINISHED,Hull City AFC,Tottenham Hotspur FC,2,0,HOME_TEAM
