@@ -1188,7 +1188,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .hero-banner .hero-copy .hero-description {
     color: var(--text-main);
     opacity: 0.8;
-    font-size: 14.5px;
+    font-size: 15px;
     line-height: 1.55;
     max-width: 560px;
     margin: 0 auto 12px;
@@ -1287,7 +1287,9 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .flow-step { position: relative; padding: 0 6px; text-align: center; cursor: default; outline: none; }
 .flow-step::before {
-    content: ""; position: absolute; top: 17px; left: -50%; width: 100%; height: 2px;
+    /* From the edge of the previous circle to the edge of this one, so the
+       line never runs through a circle */
+    content: ""; position: absolute; top: 17px; left: calc(-50% + 24px); width: calc(100% - 48px); height: 2px;
     background-color: var(--accent-text); opacity: 0.3;
 }
 .flow-step:first-child::before { display: none; }
@@ -1350,7 +1352,7 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .about-band-inner { max-width: 680px; margin: 0 auto; }
 .about-band .about-heading { color: var(--text-main); }
-.about-band p { color: var(--text-main); font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
+.about-band p { color: var(--text-main); font-size: 16px; line-height: 1.6; margin: 0 0 12px; }
 .about-band .about-cta-text {
     margin: 8px 0 0; font-size: 17px; font-weight: 700; color: var(--accent-text);
 }
@@ -1423,7 +1425,7 @@ div.table-wrapper { width: 100%; overflow-x: auto; }
 [data-testid="stMain"] { overflow-x: hidden; }
 
 /* "Matchday 9 of 38 · 29 to play" under the league name */
-.season-progress { margin: -4px 0 0; font-size: 13px; font-weight: 500; color: var(--text-main); opacity: 0.7; }
+.season-progress { margin: -4px 0 0; font-size: 14px; font-weight: 500; color: var(--text-main); opacity: 0.7; }
 
 /* Instant hover explanation on each percentage cell (see add_cell_tooltips).
    z-index clears the sticky frozen columns (z-index up to 6). */
@@ -1444,14 +1446,14 @@ td.tip-left .cell-tip { left: auto; right: 0; }
    which otherwise paint over its tip row by row. */
 td.team-tip:hover { z-index: 10; text-decoration: underline dotted; text-underline-offset: 3px; }
 td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
-.form-title { display: block; margin-bottom: 5px; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.75; }
+.form-title { display: block; margin-bottom: 5px; font-size: 12px; font-weight: 700; opacity: 0.8; }
 .form-title.later { margin-top: 9px; }
 .form-game { display: flex; align-items: center; gap: 8px; padding: 2px 6px; margin: 0 -6px; border-radius: 4px; font-weight: 500; }
 .form-game.latest { background-color: rgba(255,255,255,0.12); }
 .form-date { min-width: 44px; opacity: 0.65; font-variant-numeric: tabular-nums; }
 .form-chip {
-    display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px;
-    border-radius: 4px; font-size: 11px; font-weight: 700; color: #ffffff;
+    display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px;
+    border-radius: 4px; font-size: 12px; font-weight: 700; color: #ffffff;
 }
 .form-chip.W { background-color: #2E7D32; }
 .form-chip.D { background-color: #8A8F8B; }
@@ -1502,9 +1504,10 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 .headline-sub { margin: 3px 0 16px; font-size: 13px; line-height: 1.4; color: var(--text-main); opacity: 0.7; }
 .headline-row {
     display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; align-items: baseline;
-    margin-bottom: 12px; font-size: 13px; color: var(--text-main);
+    margin-bottom: 12px; font-size: 14px; color: var(--text-main);
 }
-.headline-row .team { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* Long club names wrap onto a second line rather than being cut off */
+.headline-row .team { font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
 .headline-row .pct { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .headline-bar { grid-column: 1 / -1; height: 4px; border-radius: 2px; background-color: var(--border-light); overflow: hidden; }
 .headline-bar span { display: block; height: 100%; background-color: #2E7D32; }
@@ -1518,31 +1521,31 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 .headline-label { display: flex; flex-direction: column; flex: 1; cursor: pointer; margin: 0; }
 .headline-long, .headline-check:checked + .headline-label .headline-short { display: none; }
 .headline-check:checked + .headline-label .headline-long { display: block; }
-.headline-toggle { display: block; margin: auto 0 4px; padding-top: 2px; font-size: 12px; font-weight: 600; color: var(--accent-text); }
+.headline-toggle { display: block; margin: auto 0 4px; padding-top: 2px; font-size: 13px; font-weight: 600; color: var(--accent-text); }
 .headline-toggle .less, .headline-check:checked + .headline-label .headline-toggle .more { display: none; }
 .headline-check:checked + .headline-label .headline-toggle .less { display: inline; }
 .mover-row {
     display: grid; grid-template-columns: minmax(0, 1fr) 4.2em; gap: 0 8px; align-items: baseline;
-    margin-bottom: 6px; font-size: 13px; color: var(--text-main);
+    margin-bottom: 6px; font-size: 14px; color: var(--text-main);
 }
 /* Mover rows have a second line instead of a bar, so they're spaced tighter
    to fit four in the same height as the other cards' four rows */
-.mover-row .team { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mover-row .team { font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
 .mover-row .mv-delta { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
 .mover-row .mv-delta.good { color: var(--good-text); }
 .mover-row .mv-delta.bad { color: var(--bad-text); }
-.mover-row .mv-what { grid-column: 1 / -1; font-size: 11px; line-height: 1.2; opacity: 0.6;
+.mover-row .mv-what { grid-column: 1 / -1; font-size: 12px; line-height: 1.25; opacity: 0.65;
     font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .headline-card.movers { border-top-color: #8A8F8B; }
 .headline-cutoff {
     margin: -2px 0 9px; padding-top: 4px; border-top: 1px dashed var(--accent-text);
-    font-size: 11px; font-weight: 600; color: var(--accent-text); text-align: right;
+    font-size: 12px; font-weight: 600; color: var(--accent-text); text-align: right;
 }
 /* Change over the last 7 days, before each card percentage */
-.headline-row .delta { margin-right: 7px; font-size: 11px; font-weight: 700; }
+.headline-row .delta { margin-right: 7px; font-size: 12px; font-weight: 700; }
 .delta.good { color: var(--good-text); }
 .delta.bad { color: var(--bad-text); }
-.delta-note { margin: 8px 2px 0; font-size: 11.5px; color: var(--text-main); opacity: 0.6; text-align: right; }
+.delta-note { margin: 8px 2px 0; font-size: 12px; color: var(--text-main); opacity: 0.65; text-align: right; }
 
 /* Season trend: a white card around Streamlit's own radio, multiselect and chart */
 .st-key-trend_card {
@@ -1555,7 +1558,7 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 }
 .trend-head { text-align: center; }
 .trend-head .trend-title { margin: 0; padding: 0; color: var(--text-main); }
-.st-key-trend_card .trend-head p.trend-sub { margin: 4px 0 0; font-size: 13px; color: var(--text-main); opacity: 0.7; }
+.st-key-trend_card .trend-head p.trend-sub { margin: 4px 0 0; font-size: 14px; color: var(--text-main); opacity: 0.7; }
 .st-key-trend_card [data-testid="stElementContainer"]:has(.stRadio) { width: 100% !important; }
 .st-key-trend_card .stRadio { display: flex; justify-content: center; width: 100%; }
 .st-key-trend_card [role="radiogroup"] { justify-content: center; gap: 6px 22px; }
@@ -1751,7 +1754,7 @@ div.stButton > button p {
 }
 div.stButton > button p:last-child {
     margin-top: 1px !important;
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.06em;
     opacity: 0.7;
 }
@@ -1944,7 +1947,7 @@ header { display: none; }
        needs less width per pill (no flag+code label has to share a row with
        three others), so all four fit on one line. */
     .st-key-lang_switcher { position: absolute; top: 8px; left: 50%; right: auto; transform: translateX(-50%); width: max-content; max-width: calc(100% - 16px); }
-    .st-key-lang_switcher div.stButton > button { font-size: 11px !important; height: 26px !important; min-height: 26px !important; padding: 0 8px !important; }
+    .st-key-lang_switcher div.stButton > button { font-size: 12px !important; height: 26px !important; min-height: 26px !important; padding: 0 8px !important; }
 }
 
 /* Three st.markdown calls on this page (font links, this stylesheet, the
@@ -2376,7 +2379,7 @@ def trend_chart_html(chart_light, chart_dark):
 <style>
 html, body {{ margin: 0; background: transparent; font-family: Inter, Roboto, Arial, sans-serif; }}
 #chart {{ width: 100%; }}
-#vg-tooltip-element {{ font-family: Inter, Roboto, Arial, sans-serif; font-size: 12px; border-radius: 8px; }}
+#vg-tooltip-element {{ font-family: Inter, Roboto, Arial, sans-serif; font-size: 13px; border-radius: 8px; }}
 #vg-tooltip-element td.key {{ padding-right: 14px; }}
 #vg-tooltip-element td.value {{ text-align: right; font-variant-numeric: tabular-nums; }}
 </style></head><body><div id="chart"></div><script>
@@ -2636,12 +2639,12 @@ with st.container(key="trend_card"):
                 escape = lambda name: re.sub(r"([.\[\]\\'\"])", r"\\\1", name)
                 chart = alt.layer(
                     alt.Chart(breaks).mark_rect(opacity=0.06, color="#888888").encode(x="start:T", x2="end:T"),
-                    alt.Chart(breaks).mark_text(baseline="top", dy=16, fontSize=10, opacity=0.55)
+                    alt.Chart(breaks).mark_text(baseline="top", dy=16, fontSize=11, opacity=0.65)
                         .encode(x="mid:T", y=alt.value(0), text="label:N"),
                     alt.Chart(md_marks).mark_rule(opacity=0.14, strokeWidth=1).encode(x="day:T"),
-                    alt.Chart(md_marks).mark_text(align="left", baseline="top", dx=3, dy=2, fontSize=10, opacity=0.55)
+                    alt.Chart(md_marks).mark_text(align="left", baseline="top", dx=3, dy=2, fontSize=11, opacity=0.65)
                         .encode(x="day:T", y=alt.value(0), text="label:N"),
-                    alt.Chart(md_marks_end).mark_text(align="right", baseline="top", dx=-3, dy=2, fontSize=10, opacity=0.55)
+                    alt.Chart(md_marks_end).mark_text(align="right", baseline="top", dx=-3, dy=2, fontSize=11, opacity=0.65)
                         .encode(x="day:T", y=alt.value(0), text="label:N"),
                     base.mark_line(strokeWidth=2.5, interpolate="monotone").encode(
                         detail="stretch:N", opacity=alt.condition(pick, alt.value(1), alt.value(0.15))),
