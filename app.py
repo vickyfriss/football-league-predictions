@@ -63,7 +63,7 @@ SHORT_NAMES = {
     # England
     "AFC Bournemouth": "Bournemouth", "Brighton & Hove Albion": "Brighton",
     "Manchester City": "Man City", "Manchester United": "Man United",
-    "Newcastle United": "Newcastle", "Nottingham Forest": "Nott'm Forest",
+    "Newcastle United": "Newcastle",
     "Tottenham Hotspur": "Tottenham", "West Ham United": "West Ham",
     "Wolverhampton Wanderers": "Wolves", "West Bromwich Albion": "West Brom",
     "Queens Park Rangers": "QPR", "Sheffield United": "Sheffield Utd",
