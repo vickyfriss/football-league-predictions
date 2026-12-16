@@ -56,29 +56,15 @@ COLUMN_LABELS = {
     "it": {"POS": "POS", "TEAM": "SQUADRA", "GP": "G", "GD": "DR", "PTS": "PT"},
 }
 
-# The names fans and match reports use, so long club names fit on a phone
-# instead of being cut off ("Wolverhampton Wa..."). Display only: the data,
-# colours and lookups all keep the full names.
+# Club names without the prefixes and suffixes nobody uses day to day
+# ("AFC", "1. FC", "TSG", "07"), so the proper name reads cleanly. Display
+# only: the data, colours and lookups all keep the full names.
 SHORT_NAMES = {
-    # England
-    "AFC Bournemouth": "Bournemouth", "Brighton & Hove Albion": "Brighton",
-    "Manchester City": "Man City", "Manchester United": "Man United",
-    "Newcastle United": "Newcastle",
-    "Tottenham Hotspur": "Tottenham", "West Ham United": "West Ham",
-    "Wolverhampton Wanderers": "Wolves", "West Bromwich Albion": "West Brom",
-    "Queens Park Rangers": "QPR", "Sheffield United": "Sheffield Utd",
-    "Preston North End": "Preston", "Blackburn Rovers": "Blackburn",
-    "Bolton Wanderers": "Bolton", "Charlton Athletic": "Charlton",
-    "Birmingham City": "Birmingham",
-    # Germany
-    "1. FC Union Berlin": "Union Berlin", "Bayer Leverkusen": "Leverkusen",
-    "Borussia Dortmund": "Dortmund", "Borussia Mönchengladbach": "Gladbach",
-    "Eintracht Frankfurt": "Frankfurt", "TSG Hoffenheim": "Hoffenheim",
+    "AFC Bournemouth": "Bournemouth",
+    "1. FC Union Berlin": "Union Berlin", "TSG Hoffenheim": "Hoffenheim",
     "SC Paderborn 07": "Paderborn",
-    # Italy, Spain, France, Netherlands, Portugal
-    "Internazionale": "Inter", "Deportivo La Coruña": "Deportivo",
-    "Paris Saint-Germain": "PSG", "Ajax Amsterdam": "Ajax",
-    "Feyenoord Rotterdam": "Feyenoord", "Vitória de Guimaraes": "Vitória SC",
+    "Internazionale": "Inter", "Ajax Amsterdam": "Ajax",
+    "Feyenoord Rotterdam": "Feyenoord",
 }
 
 
