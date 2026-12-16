@@ -6,6 +6,11 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ---
 
+## 16 December 2026
+
+- **Model:** Betting-market ratings carry over the summer break, so the first weeks of a new season start from last season's prices instead of falling back on the goals model. Ratings during the season are unchanged.
+- **Model:** The starting baselines for newly promoted and relegated teams now come from three seasons pooled (2023/24 to 2025/26) instead of one: 41 promoted teams across the big five leagues and 9 teams relegated from the Premier League, instead of 14 and 3.
+
 ## 3 December 2026
 
 - **Fixed:** The Brasileirão page crashed once the season finished, because the final table was read with one column too many.
