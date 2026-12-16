@@ -161,28 +161,23 @@ RELEGATED_FROM_ABOVE = {
 # scoreline swings the ratio wildly). These come from real completed
 # seasons instead, computed in the "Priors for Promoted and Relegated
 # Teams" notebook (Football-analytics repo):
+#   Three seasons pooled (2023/24, 2024/25, 2025/26), from football-data.co.uk
+#   results. One season alone is too noisy: with three relegated teams a
+#   year, a single unusual team moves the average a lot.
 #   PROMOTED: every team promoted into a "big 5" league (Premier League,
-#   La Liga, Bundesliga, Serie A, Ligue 1) for the one completed season
-#   football-data.org's free tier exposes -- n=14. All 14 scored below
-#   their new league's average; 12 of 14 conceded more than it (Hamburg and
-#   Sunderland were the exceptions). Means: attack 0.812, conceded 1.184.
-#   RELEGATED: the three teams relegated from the Premier League into the
-#   Championship in 2024/25 (Ipswich, Leicester, Southampton), over their
-#   following Championship season -- n=3. Ipswich and Southampton came back
-#   well above the Championship average on attack; Leicester was the outlier,
-#   finishing below average on attack and worse than average on defense.
-#   Means: attack 1.221, conceded 0.948.
+#   La Liga, Bundesliga, Serie A, Ligue 1) in those seasons -- n=41. 39 of 41
+#   scored below their new league's average and 34 of 41 conceded more than
+#   it. Means: attack 0.765, conceded 1.230.
+#   RELEGATED: the teams relegated from the Premier League, over their next
+#   Championship season -- n=9. Seven scored above the Championship average
+#   and six conceded below it. Means: attack 1.220, conceded 0.820.
 #   The constants below are those measured means, rounded to 3 decimals.
-#   A single point estimate will be wrong more often here than for
-#   promoted teams; treat this one as the rougher of the two priors.
-#   football-data.org's free tier only exposes the current season plus
-#   one prior, so this is the one full cohort available for either group
-#   right now -- revisit both once another promoted/relegated cohort
-#   completes a season and rolls into the cached data.
-PROMOTED_TEAM_ATTACK_RATIO = 0.812
-PROMOTED_TEAM_DEFENSE_RATIO = 1.184
-RELEGATED_TEAM_ATTACK_RATIO = 1.221
-RELEGATED_TEAM_DEFENSE_RATIO = 0.948
+#   Nine teams is still a small sample: treat the relegated prior as the
+#   rougher of the two, and add each new season once it's complete.
+PROMOTED_TEAM_ATTACK_RATIO = 0.765
+PROMOTED_TEAM_DEFENSE_RATIO = 1.230
+RELEGATED_TEAM_ATTACK_RATIO = 1.220
+RELEGATED_TEAM_DEFENSE_RATIO = 0.820
 
 
 def compute_final_probabilities(leagues, past_matches_dict, fixtures_dict, betting_odds_dict,
