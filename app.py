@@ -55,6 +55,35 @@ COLUMN_LABELS = {
     "fr": {"POS": "POS", "TEAM": "ÉQUIPE", "GP": "MJ", "GD": "DB", "PTS": "PTS"},
     "it": {"POS": "POS", "TEAM": "SQUADRA", "GP": "G", "GD": "DR", "PTS": "PT"},
 }
+
+# The names fans and match reports use, so long club names fit on a phone
+# instead of being cut off ("Wolverhampton Wa..."). Display only: the data,
+# colours and lookups all keep the full names.
+SHORT_NAMES = {
+    # England
+    "AFC Bournemouth": "Bournemouth", "Brighton & Hove Albion": "Brighton",
+    "Manchester City": "Man City", "Manchester United": "Man United",
+    "Newcastle United": "Newcastle", "Nottingham Forest": "Nott'm Forest",
+    "Tottenham Hotspur": "Tottenham", "West Ham United": "West Ham",
+    "Wolverhampton Wanderers": "Wolves", "West Bromwich Albion": "West Brom",
+    "Queens Park Rangers": "QPR", "Sheffield United": "Sheffield Utd",
+    "Preston North End": "Preston", "Blackburn Rovers": "Blackburn",
+    "Bolton Wanderers": "Bolton", "Charlton Athletic": "Charlton",
+    "Birmingham City": "Birmingham",
+    # Germany
+    "1. FC Union Berlin": "Union Berlin", "Bayer Leverkusen": "Leverkusen",
+    "Borussia Dortmund": "Dortmund", "Borussia Mönchengladbach": "Gladbach",
+    "Eintracht Frankfurt": "Frankfurt", "TSG Hoffenheim": "Hoffenheim",
+    "SC Paderborn 07": "Paderborn",
+    # Italy, Spain, France, Netherlands, Portugal
+    "Internazionale": "Inter", "Deportivo La Coruña": "Deportivo",
+    "Paris Saint-Germain": "PSG", "Ajax Amsterdam": "Ajax",
+    "Feyenoord Rotterdam": "Feyenoord", "Vitória de Guimaraes": "Vitória SC",
+}
+
+
+def short_name(team):
+    return SHORT_NAMES.get(team, team)
 # Brazil's table shows wins where the other leagues show goal difference
 WINS_LABEL = {"en": "W", "es": "PG", "pt-BR": "V", "fr": "G", "it": "V"}
 
@@ -118,8 +147,7 @@ TRANSLATIONS = {
         "m_relegation": "Relegation",
         "delta_note": "▲▼ change in the last 7 days (since {date})",
         "delta_tip": "Change since {date}",
-        "trend_eyebrow": "Season So Far",
-        "trend_title": "How the Chances Have Moved",
+        "trend_title": "How the chances have moved",
         "trend_sub": "Each team’s chance after every update this season",
         "trend_teams": "Teams",
         "md_short": "MD",
@@ -129,8 +157,7 @@ TRANSLATIONS = {
         "trend_empty": "Not enough updates yet this season to show a trend.",
         "trend_date": "Date",
         "trend_team": "Team",
-        "methodology_eyebrow": "The Method",
-        "methodology_title": "How This Simulation Works",
+        "methodology_title": "How this simulation works",
         "methodology_intro": (
             "This simulation combines <b>historical results</b> and <b>betting odds</b> to estimate match outcome probabilities.  "
             "It then runs <b>10,000 Monte Carlo simulations</b> for all remaining fixtures to calculate how likely each team is to finish in each league position."
@@ -151,8 +178,7 @@ TRANSLATIONS = {
         "step6_desc": "Run 10,000 full season simulations to cover all possible scenarios.",
         "step7_title": "Final Positions:",
         "step7_desc": "Aggregate the simulation results into probability distributions.",
-        "about_eyebrow": "The Creator",
-        "about_title": "About Me",
+        "about_title": "About me",
         "about_p1": 'Hi, I’m <b>Victoria Friss de Kereki</b>, a <b>Football Data Analyst</b> turning football data into <b>data-driven insights</b>, with a growing focus on probabilistic modelling and simulation.',
         "about_p2": "I build <b>data-driven insights</b>, <b>probabilistic simulations</b>, and <b>predictive models</b> to help sports organisations and analysts make informed decisions backed by data.",
         "about_p3": 'My work can be explored on <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, where I share projects on football analytics, player performance, and simulations.',
@@ -218,8 +244,7 @@ TRANSLATIONS = {
         "m_relegation": "Descenso",
         "delta_note": "▲▼ cambio en los últimos 7 días (desde el {date})",
         "delta_tip": "Cambio desde el {date}",
-        "trend_eyebrow": "La Temporada Hasta Ahora",
-        "trend_title": "Cómo Han Cambiado las Probabilidades",
+        "trend_title": "Cómo han cambiado las probabilidades",
         "trend_sub": "La probabilidad de cada equipo tras cada actualización de esta temporada",
         "trend_teams": "Equipos",
         "md_short": "J",
@@ -229,8 +254,7 @@ TRANSLATIONS = {
         "trend_empty": "Todavía no hay suficientes actualizaciones esta temporada para mostrar una tendencia.",
         "trend_date": "Fecha",
         "trend_team": "Equipo",
-        "methodology_eyebrow": "El Método",
-        "methodology_title": "Cómo Funciona Esta Simulación",
+        "methodology_title": "Cómo funciona esta simulación",
         "methodology_intro": (
             "Esta simulación combina <b>resultados históricos</b> y <b>cuotas de las casas de apuestas</b> para estimar las probabilidades de resultado de cada partido.  "
             "Luego ejecuta <b>10.000 simulaciones de Monte Carlo</b> sobre todos los partidos restantes para calcular la probabilidad de que cada equipo termine en cada posición de la liga."
@@ -251,8 +275,7 @@ TRANSLATIONS = {
         "step6_desc": "Ejecuta 10.000 simulaciones completas de la temporada para cubrir todos los escenarios posibles.",
         "step7_title": "Posiciones Finales:",
         "step7_desc": "Resume los resultados de la simulación en distribuciones de probabilidad.",
-        "about_eyebrow": "La Creadora",
-        "about_title": "Sobre Mí",
+        "about_title": "Sobre mí",
         "about_p1": 'Hola, soy <b>Victoria Friss de Kereki</b>, <b>analista de datos de fútbol</b> que transforma datos futbolísticos en <b>insights valiosos</b>, con un enfoque creciente en modelado probabilístico y simulación.',
         "about_p2": "Construyo <b>insights basados en datos</b>, <b>simulaciones probabilísticas</b> y <b>modelos predictivos</b> para ayudar a organizaciones deportivas y analistas a tomar decisiones más informadas.",
         "about_p3": 'Puedes explorar mi trabajo en <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, donde comparto proyectos sobre análisis de fútbol, rendimiento de jugadores y simulaciones.',
@@ -318,8 +341,7 @@ TRANSLATIONS = {
         "m_relegation": "Rebaixamento",
         "delta_note": "▲▼ variação nos últimos 7 dias (desde {date})",
         "delta_tip": "Variação desde {date}",
-        "trend_eyebrow": "A Temporada Até Agora",
-        "trend_title": "Como as Chances Mudaram",
+        "trend_title": "Como as chances mudaram",
         "trend_sub": "A chance de cada time após cada atualização desta temporada",
         "trend_teams": "Times",
         "md_short": "R",
@@ -329,8 +351,7 @@ TRANSLATIONS = {
         "trend_empty": "Ainda não há atualizações suficientes nesta temporada para mostrar uma tendência.",
         "trend_date": "Data",
         "trend_team": "Time",
-        "methodology_eyebrow": "O Método",
-        "methodology_title": "Como Esta Simulação Funciona",
+        "methodology_title": "Como esta simulação funciona",
         "methodology_intro": (
             "Esta simulação combina <b>resultados históricos</b> e <b>odds de apostas</b> para estimar as probabilidades de resultado de cada partida.  "
             "Em seguida, executa <b>10.000 simulações de Monte Carlo</b> para todas as partidas restantes, calculando a probabilidade de cada time terminar em cada posição da liga."
@@ -351,8 +372,7 @@ TRANSLATIONS = {
         "step6_desc": "Executa 10.000 simulações completas da temporada para cobrir todos os cenários possíveis.",
         "step7_title": "Posições Finais:",
         "step7_desc": "Resume os resultados da simulação em distribuições de probabilidade.",
-        "about_eyebrow": "A Criadora",
-        "about_title": "Sobre Mim",
+        "about_title": "Sobre mim",
         "about_p1": 'Olá, sou <b>Victoria Friss de Kereki</b>, <b>analista de dados de futebol</b> que transforma dados do futebol em <b>insights valiosos</b>, com foco crescente em modelagem probabilística e simulação.',
         "about_p2": "Eu crio <b>insights orientados por dados</b>, <b>simulações probabilísticas</b> e <b>modelos preditivos</b> para ajudar organizações esportivas e analistas a tomar decisões mais informadas.",
         "about_p3": 'Você pode conhecer meu trabalho no <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, onde compartilho projetos sobre análise de futebol, desempenho de jogadores e simulações.',
@@ -418,8 +438,7 @@ TRANSLATIONS = {
         "m_relegation": "Relégation",
         "delta_note": "▲▼ évolution sur les 7 derniers jours (depuis le {date})",
         "delta_tip": "Évolution depuis le {date}",
-        "trend_eyebrow": "La Saison Jusqu’ici",
-        "trend_title": "L’Évolution des Probabilités",
+        "trend_title": "L’évolution des probabilités",
         "trend_sub": "Les chances de chaque équipe après chaque mise à jour de la saison",
         "trend_teams": "Équipes",
         "md_short": "J",
@@ -429,8 +448,7 @@ TRANSLATIONS = {
         "trend_empty": "Pas encore assez de mises à jour cette saison pour afficher une tendance.",
         "trend_date": "Date",
         "trend_team": "Équipe",
-        "methodology_eyebrow": "La Méthode",
-        "methodology_title": "Comment Fonctionne Cette Simulation",
+        "methodology_title": "Comment fonctionne cette simulation",
         "methodology_intro": (
             "Cette simulation combine <b>résultats historiques</b> et <b>cotes des paris</b> pour estimer les probabilités de résultat des matchs.  "
             "Elle exécute ensuite <b>10 000 simulations de Monte-Carlo</b> pour tous les matchs restants afin de calculer la probabilité que chaque équipe termine à chaque place du classement."
@@ -451,8 +469,7 @@ TRANSLATIONS = {
         "step6_desc": "Exécute 10 000 simulations complètes de la saison pour couvrir tous les scénarios possibles.",
         "step7_title": "Positions Finales :",
         "step7_desc": "Agrège les résultats de la simulation en distributions de probabilité.",
-        "about_eyebrow": "La Créatrice",
-        "about_title": "À Propos de Moi",
+        "about_title": "À propos de moi",
         "about_p1": "Bonjour, je suis <b>Victoria Friss de Kereki</b>, une <b>analyste de données</b> spécialisée en football, qui transforme les données du jeu en <b>insights précieux</b>, avec un intérêt croissant pour la modélisation probabiliste et la simulation.",
         "about_p2": "Je conçois des <b>insights basés sur les données</b>, des <b>simulations probabilistes</b> et des <b>modèles prédictifs</b> pour aider les organisations sportives et les analystes à prendre des décisions plus éclairées.",
         "about_p3": 'Vous pouvez découvrir mon travail sur <a href="https://medium.com/@vickyfrissdekereki" target="_blank">Medium</a>, où je partage des projets sur l\'analyse du football, la performance des joueurs et les simulations.',
@@ -518,8 +535,7 @@ TRANSLATIONS = {
         "m_relegation": "Retrocessione",
         "delta_note": "▲▼ variazione negli ultimi 7 giorni (dal {date})",
         "delta_tip": "Variazione dal {date}",
-        "trend_eyebrow": "La Stagione Finora",
-        "trend_title": "Come Sono Cambiate le Probabilità",
+        "trend_title": "Come sono cambiate le probabilità",
         "trend_sub": "Le probabilità di ogni squadra dopo ogni aggiornamento della stagione",
         "trend_teams": "Squadre",
         "md_short": "G",
@@ -529,8 +545,7 @@ TRANSLATIONS = {
         "trend_empty": "Non ci sono ancora abbastanza aggiornamenti in questa stagione per mostrare un andamento.",
         "trend_date": "Data",
         "trend_team": "Squadra",
-        "methodology_eyebrow": "Il Metodo",
-        "methodology_title": "Come Funziona Questa Simulazione",
+        "methodology_title": "Come funziona questa simulazione",
         "methodology_intro": (
             "Questa simulazione combina <b>risultati storici</b> e <b>quote delle scommesse</b> per stimare le probabilità dei risultati delle partite.  "
             "Poi esegue <b>10.000 simulazioni Monte Carlo</b> di tutte le partite rimanenti per calcolare la probabilità che ogni squadra finisca in ogni posizione della classifica."
@@ -551,7 +566,6 @@ TRANSLATIONS = {
         "step6_desc": "Esegue 10.000 simulazioni complete della stagione per coprire tutti gli scenari possibili.",
         "step7_title": "Posizioni Finali:",
         "step7_desc": "Aggrega i risultati delle simulazioni in distribuzioni di probabilità.",
-        "about_eyebrow": "La Creatrice",
         "about_title": "Chi Sono",
         "about_p1": "Ciao, sono <b>Victoria Friss de Kereki</b>, <b>analista di dati</b> specializzata nel calcio, che trasforma i dati del gioco in <b>insight preziosi</b>, con un interesse crescente per la modellazione probabilistica e la simulazione.",
         "about_p2": "Sviluppo <b>analisi basate sui dati</b>, <b>simulazioni probabilistiche</b> e <b>modelli predittivi</b> per aiutare organizzazioni sportive e analisti a prendere decisioni più informate.",
@@ -671,6 +685,7 @@ def style_probabilities_table(df, column_labels=None, zones=None):
     # their job everywhere else in the app.
     column_labels = column_labels or {"POS": "POS", "TEAM": "TEAM", "GP": "GP", "GD": "GD", "PTS": "PTS"}
     display_df = display_df.rename(columns=column_labels)
+    display_df[column_labels["TEAM"]] = display_df[column_labels["TEAM"]].map(short_name)
     # GD shown as text with a true minus sign ("−4"); the underlying data (and the CSV) stays numeric
     if column_labels.get("GD") in display_df.columns:
         display_df[column_labels["GD"]] = display_df[column_labels["GD"]].map(lambda v: "" if pd.isna(v) else str(int(v)).replace("-", "\u2212"))
@@ -783,7 +798,7 @@ def add_cell_tooltips(table_html, df, form=None, upcoming=None):
                 f'<span class="form-date">{date.day} {SHORT_MONTHS[st.session_state.lang][date.month - 1]}</span>'
                 f'<span class="form-chip {res}">{t("form_" + res)}</span>'
                 f'<span class="form-score">{gf}\u2013{ga}</span>'
-                f'<span>{html.escape(opp)} ({t("form_home") if home else t("form_away")})</span></span>'
+                f'<span>{html.escape(short_name(opp))} ({t("form_home") if home else t("form_away")})</span></span>'
                 for k, (res, gf, ga, opp, home, date) in enumerate(games)
             )
             # Next games above the last ones, soonest first
@@ -791,7 +806,7 @@ def add_cell_tooltips(table_html, df, form=None, upcoming=None):
             next_rows = "".join(
                 f'<span class="form-game">'
                 f'<span class="form-date">{date.day} {SHORT_MONTHS[st.session_state.lang][date.month - 1]}</span>'
-                f'<span>{html.escape(opp)} ({t("form_home") if home else t("form_away")})</span></span>'
+                f'<span>{html.escape(short_name(opp))} ({t("form_home") if home else t("form_away")})</span></span>'
                 for opp, home, date in nxt
             )
             parts = (f'<span class="form-title">{t("next_game") if len(nxt) == 1 else t("next_games", n=len(nxt))}</span>{next_rows}' if nxt else "")
@@ -801,7 +816,7 @@ def add_cell_tooltips(table_html, df, form=None, upcoming=None):
                     f'<span class="cell-tip">{parts}</span></td>')
         if c < n_lead:
             return m.group(0)
-        text = t("cell_tooltip", team=df.iloc[r]["TEAM"], pct=f"{df.iloc[r, c]:.2f}%",
+        text = t("cell_tooltip", team=short_name(df.iloc[r]["TEAM"]), pct=f"{df.iloc[r, c]:.2f}%",
                  pos=ordinal(int(pos_cols[c - n_lead]), st.session_state.lang))
         classes = "has-tip" + (" tip-below" if r < 2 else "") + (" tip-left" if c - n_lead >= len(pos_cols) / 2 else "")
         return f'{m.group(1)} class="{m.group(4)} {classes}">{m.group(5)}<span class="cell-tip">{html.escape(text)}</span></td>'
@@ -1064,8 +1079,6 @@ st.markdown("""
     --page-bg: #f2f2f2;
     --card-bg: #ffffff;
     --text-main: #222222;
-    --card-shadow: 0 2px 10px rgba(0,0,0,0.06);
-    --card-shadow-hover: 0 6px 18px rgba(0,0,0,0.10);
     --border-light: #e3e3e3;
     --accent-text: #2E7D32;
     --section-band-bg: #eaf5ec;
@@ -1073,18 +1086,13 @@ st.markdown("""
     --bad-text: #C62828;
     --good-bg: rgba(46,125,50,0.10);
     --bad-bg: rgba(198,40,40,0.08);
-    --hero-top: #e3f1e5;
-    --hero-glow: rgba(102,187,106,0.22);
     --hero-ink: #16301a;
-    --hero-line: rgba(46,125,50,0.28);
 }
 @media (prefers-color-scheme: dark) {
     :root {
         --page-bg: #121212;
         --card-bg: #1e1e1e;
         --text-main: #e6e6e6;
-        --card-shadow: 0 2px 10px rgba(0,0,0,0.45);
-        --card-shadow-hover: 0 6px 18px rgba(0,0,0,0.55);
         --border-light: #3a3a3a;
         --accent-text: #66bb6a;
         --section-band-bg: #16241a;
@@ -1092,10 +1100,7 @@ st.markdown("""
         --bad-text: #ff8a80;
         --good-bg: rgba(125,220,132,0.12);
         --bad-bg: rgba(255,138,128,0.12);
-        --hero-top: #17281b;
-        --hero-glow: rgba(102,187,106,0.14);
         --hero-ink: #f1f5f1;
-        --hero-line: rgba(102,187,106,0.35);
     }
 }
 
@@ -1139,66 +1144,39 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .app-card {
     background-color: var(--card-bg);
     color: var(--text-main);
-    border-radius: 12px;
-    box-shadow: var(--card-shadow);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
 }
-.app-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
 .app-card a, .app-card h1, .app-card h3 { color: var(--accent-text); }
 .app-card h3 { font-size: 22px; font-weight: 700; }
-/* A slim brand-green rule along the top edge of every card below the hero
-   banner -- a small, repeated visual anchor tying the rest of the page
-   back to the banner's colour without repeating its full treatment. */
-.app-card { border-top: 4px solid #2E7D32; }
 
-/* Small uppercase "kicker" label above a section heading -- editorial
-   shorthand for "here's what this block is," echoing the hero banner's
-   badge in spirit without repeating its pill shape everywhere. */
-.section-eyebrow {
-    display: block;
-    color: var(--accent-text);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    margin-bottom: 6px;
-}
-
-/* Hero: a short, centred intro on a soft green wash that fades into the page. Colours come from the theme
-   tokens, so it follows light and dark mode like the rest of the page.
-   Full-bleed via margin calc(-50vw + 50%) (100vw would overshoot by the
-   scrollbar gutter reserved further up); margin-top cancels
-   .block-container's 2rem top padding. */
+/* Hero: a short, plain, left-aligned intro, lined up with the league buttons
+   below it. margin-top cancels .block-container's 2rem top padding. */
 .hero-banner {
-    margin-left: calc(-50vw + 50%);
-    margin-right: calc(-50vw + 50%);
     margin-top: -2rem;
     margin-bottom: 24px;
-    padding: 30px 24px 26px;
-    background:
-        radial-gradient(ellipse 55% 90% at 85% 0%, var(--hero-glow), transparent 70%),
-        linear-gradient(180deg, var(--hero-top) 0%, var(--page-bg) 100%);
+    padding: 30px 0 4px;
 }
-.hero-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+.hero-inner { max-width: 720px; text-align: left; }
 .hero-banner .hero-copy h1 {
     color: var(--hero-ink) !important;
-    font-size: clamp(30px, 3.2vw, 42px);
+    font-size: clamp(26px, 2.6vw, 34px);
     font-weight: 800;
-    line-height: 1.02;
-    letter-spacing: -0.03em;
-    margin: 0 0 10px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px;
     padding: 0 !important;
-    text-align: center !important;
+    text-align: left !important;
     text-wrap: balance;
 }
 .hero-banner .hero-copy .hero-lead, .hero-banner .hero-copy .hero-description { text-wrap: balance; }
 .hero-banner .hero-copy .hero-lead {
-    color: var(--accent-text);
-    font-size: clamp(16px, 1.4vw, 19px);
-    font-weight: 700;
-    line-height: 1.3;
-    margin: 0 0 6px;
-    text-align: center !important;
+    color: var(--text-main);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 4px;
+    text-align: left !important;
 }
 .hero-banner .hero-copy .hero-description {
     color: var(--text-main);
@@ -1206,14 +1184,14 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     font-size: 14.5px;
     line-height: 1.55;
     max-width: 560px;
-    margin: 0 auto 12px;
-    text-align: center !important;
+    margin: 0 0 10px;
+    text-align: left !important;
 }
 .hero-banner .hero-copy .hero-meta {
     color: var(--text-main);
     font-size: 13px;
     margin: 0;
-    text-align: center !important;
+    text-align: left !important;
 }
 .hero-meta a {
     color: var(--accent-text) !important;
@@ -1230,20 +1208,16 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 @media (max-width: 600px) {
     /* Extra top padding clears the language pills, which sit over the top
        of this banner on phones */
-    .hero-banner { padding: 52px 16px 20px; }
+    .hero-banner { padding: 52px 0 4px; }
 }
 .app-card p, .app-card li { color: var(--text-main); font-size: 15px; line-height: 1.6; }
 
-/* Numbered step badges in the methodology list -- fixed brand green (not a
-   dark-mode variable): it's a solid-fill badge with guaranteed white text, so
-   it doesn't need to adapt to the page theme the way body text does. */
+/* Step numbers in the methodology list: plain green figures, like a
+   numbered list in print */
 .step-circle {
-    background-color: #2E7D32; color: #fff; font-weight: 600; border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    width: 30px; height: 30px; flex-shrink: 0; margin-right: 12px;
-    transition: background-color 0.2s ease;
+    color: var(--accent-text); font-weight: 800; font-size: 18px; line-height: 1.3;
+    font-variant-numeric: tabular-nums; width: 28px; flex-shrink: 0;
 }
-.method-step-card:hover .step-circle { background-color: #245f27; }
 
 /* Full-bleed methodology band -- same edge-to-edge technique as .hero-banner,
    but a light green tint instead of solid brand green: this section needs to
@@ -1264,7 +1238,6 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
    were narrow enough that longer steps (Team Strengths) ran far taller than
    the rest. The intro paragraph keeps its own 640px cap for readability. */
 .methodology-inner { max-width: 1280px; margin: 0 auto; }
-.methodology-band .section-eyebrow { text-align: center; }
 /* Shared type scale for every section title on the page -- hero h1 is the one
    deliberately bigger headline, everything below it (methodology, the league
    results table, about-me) reads as the same "section title" weight/size so
@@ -1302,29 +1275,22 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     font-size: 15px; line-height: 1.6;
     text-align: center !important;
 }
-/* Steps as a responsive card grid instead of one long stacked list -- the
-   list read as sparse and text-heavy at full page width, where a grid of
-   compact cards fills the space the way a real editorial site's "how it
-   works" section does. auto-fit + minmax collapses to a single column on
-   mobile with no separate media query needed. */
+/* Steps as a plain numbered list in two columns (one on phones), each step
+   on a thin rule, so the full page width doesn't leave one long thin list */
 .method-steps-grid {
     display: grid;
-    /* 280px min keeps the 8 steps at a balanced 4 + 4 inside the 1280px band
-       (230px squeezed in a fifth column, leaving a lopsided 5 + 3). */
-    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-    gap: 16px;
-    margin-top: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+    gap: 0 40px;
+    max-width: 980px;
+    margin: 24px auto 0;
     text-align: left;
 }
 .method-step-card {
-    background-color: var(--card-bg);
-    border-radius: 12px;
-    box-shadow: var(--card-shadow);
-    padding: 20px;
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    display: flex;
+    gap: 6px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border-light);
 }
-.method-step-card:hover { box-shadow: var(--card-shadow-hover); transform: translateY(-2px); }
-.method-step-card .step-circle { margin: 0 0 12px 0; }
 .method-step-card p { margin: 0; color: var(--text-main); font-size: 14px; line-height: 1.55; text-align: left !important; }
 
 /* Full-bleed "About Me" closing band -- same edge-to-edge technique as the
@@ -1343,7 +1309,6 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
     text-align: center;
 }
 .about-band-inner { max-width: 680px; margin: 0 auto; }
-.about-band .section-eyebrow { text-align: center; }
 .about-band .about-heading { color: var(--text-main); }
 .about-band p { color: var(--text-main); font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
 .about-band .about-cta-text {
@@ -1362,52 +1327,41 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 }
 .icon-chip:hover { transform: scale(1.08); }
 
-/* "Last updated" status pill (replaces the old full-width st.info()-style
-   box): a small centred chip with a live dot, the relative time in bold and
-   the exact run time muted after it. */
+/* "Last updated" line: a plain centred line with a dot (amber when stale),
+   the relative time in bold and the exact run time muted after it. */
 .status-wrap { display: flex; justify-content: center; margin: 14px 0 28px; }
 .status-banner {
     display: inline-flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 4px 8px;
-    padding: 7px 16px; border-radius: 999px;
-    background-color: var(--card-bg); border: 1px solid var(--border-light); box-shadow: var(--card-shadow);
     color: var(--text-main); font-size: 13px; text-align: center;
 }
 .status-banner b { font-weight: 600; }
 .status-sep, .status-date { opacity: 0.6; font-variant-numeric: tabular-nums; }
 .status-dot {
     width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-    background-color: #2E7D32; box-shadow: 0 0 0 0 rgba(46,125,50,0.5);
-    animation: status-pulse 2s ease-out infinite;
+    background-color: #2E7D32;
 }
-.status-banner.stale .status-dot { background-color: #F0A04B; animation: none; }
-@keyframes status-pulse {
-    0% { box-shadow: 0 0 0 0 rgba(46,125,50,0.5); }
-    70% { box-shadow: 0 0 0 7px rgba(46,125,50,0); }
-    100% { box-shadow: 0 0 0 0 rgba(46,125,50,0); }
-}
-@media (prefers-reduced-motion: reduce) { .status-dot { animation: none; } }
+.status-banner.stale .status-dot { background-color: #F0A04B; }
 /* Phones: the pill doesn't fit on one line, and wrapping left the "·" dangling
    at the end of the first line -- stack it as two centred lines instead. */
 @media (max-width: 600px) {
-    .status-banner { flex-direction: column; gap: 2px; border-radius: 16px; padding: 8px 18px; }
+    .status-banner { flex-direction: column; gap: 2px; }
     .status-banner b { display: inline-flex; align-items: center; gap: 8px; }
     .status-banner > .status-dot { display: none; }
     .status-banner b::before {
         content: ""; width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
-        background-color: #2E7D32; animation: status-pulse 2s ease-out infinite;
+        background-color: #2E7D32;
     }
-    .status-banner.stale b::before { background-color: #F0A04B; animation: none; }
+    .status-banner.stale b::before { background-color: #F0A04B; }
     .status-sep { display: none; }
 }
-@media (max-width: 600px) and (prefers-reduced-motion: reduce) { .status-banner b::before { animation: none; } }
 
 /* Data table: deliberately a fixed light card in any theme, same reasoning as
    the icon chips -- the pandas-rendered cells inside are colour-graded assuming
    a light background, so the frame around them stays light too. */
 .table-card {
     background-color: #ffffff;
-    border-radius: 12px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    border-radius: 8px;
+    border: 1px solid #e3e3e3;
     padding: 20px 24px;
     width: 100%;
     margin: 30px auto 18px;
@@ -1494,13 +1448,11 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 @media (max-width: 600px) { .headline-cards.four, .headline-cards.five { grid-template-columns: 1fr; } }
 .headline-card {
     background-color: var(--card-bg);
-    border-radius: 12px;
-    box-shadow: var(--card-shadow);
-    border-top: 3px solid #2E7D32;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
     padding: 20px 22px 14px;
     text-align: left;
 }
-.headline-card.relegation { border-top-color: #D84343; }
 .headline-title { font-size: 15px; font-weight: 700; color: var(--text-main); }
 .headline-sub { margin: 3px 0 16px; font-size: 13px; line-height: 1.4; color: var(--text-main); opacity: 0.7; }
 .headline-row {
@@ -1515,8 +1467,8 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 /* Cards expand on click to a longer list (hidden checkbox + full-card
    label). Every card stretches to the tallest in its row, with the toggle
    pushed to the bottom, so collapsed cards always line up. */
-.headline-card { display: flex; flex-direction: column; cursor: pointer; transition: box-shadow 0.2s ease; }
-.headline-card:hover { box-shadow: var(--card-shadow-hover); }
+.headline-card { display: flex; flex-direction: column; cursor: pointer; transition: border-color 0.2s ease; }
+.headline-card:hover { border-color: var(--accent-text); }
 .headline-check { display: none; }
 .headline-label { display: flex; flex-direction: column; flex: 1; cursor: pointer; margin: 0; }
 .headline-long, .headline-check:checked + .headline-label .headline-short { display: none; }
@@ -1536,7 +1488,6 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 .mover-row .mv-delta.bad { color: var(--bad-text); }
 .mover-row .mv-what { grid-column: 1 / -1; font-size: 11px; line-height: 1.2; opacity: 0.6;
     font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.headline-card.movers { border-top-color: #8A8F8B; }
 .headline-cutoff {
     margin: -2px 0 9px; padding-top: 4px; border-top: 1px dashed var(--accent-text);
     font-size: 11px; font-weight: 600; color: var(--accent-text); text-align: right;
@@ -1550,9 +1501,8 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 /* Season trend: a white card around Streamlit's own radio, multiselect and chart */
 .st-key-trend_card {
     background-color: var(--card-bg);
-    border-radius: 12px;
-    box-shadow: var(--card-shadow);
-    border-top: 3px solid #2E7D32;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
     padding: 22px 24px 12px;
     margin-top: 22px;
 }
@@ -2215,7 +2165,7 @@ def headline_rows(probs, cutoff_after=None, cutoff_label="", deltas=None, bad_wh
     for rank, (i, p) in enumerate(probs.items(), start=1):
         team = pos_pct_df.at[i, "TEAM"]
         rows.append(
-            f'<div class="headline-row"><span class="team">{html.escape(team)}</span>'
+            f'<div class="headline-row"><span class="team">{html.escape(short_name(team))}</span>'
             f'<span class="pct">{change_badge((deltas or {}).get(team), bad_when_up)}{"&lt;0.1" if 0 < p < 0.1 else f"{p:.1f}"}%</span>'
             f'<div class="headline-bar"><span style="width:{min(p, 100):.1f}%"></span></div></div>'
         )
@@ -2323,7 +2273,7 @@ if pos_cols and zones:
             return "".join(
                 # Same shape as the other cards' rows: name and number on top,
                 # and in place of their bar, what moved, from and to
-                f'<div class="mover-row"><span class="team">{html.escape(team)}</span>'
+                f'<div class="mover-row"><span class="team">{html.escape(short_name(team))}</span>'
                 f'<span class="mv-delta {"bad" if (delta > 0) == (metric == "relegation") else "good"}">'
                 f'{"▲" if delta > 0 else "▼"}{abs(delta):.1f}</span>'
                 f'<span class="mv-what">{metric_label(league, metric)} · {now - delta:.1f}% → {now:.1f}%</span></div>'
@@ -2546,7 +2496,7 @@ def team_line_colors(teams, dark):
 
 with st.container(key="trend_card"):
     st.markdown(
-        f'<div class="trend-head"><span class="section-eyebrow">{t("trend_eyebrow")}</span>'
+        f'<div class="trend-head">'
         f'<h3 class="trend-title">{t("trend_title")}</h3><p class="trend-sub">{t("trend_sub")}</p></div>',
         unsafe_allow_html=True,
     )
@@ -2568,7 +2518,7 @@ with st.container(key="trend_card"):
             defaults = made + list(peak[peak > 1].sort_values(ascending=False).index[:2])
         options = [team for team in pos_pct_df["TEAM"] if team in now.index]
         teams = st.multiselect(t("trend_teams"), options, default=[team for team in defaults if team in options],
-                               max_selections=len(TREND_COLORS), key=f"trend_teams_{league}_{metric}")
+                               max_selections=len(TREND_COLORS), format_func=short_name, key=f"trend_teams_{league}_{metric}")
         if teams:
             data = data[data["team"].isin(teams)].sort_values(["team", "day"])
             top = min(100, max(10, np.ceil(data["pct"].max() * 1.1 / 10) * 10))
@@ -2616,7 +2566,7 @@ with st.container(key="trend_card"):
             # data goes straight into the chart spec. Noon local time keeps each
             # run on its own day in every time zone.
             data = alt.Data(values=[
-                {"day": f"{d:%Y-%m-%d}T12:00:00", "team": team, "share": round(p / 100, 4), "stretch": int(k)}
+                {"day": f"{d:%Y-%m-%d}T12:00:00", "team": short_name(team), "share": round(p / 100, 4), "stretch": int(k)}
                 for d, team, p, k in zip(data["day"], data["team"], data["pct"], data["stretch"])
             ])
             date_format = "%-d %b" if st.session_state.lang == "en" else "%d/%m"
@@ -2626,18 +2576,18 @@ with st.container(key="trend_card"):
                     x=alt.X("day:T", title=None, axis=alt.Axis(format=date_format, labelAngle=0, grid=False)),
                     y=alt.Y("share:Q", title=None, scale=alt.Scale(domain=[0, top / 100], clamp=True),
                             axis=alt.Axis(format=".0%", tickCount=5)),
-                    color=alt.Color("team:N", scale=alt.Scale(domain=teams, range=colors),
+                    color=alt.Color("team:N", scale=alt.Scale(domain=[short_name(x) for x in teams], range=colors),
                                     legend=alt.Legend(orient="bottom", title=None, symbolType="stroke", symbolStrokeWidth=3,
                                                       columnPadding=22, labelFontSize=12)),
                 )
                 # Pointing at a line highlights that team: the other lines fade, and its
                 # name and latest chance appear at the end of the line. A wide, invisible
                 # copy of each line makes the lines easy to hit. Anywhere else, one
-                # tooltip per day lists every selected team (dots and brackets in names
+                # tooltip per day lists every selected team (dots, brackets and quotes in names
                 # are escaped for Vega).
                 pick = alt.selection_point(fields=["team"], clear="pointerout",
                                           on="pointerover[event.item && event.item.mark.marktype === 'line']")
-                escape = lambda name: re.sub(r"([.\[\]\\])", r"\\\1", name)
+                escape = lambda name: re.sub(r"([.\[\]\\'\"])", r"\\\1", name)
                 chart = alt.layer(
                     alt.Chart(breaks).mark_rect(opacity=0.06, color="#888888").encode(x="start:T", x2="end:T"),
                     alt.Chart(breaks).mark_text(baseline="top", dy=16, fontSize=10, opacity=0.55)
@@ -2654,7 +2604,7 @@ with st.container(key="trend_card"):
                         x="day:T",
                         opacity=alt.condition(hover, alt.value(0.5), alt.value(0)),
                         tooltip=[alt.Tooltip("day:T", title=t("trend_date"), format=date_format)]
-                                + [alt.Tooltip(f"{escape(team)}:Q", title=team, format=".1%") for team in teams],
+                                + [alt.Tooltip(f"{escape(team)}:Q", title=team, format=".1%") for team in map(short_name, teams)],
                     ).add_params(hover),
                     base.transform_filter({"param": pick.name, "empty": False})
                         .transform_window(latest="rank()", sort=[alt.SortField("day", order="descending")], groupby=["team"])
@@ -2675,7 +2625,6 @@ with st.container(key="trend_card"):
 st.markdown(f"""
 <div class="methodology-band">
 <div class="methodology-inner">
-<span class="section-eyebrow">{t("methodology_eyebrow")}</span>
 <h2 class="methodology-heading">{t("methodology_title")}</h2>
 <p class="methodology-intro-text">{t("methodology_intro")}</p>
 <div class="method-steps-grid">
@@ -2723,7 +2672,6 @@ st.markdown(f"""
 st.markdown(f"""
 <div id="about-me" class="about-band">
 <div class="about-band-inner">
-<span class="section-eyebrow">{t("about_eyebrow")}</span>
 <h2 class="about-heading">{t("about_title")}</h2>
 <p>{t("about_p1")}</p>
 <p>{t("about_p2")}</p>
