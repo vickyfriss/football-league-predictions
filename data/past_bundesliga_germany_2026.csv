@@ -116,3 +116,4 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-13T14:30:00Z,13,FINISHED,1. FSV Mainz 05,SC Freiburg,1,4,AWAY_TEAM
 2026-12-13T16:30:00Z,13,FINISHED,TSG 1899 Hoffenheim,FC Bayern München,3,1,HOME_TEAM
 2026-12-13T18:30:00Z,13,FINISHED,SV Werder Bremen,Bayer 04 Leverkusen,0,3,AWAY_TEAM
+2026-12-18T19:30:00Z,14,FINISHED,FC Bayern München,SV Werder Bremen,2,0,HOME_TEAM

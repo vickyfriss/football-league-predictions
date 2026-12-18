@@ -1,5 +1,4 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-18T20:00:00Z,SCHEDULED,West Bromwich Albion FC,Sheffield United FC
 2026-12-19T12:30:00Z,SCHEDULED,Bristol City FC,Cardiff City FC
 2026-12-19T12:30:00Z,SCHEDULED,Millwall FC,Charlton Athletic FC
 2026-12-19T12:30:00Z,SCHEDULED,Birmingham City FC,West Ham United FC
@@ -35,267 +34,267 @@ utcDate,status,homeTeam,awayTeam
 2026-12-29T19:45:00Z,SCHEDULED,Millwall FC,Portsmouth FC
 2026-12-29T20:00:00Z,SCHEDULED,Birmingham City FC,Cardiff City FC
 2026-12-29T20:15:00Z,SCHEDULED,Southampton FC,West Ham United FC
-2027-01-01T12:00:00Z,SCHEDULED,Middlesbrough FC,Preston North End FC
-2027-01-01T12:00:00Z,SCHEDULED,Southampton FC,Cardiff City FC
-2027-01-01T12:00:00Z,SCHEDULED,Watford FC,Queens Park Rangers FC
-2027-01-01T12:00:00Z,SCHEDULED,Burnley FC,Sheffield United FC
-2027-01-01T12:00:00Z,SCHEDULED,Derby County FC,Blackburn Rovers FC
-2027-01-01T12:00:00Z,SCHEDULED,Birmingham City FC,Portsmouth FC
-2027-01-01T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Stoke City FC
-2027-01-01T12:00:00Z,SCHEDULED,Norwich City FC,Lincoln City FC
-2027-01-01T12:00:00Z,SCHEDULED,Swansea City AFC,Charlton Athletic FC
-2027-01-01T12:00:00Z,SCHEDULED,Wrexham AFC,Bolton Wanderers FC
-2027-01-01T12:00:00Z,SCHEDULED,Millwall FC,Wolverhampton Wanderers FC
-2027-01-01T12:00:00Z,SCHEDULED,Bristol City FC,West Ham United FC
-2027-01-15T12:00:00Z,SCHEDULED,West Ham United FC,Swansea City AFC
-2027-01-16T12:00:00Z,SCHEDULED,Stoke City FC,Derby County FC
-2027-01-16T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Burnley FC
-2027-01-16T12:00:00Z,SCHEDULED,Preston North End FC,Wrexham AFC
-2027-01-16T12:00:00Z,SCHEDULED,Cardiff City FC,Middlesbrough FC
-2027-01-16T12:00:00Z,SCHEDULED,Lincoln City FC,Millwall FC
-2027-01-16T12:00:00Z,SCHEDULED,Portsmouth FC,Norwich City FC
-2027-01-16T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Birmingham City FC
-2027-01-16T12:00:00Z,SCHEDULED,Sheffield United FC,Bristol City FC
-2027-01-16T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Southampton FC
-2027-01-16T12:00:00Z,SCHEDULED,Blackburn Rovers FC,West Bromwich Albion FC
+2027-01-01T12:30:00Z,SCHEDULED,Millwall FC,Wolverhampton Wanderers FC
+2027-01-01T15:00:00Z,SCHEDULED,Middlesbrough FC,Preston North End FC
+2027-01-01T15:00:00Z,SCHEDULED,Southampton FC,Cardiff City FC
+2027-01-01T15:00:00Z,SCHEDULED,Watford FC,Queens Park Rangers FC
+2027-01-01T15:00:00Z,SCHEDULED,Derby County FC,Blackburn Rovers FC
+2027-01-01T15:00:00Z,SCHEDULED,Birmingham City FC,Portsmouth FC
+2027-01-01T15:00:00Z,SCHEDULED,West Bromwich Albion FC,Stoke City FC
+2027-01-01T15:00:00Z,SCHEDULED,Norwich City FC,Lincoln City FC
+2027-01-01T15:00:00Z,SCHEDULED,Swansea City AFC,Charlton Athletic FC
+2027-01-01T15:00:00Z,SCHEDULED,Wrexham AFC,Bolton Wanderers FC
+2027-01-01T15:00:00Z,SCHEDULED,Bristol City FC,West Ham United FC
+2027-01-01T17:30:00Z,SCHEDULED,Burnley FC,Sheffield United FC
+2027-01-15T20:00:00Z,SCHEDULED,West Ham United FC,Swansea City AFC
+2027-01-16T12:30:00Z,SCHEDULED,Stoke City FC,Derby County FC
+2027-01-16T12:30:00Z,SCHEDULED,Wolverhampton Wanderers FC,Burnley FC
+2027-01-16T12:30:00Z,SCHEDULED,Queens Park Rangers FC,Birmingham City FC
+2027-01-16T15:00:00Z,SCHEDULED,Preston North End FC,Wrexham AFC
+2027-01-16T15:00:00Z,SCHEDULED,Cardiff City FC,Middlesbrough FC
+2027-01-16T15:00:00Z,SCHEDULED,Lincoln City FC,Millwall FC
+2027-01-16T15:00:00Z,SCHEDULED,Portsmouth FC,Norwich City FC
+2027-01-16T15:00:00Z,SCHEDULED,Sheffield United FC,Bristol City FC
+2027-01-16T15:00:00Z,SCHEDULED,Bolton Wanderers FC,Southampton FC
+2027-01-16T15:00:00Z,SCHEDULED,Blackburn Rovers FC,West Bromwich Albion FC
 2027-01-17T12:00:00Z,SCHEDULED,Charlton Athletic FC,Watford FC
-2027-01-22T12:00:00Z,SCHEDULED,Preston North End FC,Stoke City FC
-2027-01-23T12:00:00Z,SCHEDULED,Wrexham AFC,Sheffield United FC
-2027-01-23T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Southampton FC
-2027-01-23T12:00:00Z,SCHEDULED,Bristol City FC,Bolton Wanderers FC
-2027-01-23T12:00:00Z,SCHEDULED,Derby County FC,Millwall FC
-2027-01-23T12:00:00Z,SCHEDULED,Portsmouth FC,Burnley FC
-2027-01-23T12:00:00Z,SCHEDULED,Charlton Athletic FC,Middlesbrough FC
-2027-01-23T12:00:00Z,SCHEDULED,Birmingham City FC,Lincoln City FC
-2027-01-23T12:00:00Z,SCHEDULED,Watford FC,Norwich City FC
-2027-01-23T12:00:00Z,SCHEDULED,West Bromwich Albion FC,West Ham United FC
-2027-01-23T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Swansea City AFC
+2027-01-22T20:00:00Z,SCHEDULED,Preston North End FC,Stoke City FC
+2027-01-23T12:30:00Z,SCHEDULED,Queens Park Rangers FC,Southampton FC
+2027-01-23T12:30:00Z,SCHEDULED,Birmingham City FC,Lincoln City FC
+2027-01-23T12:30:00Z,SCHEDULED,West Bromwich Albion FC,West Ham United FC
+2027-01-23T15:00:00Z,SCHEDULED,Wrexham AFC,Sheffield United FC
+2027-01-23T15:00:00Z,SCHEDULED,Bristol City FC,Bolton Wanderers FC
+2027-01-23T15:00:00Z,SCHEDULED,Derby County FC,Millwall FC
+2027-01-23T15:00:00Z,SCHEDULED,Portsmouth FC,Burnley FC
+2027-01-23T15:00:00Z,SCHEDULED,Charlton Athletic FC,Middlesbrough FC
+2027-01-23T15:00:00Z,SCHEDULED,Watford FC,Norwich City FC
+2027-01-23T15:00:00Z,SCHEDULED,Blackburn Rovers FC,Swansea City AFC
 2027-01-24T12:00:00Z,SCHEDULED,Cardiff City FC,Wolverhampton Wanderers FC
-2027-01-26T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Charlton Athletic FC
-2027-01-26T12:00:00Z,SCHEDULED,Norwich City FC,Derby County FC
-2027-01-26T12:00:00Z,SCHEDULED,Lincoln City FC,Watford FC
-2027-01-26T12:00:00Z,SCHEDULED,Sheffield United FC,Preston North End FC
-2027-01-26T12:00:00Z,SCHEDULED,Southampton FC,West Bromwich Albion FC
-2027-01-26T12:00:00Z,SCHEDULED,Millwall FC,Birmingham City FC
-2027-01-26T12:00:00Z,SCHEDULED,Stoke City FC,Blackburn Rovers FC
-2027-01-26T12:00:00Z,SCHEDULED,Burnley FC,Queens Park Rangers FC
-2027-01-27T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Bristol City FC
-2027-01-27T12:00:00Z,SCHEDULED,Swansea City AFC,Portsmouth FC
-2027-01-27T12:00:00Z,SCHEDULED,West Ham United FC,Cardiff City FC
-2027-01-27T12:00:00Z,SCHEDULED,Middlesbrough FC,Wrexham AFC
-2027-01-29T12:00:00Z,SCHEDULED,Lincoln City FC,Queens Park Rangers FC
-2027-01-30T12:00:00Z,SCHEDULED,Burnley FC,Cardiff City FC
-2027-01-30T12:00:00Z,SCHEDULED,Swansea City AFC,Birmingham City FC
-2027-01-30T12:00:00Z,SCHEDULED,Southampton FC,Preston North End FC
-2027-01-30T12:00:00Z,SCHEDULED,Millwall FC,West Bromwich Albion FC
-2027-01-30T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Wrexham AFC
-2027-01-30T12:00:00Z,SCHEDULED,Stoke City FC,Portsmouth FC
-2027-01-30T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Derby County FC
-2027-01-30T12:00:00Z,SCHEDULED,West Ham United FC,Blackburn Rovers FC
-2027-01-30T12:00:00Z,SCHEDULED,Middlesbrough FC,Watford FC
-2027-01-30T12:00:00Z,SCHEDULED,Sheffield United FC,Charlton Athletic FC
+2027-01-26T19:45:00Z,SCHEDULED,Bolton Wanderers FC,Charlton Athletic FC
+2027-01-26T19:45:00Z,SCHEDULED,Lincoln City FC,Watford FC
+2027-01-26T19:45:00Z,SCHEDULED,Sheffield United FC,Preston North End FC
+2027-01-26T19:45:00Z,SCHEDULED,Southampton FC,West Bromwich Albion FC
+2027-01-26T19:45:00Z,SCHEDULED,Millwall FC,Birmingham City FC
+2027-01-26T19:45:00Z,SCHEDULED,Stoke City FC,Blackburn Rovers FC
+2027-01-26T19:45:00Z,SCHEDULED,Burnley FC,Queens Park Rangers FC
+2027-01-26T20:00:00Z,SCHEDULED,Norwich City FC,Derby County FC
+2027-01-27T19:45:00Z,SCHEDULED,Wolverhampton Wanderers FC,Bristol City FC
+2027-01-27T19:45:00Z,SCHEDULED,West Ham United FC,Cardiff City FC
+2027-01-27T19:45:00Z,SCHEDULED,Middlesbrough FC,Wrexham AFC
+2027-01-27T20:00:00Z,SCHEDULED,Swansea City AFC,Portsmouth FC
+2027-01-29T20:00:00Z,SCHEDULED,Lincoln City FC,Queens Park Rangers FC
+2027-01-30T12:30:00Z,SCHEDULED,Swansea City AFC,Birmingham City FC
+2027-01-30T12:30:00Z,SCHEDULED,Wolverhampton Wanderers FC,Wrexham AFC
+2027-01-30T12:30:00Z,SCHEDULED,Bolton Wanderers FC,Derby County FC
+2027-01-30T15:00:00Z,SCHEDULED,Burnley FC,Cardiff City FC
+2027-01-30T15:00:00Z,SCHEDULED,Southampton FC,Preston North End FC
+2027-01-30T15:00:00Z,SCHEDULED,Millwall FC,West Bromwich Albion FC
+2027-01-30T15:00:00Z,SCHEDULED,Stoke City FC,Portsmouth FC
+2027-01-30T15:00:00Z,SCHEDULED,West Ham United FC,Blackburn Rovers FC
+2027-01-30T15:00:00Z,SCHEDULED,Middlesbrough FC,Watford FC
+2027-01-30T15:00:00Z,SCHEDULED,Sheffield United FC,Charlton Athletic FC
 2027-01-31T12:00:00Z,SCHEDULED,Norwich City FC,Bristol City FC
-2027-02-05T12:00:00Z,SCHEDULED,Bristol City FC,Middlesbrough FC
-2027-02-06T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Swansea City AFC
-2027-02-06T12:00:00Z,SCHEDULED,Derby County FC,Southampton FC
-2027-02-06T12:00:00Z,SCHEDULED,Watford FC,Sheffield United FC
-2027-02-06T12:00:00Z,SCHEDULED,Preston North End FC,West Ham United FC
-2027-02-06T12:00:00Z,SCHEDULED,Portsmouth FC,Bolton Wanderers FC
-2027-02-06T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Millwall FC
-2027-02-06T12:00:00Z,SCHEDULED,Charlton Athletic FC,Wolverhampton Wanderers FC
-2027-02-06T12:00:00Z,SCHEDULED,Wrexham AFC,Lincoln City FC
-2027-02-06T12:00:00Z,SCHEDULED,Cardiff City FC,Norwich City FC
-2027-02-06T12:00:00Z,SCHEDULED,Birmingham City FC,Stoke City FC
+2027-02-05T20:00:00Z,SCHEDULED,Bristol City FC,Middlesbrough FC
+2027-02-06T12:30:00Z,SCHEDULED,Watford FC,Sheffield United FC
+2027-02-06T12:30:00Z,SCHEDULED,Charlton Athletic FC,Wolverhampton Wanderers FC
+2027-02-06T12:30:00Z,SCHEDULED,Wrexham AFC,Lincoln City FC
+2027-02-06T15:00:00Z,SCHEDULED,West Bromwich Albion FC,Swansea City AFC
+2027-02-06T15:00:00Z,SCHEDULED,Derby County FC,Southampton FC
+2027-02-06T15:00:00Z,SCHEDULED,Preston North End FC,West Ham United FC
+2027-02-06T15:00:00Z,SCHEDULED,Portsmouth FC,Bolton Wanderers FC
+2027-02-06T15:00:00Z,SCHEDULED,Queens Park Rangers FC,Millwall FC
+2027-02-06T15:00:00Z,SCHEDULED,Cardiff City FC,Norwich City FC
+2027-02-06T15:00:00Z,SCHEDULED,Birmingham City FC,Stoke City FC
 2027-02-07T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Burnley FC
-2027-02-12T12:00:00Z,SCHEDULED,Birmingham City FC,Derby County FC
-2027-02-13T12:00:00Z,SCHEDULED,Bristol City FC,Southampton FC
-2027-02-13T12:00:00Z,SCHEDULED,Queens Park Rangers FC,West Bromwich Albion FC
-2027-02-13T12:00:00Z,SCHEDULED,Lincoln City FC,Preston North End FC
-2027-02-13T12:00:00Z,SCHEDULED,Norwich City FC,Middlesbrough FC
-2027-02-13T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Sheffield United FC
-2027-02-13T12:00:00Z,SCHEDULED,Stoke City FC,Watford FC
-2027-02-13T12:00:00Z,SCHEDULED,Wrexham AFC,West Ham United FC
-2027-02-13T12:00:00Z,SCHEDULED,Burnley FC,Swansea City AFC
-2027-02-13T12:00:00Z,SCHEDULED,Portsmouth FC,Charlton Athletic FC
-2027-02-13T12:00:00Z,SCHEDULED,Millwall FC,Blackburn Rovers FC
+2027-02-12T20:00:00Z,SCHEDULED,Birmingham City FC,Derby County FC
+2027-02-13T12:30:00Z,SCHEDULED,Bristol City FC,Southampton FC
+2027-02-13T12:30:00Z,SCHEDULED,Portsmouth FC,Charlton Athletic FC
+2027-02-13T12:30:00Z,SCHEDULED,Millwall FC,Blackburn Rovers FC
+2027-02-13T15:00:00Z,SCHEDULED,Queens Park Rangers FC,West Bromwich Albion FC
+2027-02-13T15:00:00Z,SCHEDULED,Norwich City FC,Middlesbrough FC
+2027-02-13T15:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Sheffield United FC
+2027-02-13T15:00:00Z,SCHEDULED,Stoke City FC,Watford FC
+2027-02-13T15:00:00Z,SCHEDULED,Wrexham AFC,West Ham United FC
+2027-02-13T15:00:00Z,SCHEDULED,Burnley FC,Swansea City AFC
+2027-02-13T17:30:00Z,SCHEDULED,Lincoln City FC,Preston North End FC
 2027-02-14T12:00:00Z,SCHEDULED,Cardiff City FC,Bolton Wanderers FC
-2027-02-16T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Bristol City FC
-2027-02-16T12:00:00Z,SCHEDULED,Sheffield United FC,Portsmouth FC
-2027-02-16T12:00:00Z,SCHEDULED,West Ham United FC,Lincoln City FC
-2027-02-16T12:00:00Z,SCHEDULED,Charlton Athletic FC,Burnley FC
-2027-02-16T12:00:00Z,SCHEDULED,Preston North End FC,Birmingham City FC
-2027-02-16T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Wrexham AFC
-2027-02-16T12:00:00Z,SCHEDULED,Derby County FC,Queens Park Rangers FC
-2027-02-16T12:00:00Z,SCHEDULED,Middlesbrough FC,Stoke City FC
-2027-02-17T12:00:00Z,SCHEDULED,Watford FC,Cardiff City FC
-2027-02-17T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Wolverhampton Wanderers FC
-2027-02-17T12:00:00Z,SCHEDULED,Swansea City AFC,Millwall FC
-2027-02-17T12:00:00Z,SCHEDULED,Southampton FC,Norwich City FC
-2027-02-19T12:00:00Z,SCHEDULED,Middlesbrough FC,Birmingham City FC
-2027-02-20T12:00:00Z,SCHEDULED,Southampton FC,Wrexham AFC
-2027-02-20T12:00:00Z,SCHEDULED,Charlton Athletic FC,Cardiff City FC
-2027-02-20T12:00:00Z,SCHEDULED,Swansea City AFC,Lincoln City FC
-2027-02-20T12:00:00Z,SCHEDULED,Sheffield United FC,Stoke City FC
-2027-02-20T12:00:00Z,SCHEDULED,Preston North End FC,Queens Park Rangers FC
-2027-02-20T12:00:00Z,SCHEDULED,Derby County FC,Burnley FC
-2027-02-20T12:00:00Z,SCHEDULED,Watford FC,Bristol City FC
-2027-02-20T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Portsmouth FC
-2027-02-20T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Norwich City FC
-2027-02-20T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Wolverhampton Wanderers FC
+2027-02-16T19:45:00Z,SCHEDULED,Sheffield United FC,Portsmouth FC
+2027-02-16T19:45:00Z,SCHEDULED,West Ham United FC,Lincoln City FC
+2027-02-16T19:45:00Z,SCHEDULED,Charlton Athletic FC,Burnley FC
+2027-02-16T19:45:00Z,SCHEDULED,Preston North End FC,Birmingham City FC
+2027-02-16T19:45:00Z,SCHEDULED,West Bromwich Albion FC,Wrexham AFC
+2027-02-16T19:45:00Z,SCHEDULED,Derby County FC,Queens Park Rangers FC
+2027-02-16T19:45:00Z,SCHEDULED,Middlesbrough FC,Stoke City FC
+2027-02-16T20:00:00Z,SCHEDULED,Blackburn Rovers FC,Bristol City FC
+2027-02-17T19:45:00Z,SCHEDULED,Bolton Wanderers FC,Wolverhampton Wanderers FC
+2027-02-17T19:45:00Z,SCHEDULED,Swansea City AFC,Millwall FC
+2027-02-17T19:45:00Z,SCHEDULED,Southampton FC,Norwich City FC
+2027-02-17T20:00:00Z,SCHEDULED,Watford FC,Cardiff City FC
+2027-02-19T20:00:00Z,SCHEDULED,Middlesbrough FC,Birmingham City FC
+2027-02-20T12:30:00Z,SCHEDULED,Sheffield United FC,Stoke City FC
+2027-02-20T12:30:00Z,SCHEDULED,Watford FC,Bristol City FC
+2027-02-20T12:30:00Z,SCHEDULED,West Bromwich Albion FC,Wolverhampton Wanderers FC
+2027-02-20T15:00:00Z,SCHEDULED,Southampton FC,Wrexham AFC
+2027-02-20T15:00:00Z,SCHEDULED,Charlton Athletic FC,Cardiff City FC
+2027-02-20T15:00:00Z,SCHEDULED,Swansea City AFC,Lincoln City FC
+2027-02-20T15:00:00Z,SCHEDULED,Preston North End FC,Queens Park Rangers FC
+2027-02-20T15:00:00Z,SCHEDULED,Derby County FC,Burnley FC
+2027-02-20T15:00:00Z,SCHEDULED,Blackburn Rovers FC,Portsmouth FC
+2027-02-20T15:00:00Z,SCHEDULED,Bolton Wanderers FC,Norwich City FC
 2027-02-21T12:00:00Z,SCHEDULED,West Ham United FC,Millwall FC
-2027-02-26T12:00:00Z,SCHEDULED,Birmingham City FC,West Bromwich Albion FC
-2027-02-27T12:00:00Z,SCHEDULED,Queens Park Rangers FC,West Ham United FC
-2027-02-27T12:00:00Z,SCHEDULED,Stoke City FC,Bolton Wanderers FC
-2027-02-27T12:00:00Z,SCHEDULED,Norwich City FC,Swansea City AFC
-2027-02-27T12:00:00Z,SCHEDULED,Wrexham AFC,Derby County FC
-2027-02-27T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Middlesbrough FC
-2027-02-27T12:00:00Z,SCHEDULED,Bristol City FC,Charlton Athletic FC
-2027-02-27T12:00:00Z,SCHEDULED,Lincoln City FC,Sheffield United FC
-2027-02-27T12:00:00Z,SCHEDULED,Burnley FC,Watford FC
-2027-02-27T12:00:00Z,SCHEDULED,Cardiff City FC,Blackburn Rovers FC
-2027-02-27T12:00:00Z,SCHEDULED,Millwall FC,Preston North End FC
+2027-02-26T20:00:00Z,SCHEDULED,Birmingham City FC,West Bromwich Albion FC
+2027-02-27T12:30:00Z,SCHEDULED,Queens Park Rangers FC,West Ham United FC
+2027-02-27T12:30:00Z,SCHEDULED,Norwich City FC,Swansea City AFC
+2027-02-27T12:30:00Z,SCHEDULED,Bristol City FC,Charlton Athletic FC
+2027-02-27T15:00:00Z,SCHEDULED,Stoke City FC,Bolton Wanderers FC
+2027-02-27T15:00:00Z,SCHEDULED,Wrexham AFC,Derby County FC
+2027-02-27T15:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Middlesbrough FC
+2027-02-27T15:00:00Z,SCHEDULED,Lincoln City FC,Sheffield United FC
+2027-02-27T15:00:00Z,SCHEDULED,Burnley FC,Watford FC
+2027-02-27T15:00:00Z,SCHEDULED,Cardiff City FC,Blackburn Rovers FC
+2027-02-27T15:00:00Z,SCHEDULED,Millwall FC,Preston North End FC
 2027-02-28T12:00:00Z,SCHEDULED,Portsmouth FC,Southampton FC
-2027-03-02T12:00:00Z,SCHEDULED,Middlesbrough FC,Blackburn Rovers FC
-2027-03-02T12:00:00Z,SCHEDULED,Norwich City FC,Millwall FC
-2027-03-02T12:00:00Z,SCHEDULED,Burnley FC,West Bromwich Albion FC
-2027-03-02T12:00:00Z,SCHEDULED,Watford FC,Wrexham AFC
-2027-03-02T12:00:00Z,SCHEDULED,Charlton Athletic FC,West Ham United FC
-2027-03-02T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Queens Park Rangers FC
-2027-03-02T12:00:00Z,SCHEDULED,Bristol City FC,Birmingham City FC
-2027-03-02T12:00:00Z,SCHEDULED,Cardiff City FC,Derby County FC
-2027-03-03T12:00:00Z,SCHEDULED,Portsmouth FC,Lincoln City FC
-2027-03-03T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Preston North End FC
-2027-03-03T12:00:00Z,SCHEDULED,Sheffield United FC,Swansea City AFC
-2027-03-03T12:00:00Z,SCHEDULED,Stoke City FC,Southampton FC
-2027-03-06T12:00:00Z,SCHEDULED,Derby County FC,Charlton Athletic FC
-2027-03-06T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Wolverhampton Wanderers FC
-2027-03-06T12:00:00Z,SCHEDULED,Southampton FC,Watford FC
-2027-03-06T12:00:00Z,SCHEDULED,Wrexham AFC,Cardiff City FC
-2027-03-06T12:00:00Z,SCHEDULED,Swansea City AFC,Stoke City FC
-2027-03-06T12:00:00Z,SCHEDULED,Preston North End FC,Bolton Wanderers FC
-2027-03-06T12:00:00Z,SCHEDULED,Lincoln City FC,Middlesbrough FC
-2027-03-06T12:00:00Z,SCHEDULED,Millwall FC,Bristol City FC
-2027-03-06T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Portsmouth FC
-2027-03-06T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Norwich City FC
-2027-03-06T12:00:00Z,SCHEDULED,Birmingham City FC,Sheffield United FC
-2027-03-06T12:00:00Z,SCHEDULED,West Ham United FC,Burnley FC
-2027-03-13T12:00:00Z,SCHEDULED,Watford FC,Derby County FC
-2027-03-13T12:00:00Z,SCHEDULED,Burnley FC,Millwall FC
-2027-03-13T12:00:00Z,SCHEDULED,Portsmouth FC,Wrexham AFC
-2027-03-13T12:00:00Z,SCHEDULED,Middlesbrough FC,Southampton FC
-2027-03-13T12:00:00Z,SCHEDULED,Sheffield United FC,Queens Park Rangers FC
-2027-03-13T12:00:00Z,SCHEDULED,Bristol City FC,West Bromwich Albion FC
-2027-03-13T12:00:00Z,SCHEDULED,Charlton Athletic FC,Blackburn Rovers FC
-2027-03-13T12:00:00Z,SCHEDULED,Stoke City FC,West Ham United FC
-2027-03-13T12:00:00Z,SCHEDULED,Norwich City FC,Preston North End FC
-2027-03-13T12:00:00Z,SCHEDULED,Cardiff City FC,Swansea City AFC
-2027-03-13T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Birmingham City FC
-2027-03-13T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Lincoln City FC
-2027-03-16T12:00:00Z,SCHEDULED,Preston North End FC,Burnley FC
-2027-03-16T12:00:00Z,SCHEDULED,Swansea City AFC,Bristol City FC
-2027-03-16T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Stoke City FC
-2027-03-16T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Portsmouth FC
-2027-03-16T12:00:00Z,SCHEDULED,Wrexham AFC,Norwich City FC
-2027-03-16T12:00:00Z,SCHEDULED,Lincoln City FC,Cardiff City FC
-2027-03-16T12:00:00Z,SCHEDULED,Derby County FC,Middlesbrough FC
-2027-03-16T12:00:00Z,SCHEDULED,Southampton FC,Wolverhampton Wanderers FC
-2027-03-17T12:00:00Z,SCHEDULED,West Ham United FC,Sheffield United FC
-2027-03-17T12:00:00Z,SCHEDULED,Millwall FC,Watford FC
-2027-03-17T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Bolton Wanderers FC
-2027-03-17T12:00:00Z,SCHEDULED,Birmingham City FC,Charlton Athletic FC
-2027-03-20T12:00:00Z,SCHEDULED,Swansea City AFC,Wolverhampton Wanderers FC
-2027-03-20T12:00:00Z,SCHEDULED,Millwall FC,Cardiff City FC
-2027-03-20T12:00:00Z,SCHEDULED,Wrexham AFC,Stoke City FC
-2027-03-20T12:00:00Z,SCHEDULED,Bristol City FC,Queens Park Rangers FC
-2027-03-20T12:00:00Z,SCHEDULED,Watford FC,Portsmouth FC
-2027-03-20T12:00:00Z,SCHEDULED,Southampton FC,Charlton Athletic FC
-2027-03-20T12:00:00Z,SCHEDULED,Birmingham City FC,Blackburn Rovers FC
-2027-03-20T12:00:00Z,SCHEDULED,Burnley FC,Bolton Wanderers FC
-2027-03-20T12:00:00Z,SCHEDULED,Middlesbrough FC,Sheffield United FC
-2027-03-20T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Lincoln City FC
-2027-03-20T12:00:00Z,SCHEDULED,Norwich City FC,West Ham United FC
-2027-03-20T12:00:00Z,SCHEDULED,Derby County FC,Preston North End FC
-2027-04-03T12:00:00Z,SCHEDULED,Stoke City FC,Burnley FC
-2027-04-03T12:00:00Z,SCHEDULED,Portsmouth FC,Middlesbrough FC
-2027-04-03T12:00:00Z,SCHEDULED,Cardiff City FC,Bristol City FC
-2027-04-03T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Watford FC
-2027-04-03T12:00:00Z,SCHEDULED,Charlton Athletic FC,Millwall FC
-2027-04-03T12:00:00Z,SCHEDULED,West Ham United FC,Birmingham City FC
-2027-04-03T12:00:00Z,SCHEDULED,Lincoln City FC,Derby County FC
-2027-04-03T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Norwich City FC
-2027-04-03T12:00:00Z,SCHEDULED,Sheffield United FC,West Bromwich Albion FC
-2027-04-03T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Southampton FC
-2027-04-03T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Wrexham AFC
-2027-04-03T12:00:00Z,SCHEDULED,Preston North End FC,Swansea City AFC
-2027-04-06T12:00:00Z,SCHEDULED,Lincoln City FC,Bristol City FC
-2027-04-06T12:00:00Z,SCHEDULED,Millwall FC,Middlesbrough FC
-2027-04-06T12:00:00Z,SCHEDULED,West Ham United FC,Bolton Wanderers FC
-2027-04-06T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Charlton Athletic FC
-2027-04-06T12:00:00Z,SCHEDULED,Stoke City FC,Cardiff City FC
-2027-04-06T12:00:00Z,SCHEDULED,Portsmouth FC,Wolverhampton Wanderers FC
-2027-04-06T12:00:00Z,SCHEDULED,Swansea City AFC,Southampton FC
-2027-04-06T12:00:00Z,SCHEDULED,Burnley FC,Wrexham AFC
-2027-04-07T12:00:00Z,SCHEDULED,Preston North End FC,Watford FC
-2027-04-07T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Derby County FC
-2027-04-07T12:00:00Z,SCHEDULED,Birmingham City FC,Norwich City FC
-2027-04-07T12:00:00Z,SCHEDULED,Sheffield United FC,Blackburn Rovers FC
-2027-04-10T12:00:00Z,SCHEDULED,Wrexham AFC,Swansea City AFC
-2027-04-10T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Birmingham City FC
-2027-04-10T12:00:00Z,SCHEDULED,Watford FC,West Bromwich Albion FC
-2027-04-10T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Preston North End FC
-2027-04-10T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Millwall FC
-2027-04-10T12:00:00Z,SCHEDULED,Norwich City FC,Sheffield United FC
-2027-04-10T12:00:00Z,SCHEDULED,Middlesbrough FC,Queens Park Rangers FC
-2027-04-10T12:00:00Z,SCHEDULED,Cardiff City FC,Portsmouth FC
-2027-04-10T12:00:00Z,SCHEDULED,Southampton FC,Lincoln City FC
-2027-04-10T12:00:00Z,SCHEDULED,Charlton Athletic FC,Stoke City FC
-2027-04-10T12:00:00Z,SCHEDULED,Bristol City FC,Burnley FC
-2027-04-10T12:00:00Z,SCHEDULED,Derby County FC,West Ham United FC
-2027-04-17T12:00:00Z,SCHEDULED,Preston North End FC,Charlton Athletic FC
-2027-04-17T12:00:00Z,SCHEDULED,Portsmouth FC,Bristol City FC
-2027-04-17T12:00:00Z,SCHEDULED,Birmingham City FC,Wrexham AFC
-2027-04-17T12:00:00Z,SCHEDULED,Stoke City FC,Wolverhampton Wanderers FC
-2027-04-17T12:00:00Z,SCHEDULED,Lincoln City FC,Bolton Wanderers FC
-2027-04-17T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Middlesbrough FC
-2027-04-17T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Blackburn Rovers FC
-2027-04-17T12:00:00Z,SCHEDULED,West Ham United FC,Watford FC
-2027-04-17T12:00:00Z,SCHEDULED,Burnley FC,Norwich City FC
-2027-04-17T12:00:00Z,SCHEDULED,Millwall FC,Southampton FC
-2027-04-17T12:00:00Z,SCHEDULED,Swansea City AFC,Derby County FC
-2027-04-17T12:00:00Z,SCHEDULED,Sheffield United FC,Cardiff City FC
-2027-04-20T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Sheffield United FC
-2027-04-20T12:00:00Z,SCHEDULED,Norwich City FC,Stoke City FC
-2027-04-20T12:00:00Z,SCHEDULED,Middlesbrough FC,Burnley FC
-2027-04-20T12:00:00Z,SCHEDULED,Derby County FC,Portsmouth FC
-2027-04-20T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,West Ham United FC
-2027-04-20T12:00:00Z,SCHEDULED,Wrexham AFC,Millwall FC
-2027-04-20T12:00:00Z,SCHEDULED,Southampton FC,Birmingham City FC
-2027-04-20T12:00:00Z,SCHEDULED,Charlton Athletic FC,West Bromwich Albion FC
-2027-04-21T12:00:00Z,SCHEDULED,Bristol City FC,Preston North End FC
-2027-04-21T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Lincoln City FC
-2027-04-21T12:00:00Z,SCHEDULED,Cardiff City FC,Queens Park Rangers FC
-2027-04-21T12:00:00Z,SCHEDULED,Watford FC,Swansea City AFC
-2027-04-24T12:00:00Z,SCHEDULED,Watford FC,Birmingham City FC
-2027-04-24T12:00:00Z,SCHEDULED,Middlesbrough FC,West Ham United FC
-2027-04-24T12:00:00Z,SCHEDULED,Stoke City FC,Lincoln City FC
-2027-04-24T12:00:00Z,SCHEDULED,Burnley FC,Southampton FC
-2027-04-24T12:00:00Z,SCHEDULED,Bolton Wanderers FC,Swansea City AFC
-2027-04-24T12:00:00Z,SCHEDULED,Sheffield United FC,Millwall FC
-2027-04-24T12:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Queens Park Rangers FC
-2027-04-24T12:00:00Z,SCHEDULED,Bristol City FC,Derby County FC
-2027-04-24T12:00:00Z,SCHEDULED,Charlton Athletic FC,Wrexham AFC
-2027-04-24T12:00:00Z,SCHEDULED,Norwich City FC,Blackburn Rovers FC
-2027-04-24T12:00:00Z,SCHEDULED,Cardiff City FC,West Bromwich Albion FC
-2027-04-24T12:00:00Z,SCHEDULED,Portsmouth FC,Preston North End FC
-2027-05-01T12:00:00Z,SCHEDULED,Queens Park Rangers FC,Norwich City FC
-2027-05-01T12:00:00Z,SCHEDULED,West Ham United FC,Portsmouth FC
-2027-05-01T12:00:00Z,SCHEDULED,West Bromwich Albion FC,Bolton Wanderers FC
-2027-05-01T12:00:00Z,SCHEDULED,Southampton FC,Sheffield United FC
-2027-05-01T12:00:00Z,SCHEDULED,Birmingham City FC,Burnley FC
-2027-05-01T12:00:00Z,SCHEDULED,Millwall FC,Stoke City FC
-2027-05-01T12:00:00Z,SCHEDULED,Wrexham AFC,Bristol City FC
-2027-05-01T12:00:00Z,SCHEDULED,Blackburn Rovers FC,Watford FC
-2027-05-01T12:00:00Z,SCHEDULED,Lincoln City FC,Charlton Athletic FC
-2027-05-01T12:00:00Z,SCHEDULED,Preston North End FC,Cardiff City FC
-2027-05-01T12:00:00Z,SCHEDULED,Derby County FC,Wolverhampton Wanderers FC
-2027-05-01T12:00:00Z,SCHEDULED,Swansea City AFC,Middlesbrough FC
+2027-03-02T19:45:00Z,SCHEDULED,Middlesbrough FC,Blackburn Rovers FC
+2027-03-02T19:45:00Z,SCHEDULED,Norwich City FC,Millwall FC
+2027-03-02T19:45:00Z,SCHEDULED,Burnley FC,West Bromwich Albion FC
+2027-03-02T19:45:00Z,SCHEDULED,Watford FC,Wrexham AFC
+2027-03-02T19:45:00Z,SCHEDULED,Charlton Athletic FC,West Ham United FC
+2027-03-02T19:45:00Z,SCHEDULED,Bolton Wanderers FC,Queens Park Rangers FC
+2027-03-02T19:45:00Z,SCHEDULED,Cardiff City FC,Derby County FC
+2027-03-02T20:00:00Z,SCHEDULED,Bristol City FC,Birmingham City FC
+2027-03-03T19:45:00Z,SCHEDULED,Wolverhampton Wanderers FC,Preston North End FC
+2027-03-03T19:45:00Z,SCHEDULED,Sheffield United FC,Swansea City AFC
+2027-03-03T19:45:00Z,SCHEDULED,Stoke City FC,Southampton FC
+2027-03-03T20:00:00Z,SCHEDULED,Portsmouth FC,Lincoln City FC
+2027-03-06T15:00:00Z,SCHEDULED,Derby County FC,Charlton Athletic FC
+2027-03-06T15:00:00Z,SCHEDULED,Blackburn Rovers FC,Wolverhampton Wanderers FC
+2027-03-06T15:00:00Z,SCHEDULED,Southampton FC,Watford FC
+2027-03-06T15:00:00Z,SCHEDULED,Wrexham AFC,Cardiff City FC
+2027-03-06T15:00:00Z,SCHEDULED,Swansea City AFC,Stoke City FC
+2027-03-06T15:00:00Z,SCHEDULED,Preston North End FC,Bolton Wanderers FC
+2027-03-06T15:00:00Z,SCHEDULED,Lincoln City FC,Middlesbrough FC
+2027-03-06T15:00:00Z,SCHEDULED,Millwall FC,Bristol City FC
+2027-03-06T15:00:00Z,SCHEDULED,Queens Park Rangers FC,Portsmouth FC
+2027-03-06T15:00:00Z,SCHEDULED,West Bromwich Albion FC,Norwich City FC
+2027-03-06T15:00:00Z,SCHEDULED,Birmingham City FC,Sheffield United FC
+2027-03-06T15:00:00Z,SCHEDULED,West Ham United FC,Burnley FC
+2027-03-13T15:00:00Z,SCHEDULED,Watford FC,Derby County FC
+2027-03-13T15:00:00Z,SCHEDULED,Burnley FC,Millwall FC
+2027-03-13T15:00:00Z,SCHEDULED,Portsmouth FC,Wrexham AFC
+2027-03-13T15:00:00Z,SCHEDULED,Middlesbrough FC,Southampton FC
+2027-03-13T15:00:00Z,SCHEDULED,Sheffield United FC,Queens Park Rangers FC
+2027-03-13T15:00:00Z,SCHEDULED,Bristol City FC,West Bromwich Albion FC
+2027-03-13T15:00:00Z,SCHEDULED,Charlton Athletic FC,Blackburn Rovers FC
+2027-03-13T15:00:00Z,SCHEDULED,Stoke City FC,West Ham United FC
+2027-03-13T15:00:00Z,SCHEDULED,Norwich City FC,Preston North End FC
+2027-03-13T15:00:00Z,SCHEDULED,Cardiff City FC,Swansea City AFC
+2027-03-13T15:00:00Z,SCHEDULED,Bolton Wanderers FC,Birmingham City FC
+2027-03-13T15:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Lincoln City FC
+2027-03-16T19:45:00Z,SCHEDULED,Preston North End FC,Burnley FC
+2027-03-16T19:45:00Z,SCHEDULED,Swansea City AFC,Bristol City FC
+2027-03-16T19:45:00Z,SCHEDULED,Queens Park Rangers FC,Stoke City FC
+2027-03-16T19:45:00Z,SCHEDULED,West Bromwich Albion FC,Portsmouth FC
+2027-03-16T19:45:00Z,SCHEDULED,Wrexham AFC,Norwich City FC
+2027-03-16T19:45:00Z,SCHEDULED,Lincoln City FC,Cardiff City FC
+2027-03-16T19:45:00Z,SCHEDULED,Derby County FC,Middlesbrough FC
+2027-03-16T19:45:00Z,SCHEDULED,Southampton FC,Wolverhampton Wanderers FC
+2027-03-17T19:45:00Z,SCHEDULED,West Ham United FC,Sheffield United FC
+2027-03-17T19:45:00Z,SCHEDULED,Millwall FC,Watford FC
+2027-03-17T19:45:00Z,SCHEDULED,Blackburn Rovers FC,Bolton Wanderers FC
+2027-03-17T20:00:00Z,SCHEDULED,Birmingham City FC,Charlton Athletic FC
+2027-03-20T15:00:00Z,SCHEDULED,Swansea City AFC,Wolverhampton Wanderers FC
+2027-03-20T15:00:00Z,SCHEDULED,Millwall FC,Cardiff City FC
+2027-03-20T15:00:00Z,SCHEDULED,Wrexham AFC,Stoke City FC
+2027-03-20T15:00:00Z,SCHEDULED,Bristol City FC,Queens Park Rangers FC
+2027-03-20T15:00:00Z,SCHEDULED,Watford FC,Portsmouth FC
+2027-03-20T15:00:00Z,SCHEDULED,Southampton FC,Charlton Athletic FC
+2027-03-20T15:00:00Z,SCHEDULED,Birmingham City FC,Blackburn Rovers FC
+2027-03-20T15:00:00Z,SCHEDULED,Burnley FC,Bolton Wanderers FC
+2027-03-20T15:00:00Z,SCHEDULED,Middlesbrough FC,Sheffield United FC
+2027-03-20T15:00:00Z,SCHEDULED,West Bromwich Albion FC,Lincoln City FC
+2027-03-20T15:00:00Z,SCHEDULED,Norwich City FC,West Ham United FC
+2027-03-20T15:00:00Z,SCHEDULED,Derby County FC,Preston North End FC
+2027-04-03T11:30:00Z,SCHEDULED,Charlton Athletic FC,Millwall FC
+2027-04-03T14:00:00Z,SCHEDULED,Stoke City FC,Burnley FC
+2027-04-03T14:00:00Z,SCHEDULED,Portsmouth FC,Middlesbrough FC
+2027-04-03T14:00:00Z,SCHEDULED,Cardiff City FC,Bristol City FC
+2027-04-03T14:00:00Z,SCHEDULED,Bolton Wanderers FC,Watford FC
+2027-04-03T14:00:00Z,SCHEDULED,West Ham United FC,Birmingham City FC
+2027-04-03T14:00:00Z,SCHEDULED,Lincoln City FC,Derby County FC
+2027-04-03T14:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Norwich City FC
+2027-04-03T14:00:00Z,SCHEDULED,Sheffield United FC,West Bromwich Albion FC
+2027-04-03T14:00:00Z,SCHEDULED,Blackburn Rovers FC,Southampton FC
+2027-04-03T14:00:00Z,SCHEDULED,Queens Park Rangers FC,Wrexham AFC
+2027-04-03T14:00:00Z,SCHEDULED,Preston North End FC,Swansea City AFC
+2027-04-06T18:45:00Z,SCHEDULED,Lincoln City FC,Bristol City FC
+2027-04-06T18:45:00Z,SCHEDULED,Millwall FC,Middlesbrough FC
+2027-04-06T18:45:00Z,SCHEDULED,West Ham United FC,Bolton Wanderers FC
+2027-04-06T18:45:00Z,SCHEDULED,Queens Park Rangers FC,Charlton Athletic FC
+2027-04-06T18:45:00Z,SCHEDULED,Stoke City FC,Cardiff City FC
+2027-04-06T18:45:00Z,SCHEDULED,Portsmouth FC,Wolverhampton Wanderers FC
+2027-04-06T18:45:00Z,SCHEDULED,Swansea City AFC,Southampton FC
+2027-04-06T18:45:00Z,SCHEDULED,Burnley FC,Wrexham AFC
+2027-04-07T18:45:00Z,SCHEDULED,Preston North End FC,Watford FC
+2027-04-07T18:45:00Z,SCHEDULED,West Bromwich Albion FC,Derby County FC
+2027-04-07T18:45:00Z,SCHEDULED,Sheffield United FC,Blackburn Rovers FC
+2027-04-07T19:00:00Z,SCHEDULED,Birmingham City FC,Norwich City FC
+2027-04-10T14:00:00Z,SCHEDULED,Wrexham AFC,Swansea City AFC
+2027-04-10T14:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Birmingham City FC
+2027-04-10T14:00:00Z,SCHEDULED,Watford FC,West Bromwich Albion FC
+2027-04-10T14:00:00Z,SCHEDULED,Blackburn Rovers FC,Preston North End FC
+2027-04-10T14:00:00Z,SCHEDULED,Bolton Wanderers FC,Millwall FC
+2027-04-10T14:00:00Z,SCHEDULED,Norwich City FC,Sheffield United FC
+2027-04-10T14:00:00Z,SCHEDULED,Middlesbrough FC,Queens Park Rangers FC
+2027-04-10T14:00:00Z,SCHEDULED,Cardiff City FC,Portsmouth FC
+2027-04-10T14:00:00Z,SCHEDULED,Southampton FC,Lincoln City FC
+2027-04-10T14:00:00Z,SCHEDULED,Charlton Athletic FC,Stoke City FC
+2027-04-10T14:00:00Z,SCHEDULED,Bristol City FC,Burnley FC
+2027-04-10T14:00:00Z,SCHEDULED,Derby County FC,West Ham United FC
+2027-04-17T14:00:00Z,SCHEDULED,Preston North End FC,Charlton Athletic FC
+2027-04-17T14:00:00Z,SCHEDULED,Portsmouth FC,Bristol City FC
+2027-04-17T14:00:00Z,SCHEDULED,Birmingham City FC,Wrexham AFC
+2027-04-17T14:00:00Z,SCHEDULED,Stoke City FC,Wolverhampton Wanderers FC
+2027-04-17T14:00:00Z,SCHEDULED,Lincoln City FC,Bolton Wanderers FC
+2027-04-17T14:00:00Z,SCHEDULED,West Bromwich Albion FC,Middlesbrough FC
+2027-04-17T14:00:00Z,SCHEDULED,Queens Park Rangers FC,Blackburn Rovers FC
+2027-04-17T14:00:00Z,SCHEDULED,West Ham United FC,Watford FC
+2027-04-17T14:00:00Z,SCHEDULED,Burnley FC,Norwich City FC
+2027-04-17T14:00:00Z,SCHEDULED,Millwall FC,Southampton FC
+2027-04-17T14:00:00Z,SCHEDULED,Swansea City AFC,Derby County FC
+2027-04-17T14:00:00Z,SCHEDULED,Sheffield United FC,Cardiff City FC
+2027-04-20T18:45:00Z,SCHEDULED,Bolton Wanderers FC,Sheffield United FC
+2027-04-20T18:45:00Z,SCHEDULED,Norwich City FC,Stoke City FC
+2027-04-20T18:45:00Z,SCHEDULED,Middlesbrough FC,Burnley FC
+2027-04-20T18:45:00Z,SCHEDULED,Derby County FC,Portsmouth FC
+2027-04-20T18:45:00Z,SCHEDULED,Wolverhampton Wanderers FC,West Ham United FC
+2027-04-20T18:45:00Z,SCHEDULED,Wrexham AFC,Millwall FC
+2027-04-20T18:45:00Z,SCHEDULED,Southampton FC,Birmingham City FC
+2027-04-20T18:45:00Z,SCHEDULED,Charlton Athletic FC,West Bromwich Albion FC
+2027-04-21T18:45:00Z,SCHEDULED,Bristol City FC,Preston North End FC
+2027-04-21T18:45:00Z,SCHEDULED,Blackburn Rovers FC,Lincoln City FC
+2027-04-21T18:45:00Z,SCHEDULED,Cardiff City FC,Queens Park Rangers FC
+2027-04-21T18:45:00Z,SCHEDULED,Watford FC,Swansea City AFC
+2027-04-24T14:00:00Z,SCHEDULED,Watford FC,Birmingham City FC
+2027-04-24T14:00:00Z,SCHEDULED,Middlesbrough FC,West Ham United FC
+2027-04-24T14:00:00Z,SCHEDULED,Stoke City FC,Lincoln City FC
+2027-04-24T14:00:00Z,SCHEDULED,Burnley FC,Southampton FC
+2027-04-24T14:00:00Z,SCHEDULED,Bolton Wanderers FC,Swansea City AFC
+2027-04-24T14:00:00Z,SCHEDULED,Sheffield United FC,Millwall FC
+2027-04-24T14:00:00Z,SCHEDULED,Wolverhampton Wanderers FC,Queens Park Rangers FC
+2027-04-24T14:00:00Z,SCHEDULED,Bristol City FC,Derby County FC
+2027-04-24T14:00:00Z,SCHEDULED,Charlton Athletic FC,Wrexham AFC
+2027-04-24T14:00:00Z,SCHEDULED,Norwich City FC,Blackburn Rovers FC
+2027-04-24T14:00:00Z,SCHEDULED,Cardiff City FC,West Bromwich Albion FC
+2027-04-24T14:00:00Z,SCHEDULED,Portsmouth FC,Preston North End FC
+2027-05-01T11:30:00Z,SCHEDULED,Queens Park Rangers FC,Norwich City FC
+2027-05-01T11:30:00Z,SCHEDULED,West Ham United FC,Portsmouth FC
+2027-05-01T11:30:00Z,SCHEDULED,West Bromwich Albion FC,Bolton Wanderers FC
+2027-05-01T11:30:00Z,SCHEDULED,Southampton FC,Sheffield United FC
+2027-05-01T11:30:00Z,SCHEDULED,Birmingham City FC,Burnley FC
+2027-05-01T11:30:00Z,SCHEDULED,Millwall FC,Stoke City FC
+2027-05-01T11:30:00Z,SCHEDULED,Wrexham AFC,Bristol City FC
+2027-05-01T11:30:00Z,SCHEDULED,Blackburn Rovers FC,Watford FC
+2027-05-01T11:30:00Z,SCHEDULED,Lincoln City FC,Charlton Athletic FC
+2027-05-01T11:30:00Z,SCHEDULED,Preston North End FC,Cardiff City FC
+2027-05-01T11:30:00Z,SCHEDULED,Derby County FC,Wolverhampton Wanderers FC
+2027-05-01T11:30:00Z,SCHEDULED,Swansea City AFC,Middlesbrough FC
