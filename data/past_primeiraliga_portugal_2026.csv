@@ -124,3 +124,4 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-13T18:00:00Z,14,FINISHED,Vitória SC,FC Alverca,2,1,HOME_TEAM
 2026-12-13T20:30:00Z,14,FINISHED,FC Porto,CF Estrela da Amadora,3,2,HOME_TEAM
 2026-12-14T20:15:00Z,14,FINISHED,Sport Lisboa e Benfica,Sporting Clube de Braga,3,2,HOME_TEAM
+2026-12-19T18:00:00Z,15,FINISHED,FC Alverca,Gil Vicente FC,0,1,AWAY_TEAM
