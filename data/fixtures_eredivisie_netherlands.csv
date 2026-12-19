@@ -1,4 +1,5 @@
 utcDate,status,homeTeam,awayTeam
+2026-12-18T19:00:00Z,TIMED,Telstar 1963,Willem II Tilburg
 2026-12-19T15:30:00Z,TIMED,SBV Excelsior,AZ
 2026-12-19T17:45:00Z,TIMED,Fortuna Sittard,Sparta Rotterdam
 2026-12-19T20:00:00Z,TIMED,FC Utrecht,SC Heerenveen
@@ -16,9 +17,9 @@ utcDate,status,homeTeam,awayTeam
 2027-01-10T13:30:00Z,TIMED,Feyenoord Rotterdam,PSV
 2027-01-10T13:30:00Z,TIMED,ADO Den Haag,Telstar 1963
 2027-01-10T15:45:00Z,TIMED,FC Groningen,Go Ahead Eagles
+2027-01-15T19:00:00Z,TIMED,SC Heerenveen,Sparta Rotterdam
 2027-01-16T15:30:00Z,TIMED,Telstar 1963,NEC
 2027-01-16T17:45:00Z,TIMED,SBV Excelsior,Feyenoord Rotterdam
-2027-01-16T19:00:00Z,TIMED,SC Heerenveen,Sparta Rotterdam
 2027-01-16T19:00:00Z,TIMED,ADO Den Haag,PEC Zwolle
 2027-01-16T20:00:00Z,TIMED,Fortuna Sittard,PSV
 2027-01-17T11:15:00Z,TIMED,FC Utrecht,FC Twente '65
@@ -43,7 +44,6 @@ utcDate,status,homeTeam,awayTeam
 2027-01-31T13:30:00Z,TIMED,FC Twente '65,SC Cambuur-Leeuwarden
 2027-01-31T13:30:00Z,TIMED,AZ,Feyenoord Rotterdam
 2027-01-31T15:45:00Z,TIMED,FC Groningen,NEC
-2027-02-05T20:00:00Z,TIMED,ADO Den Haag,SBV Excelsior
 2027-02-06T00:00:00Z,SCHEDULED,FC Twente '65,Sparta Rotterdam
 2027-02-13T00:00:00Z,SCHEDULED,Telstar 1963,SC Heerenveen
 2027-02-13T00:00:00Z,SCHEDULED,Fortuna Sittard,ADO Den Haag
