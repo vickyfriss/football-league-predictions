@@ -1284,6 +1284,8 @@ h1 a[href^="#"], h2 a[href^="#"], h3 a[href^="#"] {
 .trend-head .trend-title { font-size: 26px !important; font-weight: 800; padding: 0 !important; letter-spacing: -0.01em; }
 /* Links in the method and about sections in the site's green, like every other link */
 .methodology-band a, .about-band a { color: var(--accent-text) !important; text-underline-offset: 2px; }
+/* The contact chips are always white, so their icons keep the light page's green */
+.about-band a.icon-chip { color: #2E7D32 !important; }
 /* Scoped with the band ancestor (not just the bare class) on purpose --
    Streamlit injects its own ".st-emotion-cache-XXXX h1,h2,h3 { color:
    inherit }" rule per container, which is class+type (0,1,1) and silently
@@ -1932,8 +1934,11 @@ header { display: none; }
        buttons line up with the right edge of the league buttons and cards */
     right: 5rem;
     z-index: 101;
-    width: 316px;
+    width: max-content;
 }
+/* A little extra space sets the light/dark switch apart from the languages */
+.st-key-lang_switcher [data-testid="stColumn"]:last-child { margin-left: 8px; }
+.st-key-lang_switcher .st-key-theme_btn button { padding: 0 10px !important; }
 .st-key-lang_switcher [data-testid="stHorizontalBlock"] {
     gap: 6px !important;
     flex-wrap: nowrap !important;
@@ -1996,7 +2001,12 @@ header { display: none; }
        needs less width per pill (no flag+code label has to share a row with
        three others), so all four fit on one line. */
     .st-key-lang_switcher { position: absolute; top: 8px; left: 50%; right: auto; transform: translateX(-50%); width: max-content; max-width: calc(100% - 16px); }
-    .st-key-lang_switcher div.stButton > button { font-size: 12px !important; height: 26px !important; min-height: 26px !important; padding: 0 8px !important; }
+    .st-key-lang_switcher div.stButton > button { font-size: 12px !important; height: 26px !important; min-height: 26px !important; padding: 0 6px !important; }
+    .st-key-lang_switcher [data-testid="stHorizontalBlock"] { gap: 4px !important; }
+    /* Just the moon or sun on phones, so the row still fits */
+    .st-key-lang_switcher .st-key-theme_btn [data-testid="stMarkdownContainer"] { display: none; }
+    .st-key-lang_switcher .st-key-theme_btn button { padding: 0 8px !important; }
+    .st-key-lang_switcher [data-testid="stColumn"]:last-child { margin-left: 4px; }
 }
 
 /* Three st.markdown calls on this page (font links, this stylesheet, the
@@ -2066,7 +2076,9 @@ with st.container(key="lang_switcher"):
     # Light/dark switch: shows the mode a tap switches to
     with lang_cols[-1]:
         to_mode = "dark" if st.session_state.theme == "light" else "light"
-        if st.button("🌙" if to_mode == "dark" else "☀️", key="theme_btn",
+        label = {"en": ("Dark", "Light"), "es": ("Oscuro", "Claro"), "fr": ("Sombre", "Clair"),
+                 "it": ("Scuro", "Chiaro"), "pt-BR": ("Escuro", "Claro")}[st.session_state.lang]
+        if st.button(label[0] if to_mode == "dark" else label[1], icon="🌙" if to_mode == "dark" else "☀️", key="theme_btn",
                      type="secondary", use_container_width=True):
             st.session_state.theme = to_mode
             st.query_params["theme"] = to_mode
