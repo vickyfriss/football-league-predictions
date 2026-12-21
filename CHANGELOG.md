@@ -6,6 +6,10 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ---
 
+## 21 December 2026
+
+- **Improved:** Once a title or relegation is settled, its card says so, like the race cards already did: "Decided: the champions" with just the champion, and "Decided: relegated" with just the relegated teams. Cards whose longer list has no one new no longer show "Show more".
+
 ## 16 December 2026
 
 - **Improved:** Once a league has finished, "Biggest changes" and the ▲▼ changes show the season's final week, instead of disappearing a week after the last game.

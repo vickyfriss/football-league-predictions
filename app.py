@@ -103,6 +103,7 @@ TRANSLATIONS = {
         "form_away": "A",
         "card_title_title": "Title race",
         "card_title_sub": "Chance of winning the league",
+        "card_title_sub_settled": "Decided: the champions",
         "card_race_title_ucl": "Champions League race",
         "card_race_title_promotion": "Automatic promotion race",
         "card_race_title_libertadores": "Libertadores race",
@@ -112,6 +113,8 @@ TRANSLATIONS = {
         "card_rel_title": "Relegation battle",
         "card_rel_sub": "Chance of relegation ({first}–{last})",
         "card_rel_sub_playoff": "Chance of direct relegation ({first}–{last})",
+        "card_rel_sub_settled": "Decided: relegated",
+        "card_rel_sub_settled_playoff": "Decided: directly relegated",
         "card_movers_title": "Biggest changes",
         "card_movers_sub": "This week’s biggest moves",
         "card_movers_sub_final": "The final week’s biggest moves",
@@ -202,6 +205,7 @@ TRANSLATIONS = {
         "form_away": "V",
         "card_title_title": "Carrera por el título",
         "card_title_sub": "Probabilidad de ganar la liga",
+        "card_title_sub_settled": "Decidido: el campeón",
         "card_race_title_ucl": "Carrera por la Champions League",
         "card_race_title_promotion": "Carrera por el ascenso directo",
         "card_race_title_libertadores": "Carrera por la Libertadores",
@@ -211,6 +215,8 @@ TRANSLATIONS = {
         "card_rel_title": "Lucha por la permanencia",
         "card_rel_sub": "Riesgo de descenso ({first}–{last})",
         "card_rel_sub_playoff": "Descenso directo ({first}–{last})",
+        "card_rel_sub_settled": "Decidido: descienden",
+        "card_rel_sub_settled_playoff": "Decidido: descenso directo",
         "card_movers_title": "Mayores cambios",
         "card_movers_sub": "Cambios de la semana",
         "card_movers_sub_final": "Cambios de la última semana",
@@ -301,6 +307,7 @@ TRANSLATIONS = {
         "form_away": "F",
         "card_title_title": "Disputa pelo título",
         "card_title_sub": "Chance de ser campeão",
+        "card_title_sub_settled": "Definido: o campeão",
         "card_race_title_ucl": "Disputa pela Champions League",
         "card_race_title_promotion": "Disputa pelo acesso direto",
         "card_race_title_libertadores": "Disputa pela Libertadores",
@@ -310,6 +317,8 @@ TRANSLATIONS = {
         "card_rel_title": "Luta contra o rebaixamento",
         "card_rel_sub": "Risco de rebaixamento ({first}–{last})",
         "card_rel_sub_playoff": "Rebaixamento direto ({first}–{last})",
+        "card_rel_sub_settled": "Definido: rebaixados",
+        "card_rel_sub_settled_playoff": "Definido: rebaixamento direto",
         "card_movers_title": "Maiores mudanças",
         "card_movers_sub": "Mudanças da semana",
         "card_movers_sub_final": "Mudanças da última semana",
@@ -400,6 +409,7 @@ TRANSLATIONS = {
         "form_away": "E",
         "card_title_title": "Course au titre",
         "card_title_sub": "Probabilité d’être champion",
+        "card_title_sub_settled": "Décidé : le champion",
         "card_race_title_ucl": "Course à la Ligue des champions",
         "card_race_title_promotion": "Course à la montée directe",
         "card_race_title_libertadores": "Course à la Libertadores",
@@ -409,6 +419,8 @@ TRANSLATIONS = {
         "card_rel_title": "Lutte pour le maintien",
         "card_rel_sub": "Risque de relégation ({first}–{last})",
         "card_rel_sub_playoff": "Relégation directe ({first}–{last})",
+        "card_rel_sub_settled": "Décidé : relégués",
+        "card_rel_sub_settled_playoff": "Décidé : relégation directe",
         "card_movers_title": "Plus grands changements",
         "card_movers_sub": "Écarts de la semaine",
         "card_movers_sub_final": "Écarts de la dernière semaine",
@@ -499,6 +511,7 @@ TRANSLATIONS = {
         "form_away": "T",
         "card_title_title": "Corsa al titolo",
         "card_title_sub": "Probabilità di vincere il campionato",
+        "card_title_sub_settled": "Deciso: ecco la squadra campione",
         "card_race_title_ucl": "Corsa alla Champions League",
         "card_race_title_promotion": "Corsa alla promozione diretta",
         "card_race_title_libertadores": "Corsa alla Libertadores",
@@ -508,6 +521,8 @@ TRANSLATIONS = {
         "card_rel_title": "Lotta per la salvezza",
         "card_rel_sub": "Probabilità di retrocessione ({first}–{last})",
         "card_rel_sub_playoff": "Retrocessione diretta ({first}–{last})",
+        "card_rel_sub_settled": "Deciso: retrocesse",
+        "card_rel_sub_settled_playoff": "Deciso: retrocessione diretta",
         "card_movers_title": "Maggiori variazioni",
         "card_movers_sub": "Le variazioni più grandi della settimana",
         "card_movers_sub_final": "Le variazioni più grandi dell’ultima settimana",
@@ -1548,6 +1563,7 @@ td.team-tip .cell-tip { padding: 8px 12px; text-decoration: none; }
 .headline-card:hover { box-shadow: var(--card-shadow-hover); }
 .headline-check { display: none; }
 .headline-label { display: flex; flex-direction: column; flex: 1; cursor: pointer; margin: 0; }
+div.headline-label { cursor: default; }
 .headline-long, .headline-check:checked + .headline-label .headline-short { display: none; }
 .headline-check:checked + .headline-label .headline-long { display: block; }
 .headline-toggle { display: block; margin: auto 0 4px; padding-top: 2px; font-size: 13px; font-weight: 600; color: var(--accent-text); }
@@ -2262,12 +2278,21 @@ def headline_rows(probs, cutoff_after=None, cutoff_label="", deltas=None, bad_wh
 # the cut-off marked.
 def headline_card(card_id, css_class, title, sub, short_probs, long_probs, cutoff_after=None, cutoff_label="", metric=None):
     deltas, bad_when_up = metric_changes(metric), metric == "relegation"
+    short_html = headline_rows(short_probs, deltas=deltas, bad_when_up=bad_when_up)
+    # A decided card's longer list holds no one new, so it gets no "Show more".
+    if len(long_probs) <= len(short_probs):
+        return (
+            f'<div class="headline-card {css_class}"><div class="headline-label">'
+            f'<div class="headline-title">{title}</div><div class="headline-sub">{sub}</div>'
+            f'<div class="headline-short">{short_html}</div>'
+            f'</div></div>'
+        )
     return (
         f'<div class="headline-card {css_class}">'
         f'<input type="checkbox" id="{card_id}" class="headline-check">'
         f'<label for="{card_id}" class="headline-label">'
         f'<div class="headline-title">{title}</div><div class="headline-sub">{sub}</div>'
-        f'<div class="headline-short">{headline_rows(short_probs, deltas=deltas, bad_when_up=bad_when_up)}</div>'
+        f'<div class="headline-short">{short_html}</div>'
         f'<div class="headline-long">{headline_rows(long_probs, cutoff_after, cutoff_label, deltas, bad_when_up)}</div>'
         f'<span class="headline-toggle"><span class="more">{t("card_show_more")} ▾</span>'
         f'<span class="less">{t("card_show_less")} ▴</span></span>'
@@ -2304,9 +2329,20 @@ if pos_cols and zones:
     title_probs = _title.loc[pd.DataFrame({"p": _title, "pos": pos_pct_df["POS"]})
                              .sort_values(["p", "pos"], ascending=[False, True]).index]
     title_long = title_probs.head(max(title_n, min(8, int((title_probs > 0).sum()))))
+    # Like a race card, the title and relegation cards say "Decided" once no
+    # other team can still change the outcome, and then list only the teams
+    # it's decided for (the champion, or the relegated teams).
+    rel_places = zones["relegation"][1] - zones["relegation"][0] + 1
+    title_decided = int((title_probs > 0).sum()) == 1
+    rel_decided = len(rel_probs) <= rel_places
+    if title_decided:
+        title_short = title_long = title_probs.head(1)
+    else:
+        title_short = title_probs.head(title_n)
     cards = [
-        headline_card(f"hc-{league}-title", "", t("card_title_title"), t("card_title_sub"),
-                      title_probs.head(title_n), title_long, metric="title"),
+        headline_card(f"hc-{league}-title", "", t("card_title_title"),
+                      t("card_title_sub_settled" if title_decided else "card_title_sub"),
+                      title_short, title_long, metric="title"),
         headline_card(f"hc-{league}-race", "", t(f"card_race_title_{zones['top_kind']}"), race_sub(top_last),
                       race_short(race, top_last), race.head(top_last + 6),
                       cutoff_after=top_last, cutoff_label=t("card_cutoff", n=top_last), metric="top"),
@@ -2323,10 +2359,12 @@ if pos_cols and zones:
         # Subtitle names the exact positions counted; where a relegation
         # play-off spot exists (e.g. Eredivisie 16th) it says "direct" relegation
         headline_card(f"hc-{league}-relegation", "relegation", t("card_rel_title"),
+                      t("card_rel_sub_settled_playoff" if "rel_playoff" in zones else "card_rel_sub_settled")
+                      if rel_decided else
                       t("card_rel_sub_playoff", first=zones["relegation"][0], last=zones["relegation"][1])
                       if "rel_playoff" in zones else
                       t("card_rel_sub", first=zones["relegation"][0], last=zones["relegation"][1]),
-                      rel_short, rel_probs.head(8), metric="relegation"),
+                      rel_short, rel_probs.head(rel_places if rel_decided else 8), metric="relegation"),
     ]
     # Biggest changes: the week's largest moves, whether or not the team is
     # also on another card. A move counts when it's at least 3 points
