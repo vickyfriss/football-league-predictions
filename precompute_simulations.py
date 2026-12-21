@@ -77,8 +77,8 @@ def load_odds_history(lg):
 def load_cached_odds_fixtures_and_history():
     """Reload odds/fixtures/past-season-results from the CSV cache on disk.
     Used for OFFLINE MODE, and also as the fallback below when standings are
-    unchanged: create_datasets() intentionally returns None for these three in
-    that case (no need to re-hit the APIs), but something still has to supply
+    unchanged: create_datasets() returns None for fixtures and past results in
+    that case (no need to re-hit those APIs), but something still has to supply
     real data for the rest of the pipeline to simulate from."""
     league_table_folder = "data/league_table"
 
@@ -157,7 +157,7 @@ if RUN_CREATION:
         append_odds_history(odds_book, datetime.now(UTC))
 
     if odds_book is None or fixtures is None or past_season_results is None:
-        print("Standings unchanged — reloading odds/fixtures/history from the CSV cache instead of live APIs.")
+        print("Standings unchanged — reloading fixtures/history (and any missing odds) from the CSV cache.")
         _, cached_odds, cached_fixtures, cached_history = load_cached_odds_fixtures_and_history()
         odds_book = cached_odds if odds_book is None else odds_book
         fixtures = cached_fixtures if fixtures is None else fixtures

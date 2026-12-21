@@ -597,6 +597,11 @@ if "lang" not in st.session_state:
         "en",
     )
 
+# Light unless the visitor picks dark with the switch next to the languages
+# (or opens a link with ?theme=dark), so nobody gets dark mode by accident.
+if "theme" not in st.session_state:
+    st.session_state.theme = "dark" if st.query_params.get("theme") == "dark" else "light"
+
 def t(key, **kwargs):
     text = TRANSLATIONS[st.session_state.lang][key]
     return text.format(**kwargs) if kwargs else text
@@ -962,8 +967,8 @@ def load_history(league, data_version):
                 continue
             days[when.date()] = path   # later runs on the same day overwrite earlier ones
         runs.update(days)
-    frames = []
-    for day, path in runs.items():
+    frames, ended = [], False
+    for day, path in sorted(runs.items()):
         try:
             counts = pd.read_csv(path)
         except Exception:
@@ -971,8 +976,12 @@ def load_history(league, data_version):
         if counts.empty:
             continue
         # A finished league is saved as its final table instead of counts:
-        # each team finishes in its final position, so 100% there, 0% elsewhere
+        # each team finishes in its final position, so 100% there, 0% elsewhere.
+        # The line ends at the first of these, the day the league ended.
+        if ended:
+            break
         if "TEAM" in counts.columns:
+            ended = True
             final = counts.set_index("TEAM")["POS"].astype(int)
             counts = pd.DataFrame({team: (np.arange(1, len(final) + 1) == pos).astype(float)
                                    for team, pos in final.items()})
@@ -1097,9 +1106,9 @@ st.markdown("""
 <style>
 /* ================================
    DESIGN TOKENS
-   Light mode is the deliberate default (grey page, white cards). Dark mode is a
-   bonus layered on top via prefers-color-scheme -- everything below reads these
-   variables, so redefining them here is the only place dark mode needs to touch.
+   Light by default (grey page, white cards), whatever the visitor's device is
+   set to. The dark switch redefines these variables (DARK_TOKENS, below), and
+   everything else reads them.
 ================================ */
 :root {
     --page-bg: #f2f2f2;
@@ -1117,25 +1126,6 @@ st.markdown("""
     --hero-top: #e3f1e5;
     --hero-ink: #16301a;
     --hero-line: rgba(46,125,50,0.28);
-}
-@media (prefers-color-scheme: dark) {
-    :root {
-        --page-bg: #121212;
-        --card-bg: #1e1e1e;
-        --text-main: #e6e6e6;
-        --card-shadow: 0 2px 10px rgba(0,0,0,0.45);
-        --card-shadow-hover: 0 6px 18px rgba(0,0,0,0.55);
-        --border-light: #3a3a3a;
-        --accent-text: #66bb6a;
-        --section-band-bg: #16241a;
-        --good-text: #7ddc84;
-        --bad-text: #ff8a80;
-        --good-bg: rgba(125,220,132,0.12);
-        --bad-bg: rgba(255,138,128,0.12);
-        --hero-top: #17281b;
-        --hero-ink: #f1f5f1;
-        --hero-line: rgba(102,187,106,0.35);
-    }
 }
 
 /* One consistent typeface everywhere -- native Streamlit widgets included, not
@@ -1610,6 +1600,18 @@ div.headline-label { cursor: default; }
 .st-key-trend_card iframe { margin-top: 12px; }
 /* Let the team picker grow to fit its tags instead of scrolling inside itself */
 .st-key-trend_card [data-testid="stMultiSelect"] div { max-height: none !important; }
+/* Streamlit's own widgets stay in its light theme, so in dark mode the chart
+   card's radio and team picker take the page's colours instead. */
+.st-key-trend_card .stRadio label p,
+.st-key-trend_card [data-testid="stWidgetLabel"] p { color: var(--text-main) !important; }
+.st-key-trend_card [data-baseweb="select"] > div,
+.st-key-trend_card [data-testid="stMultiSelect"] [role="group"] { background-color: var(--card-bg) !important; border-color: var(--border-light) !important; }
+.st-key-trend_card [data-baseweb="select"] input,
+.st-key-trend_card [data-baseweb="select"] svg,
+.st-key-trend_card [data-testid="stMultiSelect"] [role="group"] input,
+.st-key-trend_card [data-testid="stMultiSelect"] [role="group"] svg { color: var(--text-main) !important; }
+[data-baseweb="popover"] ul, [role="listbox"] { background-color: var(--card-bg) !important; }
+[data-baseweb="popover"] li, [role="listbox"] [role="option"] { color: var(--text-main) !important; }
 .st-key-trend_card [data-testid="stMultiSelect"] div:has(> span > span) { overflow-y: visible !important; height: auto !important; }
 @media (max-width: 600px) { .st-key-trend_card { padding: 18px 12px 8px; } }
 
@@ -1930,7 +1932,7 @@ header { display: none; }
        buttons line up with the right edge of the league buttons and cards */
     right: 5rem;
     z-index: 101;
-    width: 274px;
+    width: 316px;
 }
 .st-key-lang_switcher [data-testid="stHorizontalBlock"] {
     gap: 6px !important;
@@ -2018,13 +2020,38 @@ header { display: none; }
 </style>
 """, unsafe_allow_html=True)
 
+# Dark mode, when picked with the switch: the same tokens, redefined
+DARK_TOKENS = """
+    :root {
+        --page-bg: #121212;
+        --card-bg: #1e1e1e;
+        --text-main: #e6e6e6;
+        --card-shadow: 0 2px 10px rgba(0,0,0,0.45);
+        --card-shadow-hover: 0 6px 18px rgba(0,0,0,0.55);
+        --border-light: #3a3a3a;
+        --accent-text: #66bb6a;
+        --section-band-bg: #16241a;
+        --good-text: #7ddc84;
+        --bad-text: #ff8a80;
+        --good-bg: rgba(125,220,132,0.12);
+        --bad-bg: rgba(255,138,128,0.12);
+        --hero-top: #17281b;
+        --hero-ink: #f1f5f1;
+        --hero-line: rgba(102,187,106,0.35);
+    }
+    .st-key-trend_card [data-testid="stRadioOption"]:not([data-selected="true"]) > div > div > div:first-child { background-color: #9e9e9e !important; }
+    .st-key-trend_card [data-testid="stRadioOption"]:not([data-selected="true"]) > div > div > div:first-child > div { background-color: var(--card-bg) !important; }
+"""
+if st.session_state.theme == "dark":
+    st.markdown(f"<style>{DARK_TOKENS}</style>", unsafe_allow_html=True)
+
 # -------------------------------
 # 5️⃣.5 LANGUAGE SWITCHER (top right, pill toggle)
 
 LANGUAGE_TOGGLE = [("en", "🇬🇧 EN"), ("es", "🇪🇸 ES"), ("fr", "🇫🇷 FR"), ("it", "🇮🇹 IT"), ("pt-BR", "🇧🇷 PT")]
 
 with st.container(key="lang_switcher"):
-    lang_cols = st.columns(len(LANGUAGE_TOGGLE), gap="small")
+    lang_cols = st.columns(len(LANGUAGE_TOGGLE) + 1, gap="small")
     for col, (code, label) in zip(lang_cols, LANGUAGE_TOGGLE):
         with col:
             if st.button(
@@ -2036,6 +2063,14 @@ with st.container(key="lang_switcher"):
                 st.session_state.lang = code
                 st.query_params["lang"] = code
                 st.rerun()
+    # Light/dark switch: shows the mode a tap switches to
+    with lang_cols[-1]:
+        to_mode = "dark" if st.session_state.theme == "light" else "light"
+        if st.button("🌙" if to_mode == "dark" else "☀️", key="theme_btn",
+                     type="secondary", use_container_width=True):
+            st.session_state.theme = to_mode
+            st.query_params["theme"] = to_mode
+            st.rerun()
 
 # -------------------------------
 # 6️⃣ LEAGUES
@@ -2452,7 +2487,7 @@ html, body {{ margin: 0; background: transparent; font-family: Inter, Roboto, Ar
 #vg-tooltip-element td.key {{ padding-right: 14px; }}
 #vg-tooltip-element td.value {{ text-align: right; font-variant-numeric: tabular-nums; }}
 </style></head><body><div id="chart"></div><script>
-const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+const dark = {'true' if st.session_state.theme == 'dark' else 'false'};
 const ink = dark ? "#c9c9c9" : "#555555", grid = dark ? "#333333" : "#ececec";
 const spec = dark ? {chart_dark.to_json()} : {chart_light.to_json()};
 // Sized to the width it's drawn at: fewer date labels, a shorter chart and a
@@ -2640,22 +2675,21 @@ with st.container(key="trend_card"):
         if teams:
             data = data[data["team"].isin(teams)].sort_values(["team", "day"])
             top = min(100, max(10, np.ceil(data["pct"].max() * 1.1 / 10) * 10))
-            # Between two runs, a team's chance can only change once games are
-            # played. So the line stays flat at the last prediction until the next
-            # league game (through Brazil's World Cup break, for example), and breaks
-            # only where games were played for more than 3 days without a run.
+            # The odds keep moving with or without games, so each run is joined
+            # straight to the next, through breaks too (Brazil's World Cup had no
+            # runs). The line only breaks where games were played for more than 3
+            # days without a run.
             match_days = sorted(load_match_days(league, data_version))
             rows = []
             for team, team_rows in data.groupby("team", sort=False):
                 stretch, prev = 0, None
                 for day, pct in zip(team_rows["day"], team_rows["pct"]):
-                    if prev is not None and (day - prev[0]).days > 1:
-                        first_game = next((d for d in match_days if prev[0] < d < day), None)
-                        rows.append((first_game or day - pd.Timedelta(days=1), team, prev[1], stretch))
+                    if prev is not None and (day - prev).days > 1:
+                        first_game = next((d for d in match_days if prev < d < day), None)
                         if first_game is not None and (day - first_game).days > 3:
                             stretch += 1
                     rows.append((day, team, pct, stretch))
-                    prev = (day, pct)
+                    prev = day
             data = pd.DataFrame(rows, columns=["day", "team", "pct", "stretch"])
             # Matchdays: a faint line on each one's middle date, labelled every 5,
             # and a shaded stretch, named by its reason, where 10 days or more

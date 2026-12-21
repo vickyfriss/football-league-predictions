@@ -1,7 +1,7 @@
-# Widget accent (radio buttons, multiselect tags, focus rings) in the app's
-# green instead of Streamlit's default red, for both light and dark mode
-[theme.light]
+# Streamlit's own theme is always light, whatever the visitor's device is set
+# to (the app's dark switch restyles the page itself), with the widget accent
+# (radio buttons, multiselect tags, focus rings) in the app's green instead of
+# Streamlit's default red
+[theme]
+base = "light"
 primaryColor = "#2E7D32"
-
-[theme.dark]
-primaryColor = "#66BB6A"

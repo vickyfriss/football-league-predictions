@@ -8,6 +8,9 @@ What changed in the [Football League Simulator](https://football-league-simulato
 
 ## 21 December 2026
 
+- **New:** A light/dark switch (🌙/☀️) next to the language buttons. The site is light unless you pick dark, instead of following the device setting, so nobody gets dark mode by accident. ?theme=dark opens it in dark.
+- **Model:** The betting odds are fetched on every run, not only when a league table has changed, so the chances keep moving during breaks (an injury during an international break, say).
+- **Improved:** The trend chart joins each update to the next, through breaks too, instead of holding the line flat until the next game. For a finished league it ends on the day the league ended, instead of carrying on at 100% and 0%.
 - **Improved:** Once a title or relegation is settled, its card says so, like the race cards already did: "Decided: the champions" with just the champion, and "Decided: relegated" with just the relegated teams. Cards whose longer list has no one new no longer show "Show more".
 
 ## 16 December 2026

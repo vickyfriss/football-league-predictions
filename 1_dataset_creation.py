@@ -629,17 +629,26 @@ def create_datasets(save_csv=True):
 
     league_table_folder = "data/league_table"
 
-    # Unchanged standings skip the API calls, unless the saved results are
-    # still behind the table, so a later run picks up games an earlier run missed
+    # Unchanged standings skip the fixtures and results calls, unless the saved
+    # results are still behind the table, so a later run picks up games an
+    # earlier run missed. The odds are fetched every run all the same: they
+    # keep moving without games (an injury during an international break, say)
     if not standings_changed(standings, league_table_folder):
 
         if not results_behind(standings):
 
-            print("Standings unchanged and results up to date. Skipping API calls.")
+            print("Standings unchanged and results up to date. Fetching only the betting odds.")
 
             write_results_behind({})
 
-            return standings, None, None, None
+            odds_book = {k: compute_implied_probs(flatten_odds(v)) for k, v in load_betting_odds().items()}
+
+            if save_csv:
+                os.makedirs("data", exist_ok=True)
+                for name, df in odds_book.items():
+                    df.to_csv(f"data/{name}.csv", index=False)
+
+            return standings, odds_book, None, None
 
         print("Standings unchanged, but results are behind the table. Updating datasets...")
 
