@@ -95,8 +95,8 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-11-08T15:30:00Z,11,FINISHED,CD Santa Clara,Gil Vicente FC,1,2,AWAY_TEAM
 2026-11-08T15:30:00Z,11,FINISHED,CD Nacional,Académico de Viseu FC,1,0,HOME_TEAM
 2026-11-08T18:00:00Z,11,FINISHED,Vitória SC,FC Porto,1,2,AWAY_TEAM
-2026-11-08T20:30:00Z,11,FINISHED,Rio Ave FC,Sporting Clube de Braga,0,1,AWAY_TEAM
 2026-11-08T20:30:00Z,11,FINISHED,CF Estrela da Amadora,Sport Lisboa e Benfica,2,3,AWAY_TEAM
+2026-11-08T20:30:00Z,11,FINISHED,Rio Ave FC,Sporting Clube de Braga,0,1,AWAY_TEAM
 2026-11-27T20:15:00Z,12,FINISHED,CS Marítimo,CD Nacional,1,2,AWAY_TEAM
 2026-11-28T15:30:00Z,12,FINISHED,Moreirense FC,CD Santa Clara,0,2,AWAY_TEAM
 2026-11-28T15:30:00Z,12,FINISHED,FC Arouca,Rio Ave FC,0,0,DRAW
@@ -126,3 +126,6 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-14T20:15:00Z,14,FINISHED,Sport Lisboa e Benfica,Sporting Clube de Braga,3,2,HOME_TEAM
 2026-12-19T18:00:00Z,15,FINISHED,FC Alverca,Gil Vicente FC,0,1,AWAY_TEAM
 2026-12-19T20:30:00Z,15,FINISHED,FC Arouca,Casa Pia AC,1,1,DRAW
+2026-12-20T15:30:00Z,15,FINISHED,CD Nacional,Moreirense FC,1,1,DRAW
+2026-12-20T18:00:00Z,15,FINISHED,CF Estrela da Amadora,CS Marítimo,1,1,DRAW
+2026-12-20T20:30:00Z,15,FINISHED,CD Santa Clara,Vitória SC,1,1,DRAW
