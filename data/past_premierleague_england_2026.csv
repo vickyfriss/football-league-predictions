@@ -158,3 +158,4 @@ utcDate,matchday,status,homeTeam,awayTeam,homeGoals,awayGoals,winner
 2026-12-20T14:00:00Z,16,FINISHED,Nottingham Forest FC,Everton FC,2,1,HOME_TEAM
 2026-12-20T14:00:00Z,16,FINISHED,Sunderland AFC,Crystal Palace FC,2,2,DRAW
 2026-12-20T16:30:00Z,16,FINISHED,Arsenal FC,Manchester United FC,3,2,HOME_TEAM
+2026-12-21T20:00:00Z,16,FINISHED,Chelsea FC,Aston Villa FC,0,2,AWAY_TEAM
