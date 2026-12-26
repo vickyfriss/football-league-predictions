@@ -1,11 +1,4 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-26T12:30:00Z,TIMED,Aston Villa FC,Leeds United FC
-2026-12-26T15:00:00Z,TIMED,Everton FC,Sunderland AFC
-2026-12-26T15:00:00Z,TIMED,Fulham FC,Brighton & Hove Albion FC
-2026-12-26T15:00:00Z,TIMED,Tottenham Hotspur FC,AFC Bournemouth
-2026-12-26T15:00:00Z,TIMED,Ipswich Town FC,Brentford FC
-2026-12-26T17:30:00Z,TIMED,Hull City AFC,Liverpool FC
-2026-12-26T20:00:00Z,TIMED,Newcastle United FC,Manchester City FC
 2026-12-27T14:00:00Z,TIMED,Coventry City FC,Chelsea FC
 2026-12-27T16:30:00Z,TIMED,Manchester United FC,Nottingham Forest FC
 2026-12-27T19:00:00Z,TIMED,Crystal Palace FC,Arsenal FC
@@ -69,46 +62,46 @@ utcDate,status,homeTeam,awayTeam
 2027-01-31T14:00:00Z,TIMED,AFC Bournemouth,Fulham FC
 2027-01-31T16:30:00Z,TIMED,Manchester City FC,Arsenal FC
 2027-02-01T20:00:00Z,TIMED,Brentford FC,Manchester United FC
-2027-02-06T15:00:00Z,TIMED,Arsenal FC,Liverpool FC
+2027-02-05T20:00:00Z,TIMED,Leeds United FC,AFC Bournemouth
+2027-02-06T12:30:00Z,TIMED,Ipswich Town FC,Tottenham Hotspur FC
 2027-02-06T15:00:00Z,TIMED,Brighton & Hove Albion FC,Hull City AFC
 2027-02-06T15:00:00Z,TIMED,Sunderland AFC,Aston Villa FC
 2027-02-06T15:00:00Z,TIMED,Crystal Palace FC,Coventry City FC
-2027-02-06T15:00:00Z,TIMED,Ipswich Town FC,Tottenham Hotspur FC
-2027-02-06T15:00:00Z,TIMED,Everton FC,Newcastle United FC
-2027-02-06T15:00:00Z,TIMED,Fulham FC,Manchester City FC
-2027-02-06T15:00:00Z,TIMED,Leeds United FC,AFC Bournemouth
-2027-02-06T15:00:00Z,TIMED,Manchester United FC,Chelsea FC
 2027-02-06T15:00:00Z,TIMED,Nottingham Forest FC,Brentford FC
-2027-02-10T20:00:00Z,TIMED,Everton FC,Leeds United FC
-2027-02-10T20:00:00Z,TIMED,Coventry City FC,Liverpool FC
-2027-02-10T20:00:00Z,TIMED,Hull City AFC,Sunderland AFC
-2027-02-10T20:00:00Z,TIMED,Aston Villa FC,AFC Bournemouth
-2027-02-10T20:00:00Z,TIMED,Crystal Palace FC,Brentford FC
-2027-02-10T20:00:00Z,TIMED,Newcastle United FC,Chelsea FC
-2027-02-10T20:00:00Z,TIMED,Fulham FC,Nottingham Forest FC
-2027-02-10T20:00:00Z,TIMED,Tottenham Hotspur FC,Manchester City FC
-2027-02-10T20:00:00Z,TIMED,Manchester United FC,Brighton & Hove Albion FC
-2027-02-10T20:00:00Z,TIMED,Ipswich Town FC,Arsenal FC
-2027-02-20T15:00:00Z,TIMED,Manchester City FC,Newcastle United FC
+2027-02-06T17:30:00Z,TIMED,Manchester United FC,Chelsea FC
+2027-02-07T14:00:00Z,TIMED,Everton FC,Newcastle United FC
+2027-02-07T14:00:00Z,TIMED,Fulham FC,Manchester City FC
+2027-02-07T16:30:00Z,TIMED,Arsenal FC,Liverpool FC
+2027-02-09T19:30:00Z,TIMED,Hull City AFC,Sunderland AFC
+2027-02-09T19:30:00Z,TIMED,Aston Villa FC,AFC Bournemouth
+2027-02-09T19:30:00Z,TIMED,Crystal Palace FC,Brentford FC
+2027-02-09T20:15:00Z,TIMED,Manchester United FC,Brighton & Hove Albion FC
+2027-02-10T19:30:00Z,TIMED,Everton FC,Leeds United FC
+2027-02-10T19:30:00Z,TIMED,Coventry City FC,Liverpool FC
+2027-02-10T19:30:00Z,TIMED,Newcastle United FC,Chelsea FC
+2027-02-10T19:30:00Z,TIMED,Fulham FC,Nottingham Forest FC
+2027-02-10T20:15:00Z,TIMED,Tottenham Hotspur FC,Manchester City FC
+2027-02-11T20:00:00Z,TIMED,Ipswich Town FC,Arsenal FC
+2027-02-20T12:30:00Z,TIMED,Arsenal FC,Fulham FC
 2027-02-20T15:00:00Z,TIMED,AFC Bournemouth,Crystal Palace FC
 2027-02-20T15:00:00Z,TIMED,Brentford FC,Coventry City FC
 2027-02-20T15:00:00Z,TIMED,Chelsea FC,Ipswich Town FC
-2027-02-20T15:00:00Z,TIMED,Liverpool FC,Hull City AFC
-2027-02-20T15:00:00Z,TIMED,Arsenal FC,Fulham FC
-2027-02-20T15:00:00Z,TIMED,Nottingham Forest FC,Manchester United FC
-2027-02-20T15:00:00Z,TIMED,Brighton & Hove Albion FC,Tottenham Hotspur FC
 2027-02-20T15:00:00Z,TIMED,Sunderland AFC,Everton FC
 2027-02-20T15:00:00Z,TIMED,Leeds United FC,Aston Villa FC
+2027-02-20T17:30:00Z,TIMED,Manchester City FC,Newcastle United FC
+2027-02-21T14:00:00Z,TIMED,Liverpool FC,Hull City AFC
+2027-02-21T16:30:00Z,TIMED,Nottingham Forest FC,Manchester United FC
+2027-02-22T20:00:00Z,TIMED,Brighton & Hove Albion FC,Tottenham Hotspur FC
+2027-02-26T20:00:00Z,TIMED,Fulham FC,Leeds United FC
+2027-02-27T12:30:00Z,TIMED,Hull City AFC,Manchester City FC
 2027-02-27T15:00:00Z,TIMED,Crystal Palace FC,Sunderland AFC
-2027-02-27T15:00:00Z,TIMED,Manchester United FC,Arsenal FC
 2027-02-27T15:00:00Z,TIMED,Ipswich Town FC,Brighton & Hove Albion FC
 2027-02-27T15:00:00Z,TIMED,Coventry City FC,AFC Bournemouth
 2027-02-27T15:00:00Z,TIMED,Everton FC,Nottingham Forest FC
-2027-02-27T15:00:00Z,TIMED,Fulham FC,Leeds United FC
-2027-02-27T15:00:00Z,TIMED,Aston Villa FC,Chelsea FC
-2027-02-27T15:00:00Z,TIMED,Tottenham Hotspur FC,Liverpool FC
 2027-02-27T15:00:00Z,TIMED,Newcastle United FC,Brentford FC
-2027-02-27T15:00:00Z,TIMED,Hull City AFC,Manchester City FC
+2027-02-27T17:30:00Z,TIMED,Tottenham Hotspur FC,Liverpool FC
+2027-02-28T14:00:00Z,TIMED,Aston Villa FC,Chelsea FC
+2027-02-28T16:30:00Z,TIMED,Manchester United FC,Arsenal FC
 2027-03-03T20:00:00Z,TIMED,Nottingham Forest FC,Newcastle United FC
 2027-03-03T20:00:00Z,TIMED,AFC Bournemouth,Tottenham Hotspur FC
 2027-03-03T20:00:00Z,TIMED,Manchester City FC,Everton FC
