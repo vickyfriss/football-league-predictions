@@ -1,7 +1,4 @@
 utcDate,status,homeTeam,awayTeam
-2026-12-28T18:00:00Z,TIMED,CS Marítimo,Sporting Clube de Braga
-2026-12-28T18:45:00Z,TIMED,Gil Vicente FC,FC Arouca
-2026-12-28T20:45:00Z,TIMED,FC Porto,CD Nacional
 2026-12-29T18:45:00Z,TIMED,Casa Pia AC,FC Famalicão
 2026-12-29T20:45:00Z,TIMED,Sport Lisboa e Benfica,Sporting Clube de Portugal
 2026-12-30T20:15:00Z,TIMED,GD Estoril Praia,FC Alverca
@@ -9,17 +6,17 @@ utcDate,status,homeTeam,awayTeam
 2027-01-03T15:30:00Z,TIMED,Moreirense FC,Académico de Viseu FC
 2027-01-03T20:30:00Z,TIMED,Vitória SC,Rio Ave FC
 2027-01-04T20:15:00Z,TIMED,GD Estoril Praia,CS Marítimo
-2027-01-10T00:00:00Z,SCHEDULED,Sporting Clube de Braga,FC Porto
-2027-01-10T00:00:00Z,SCHEDULED,Rio Ave FC,Moreirense FC
-2027-01-10T00:00:00Z,SCHEDULED,FC Arouca,Sport Lisboa e Benfica
-2027-01-10T00:00:00Z,SCHEDULED,Académico de Viseu FC,Casa Pia AC
 2027-01-10T15:30:00Z,TIMED,CD Nacional,Gil Vicente FC
 2027-01-10T15:30:00Z,TIMED,FC Alverca,CS Marítimo
-2027-01-11T00:00:00Z,SCHEDULED,CF Estrela da Amadora,GD Estoril Praia
-2027-01-11T00:00:00Z,SCHEDULED,FC Famalicão,Vitória SC
+2027-01-10T18:00:00Z,TIMED,Rio Ave FC,Moreirense FC
+2027-01-10T18:00:00Z,TIMED,FC Arouca,Sport Lisboa e Benfica
+2027-01-10T18:00:00Z,TIMED,Académico de Viseu FC,Casa Pia AC
+2027-01-10T20:30:00Z,TIMED,Sporting Clube de Braga,FC Porto
+2027-01-11T18:45:00Z,TIMED,FC Famalicão,Vitória SC
+2027-01-11T20:15:00Z,TIMED,CF Estrela da Amadora,GD Estoril Praia
 2027-01-15T20:15:00Z,TIMED,FC Alverca,FC Porto
-2027-01-16T00:00:00Z,SCHEDULED,Sporting Clube de Braga,Moreirense FC
 2027-01-16T15:30:00Z,TIMED,CD Nacional,CD Santa Clara
+2027-01-16T18:00:00Z,TIMED,Sporting Clube de Braga,Moreirense FC
 2027-01-16T20:30:00Z,TIMED,Sporting Clube de Portugal,CF Estrela da Amadora
 2027-01-17T15:30:00Z,TIMED,Casa Pia AC,CS Marítimo
 2027-01-17T18:00:00Z,TIMED,Académico de Viseu FC,Sport Lisboa e Benfica
