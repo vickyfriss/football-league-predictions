@@ -20,15 +20,15 @@ utcDate,status,homeTeam,awayTeam
 2027-01-17T20:30:00Z,TIMED,Rio Ave FC,Gil Vicente FC
 2027-01-18T18:45:00Z,TIMED,FC Famalicão,GD Estoril Praia
 2027-01-18T20:45:00Z,TIMED,FC Arouca,Vitória SC
-2027-01-24T00:00:00Z,SCHEDULED,CF Estrela da Amadora,FC Alverca
-2027-01-24T00:00:00Z,SCHEDULED,Moreirense FC,FC Arouca
-2027-01-24T00:00:00Z,SCHEDULED,GD Estoril Praia,CD Nacional
-2027-01-24T00:00:00Z,SCHEDULED,FC Porto,Rio Ave FC
-2027-01-24T00:00:00Z,SCHEDULED,Sport Lisboa e Benfica,Casa Pia AC
-2027-01-24T00:00:00Z,SCHEDULED,CD Santa Clara,Académico de Viseu FC
-2027-01-24T00:00:00Z,SCHEDULED,CS Marítimo,FC Famalicão
-2027-01-24T00:00:00Z,SCHEDULED,Gil Vicente FC,Sporting Clube de Braga
-2027-01-24T00:00:00Z,SCHEDULED,Vitória SC,Sporting Clube de Portugal
+2027-01-23T15:30:00Z,TIMED,CD Santa Clara,Académico de Viseu FC
+2027-01-23T18:00:00Z,TIMED,Gil Vicente FC,Sporting Clube de Braga
+2027-01-23T20:30:00Z,TIMED,FC Porto,Rio Ave FC
+2027-01-24T15:30:00Z,TIMED,Moreirense FC,FC Arouca
+2027-01-24T15:30:00Z,TIMED,GD Estoril Praia,CD Nacional
+2027-01-24T15:30:00Z,TIMED,CS Marítimo,FC Famalicão
+2027-01-24T18:00:00Z,TIMED,Vitória SC,Sporting Clube de Portugal
+2027-01-24T20:30:00Z,TIMED,CF Estrela da Amadora,FC Alverca
+2027-01-25T20:15:00Z,TIMED,Sport Lisboa e Benfica,Casa Pia AC
 2027-01-31T00:00:00Z,SCHEDULED,Casa Pia AC,Gil Vicente FC
 2027-01-31T00:00:00Z,SCHEDULED,CD Nacional,Vitória SC
 2027-01-31T00:00:00Z,SCHEDULED,Sport Lisboa e Benfica,Moreirense FC
